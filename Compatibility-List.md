@@ -14,7 +14,7 @@
 | The Falconeer | Compatible | Set the `ctrl_enable` flag to true |
 | Gnomes vs Fairies | Compatible | Set the `ctrl_enable` flag to true |
 | House of the Dying Sun | Compatible | Set the `ctrl_enable` flag to true |
-| I Am Sakuya Touhou FPS Game VR | Playable | Set the `ctrl_enable` flag to true. Character height is wrong |
+| I Am Sakuya Touhou FPS Game VR | Compatible |  |
 | The Invisible Hours | Incompatible | Only supports motion controls |
 | KIN | Incompatible | TBD Needs Yaw emulation  |
 | Lost Ember VR | Compatible | Disable all VR "comfort" settings in-game |
