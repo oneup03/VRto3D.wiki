@@ -2,42 +2,42 @@
 
 | Game/Mod              | Status    | Notes                                                                                 |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|
-| [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods all block in-game camera y-axis movement or replace it with height adjustment. First person games are playable by setting the `ctrl_enable` flag to true. Third person games are not as playable due to the y-axis height adjustment mod |
+| [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods all block in-game camera y-axis movement or replace it with height adjustment. First person games are playable by setting the `pitch_enable` flag to true. Third person games are not as playable due to the y-axis height adjustment mod |
 | [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Run in OpenXR mode (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` |
 | [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Run injector in OpenXR mode and adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) |
-| Adventure Time: Magic Man's Head Games | Compatible | Set the `ctrl_enable` flag to true |
+| Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true |
 | Battle Zone | Incompatible | Game sticks you in the floor - need to debug positional calibration |
 | Catlateral Damage | Incompatible | Only supports motion controls |
 | Dragonflight | Incompatible | Only supports motion controls |
 | Dyschronia | Incompatible | Only supports motion controls |
-| Faceted Flight | Incompatible | TBD Needs Yaw emulation  |
-| The Falconeer | Compatible | Set the `ctrl_enable` flag to true |
-| Gnomes vs Fairies | Compatible | Set the `ctrl_enable` flag to true |
-| House of the Dying Sun | Compatible | Set the `ctrl_enable` flag to true |
+| Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  |
+| The Falconeer | Compatible | Set the `pitch_enable` flag to true |
+| Gnomes vs Fairies | Compatible | Set the `pitch_enable` flag to true |
+| House of the Dying Sun | Compatible | Set the `pitch_enable` flag to true |
 | I Am Sakuya Touhou FPS Game VR | Compatible |  |
 | The Invisible Hours | Incompatible | Only supports motion controls |
-| KIN | Incompatible | TBD Needs Yaw emulation  |
+| KIN | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  |
 | Lost Ember VR | Compatible | Disable all VR "comfort" settings in-game |
-| Mervils: a VR Adventure | Compatible | Set the `ctrl_enable` flag to true. May benefit from Yaw emulation |
+| Mervils: a VR Adventure | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Moss & Moss 2 | Incompatible | Only supports motion controls |
-| Omega Agent | Compatible | Set the `ctrl_enable` flag to true |
-| Poly Runner VR | Incompatible | TBD Needs Yaw emulation  |
-| Project CARS | Compatible | Set the `ctrl_enable` flag to true |
-| Psychonauts in the Rhombus of Ruin | Incompatible | TBD Needs Yaw emulation  |
+| Omega Agent | Compatible | Set the `pitch_enable` flag to true |
+| Poly Runner VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. In-game switch to gamepad  |
+| Project CARS | Compatible | Set the `pitch_enable` flag to true |
+| Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Set `hmd_height` to `0.1`  |
 | Rez Infinite | Compatible | May want to tweak in-game settings (3D Depth to max) |
 | Sayonara Umihara Kawase | Compatible | Recommend Diorama mode in-game |
-| Senza Peso | Compatible | Set the `ctrl_enable` flag to true. May benefit from Yaw emulation |
+| Senza Peso | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Sky Squadron | Incompatible | Only supports motion controls |
-| Skyrim VR | Compatible | Set the `ctrl_enable` flag to true. May benefit from Yaw emulation |
+| Skyrim VR | Compatible | Set the `pitch_enable` flag to true. May benefit from Yaw emulation |
 | Star Wars Squadrons | Compatible | May need to tweak some in-game settings such as audio output |
-| Subnautica | Compatible | Set the `ctrl_enable` flag to true |
-| SwingStar VR | Incompatible | TBD Needs Yaw emulation  |
-| Theseus | Compatible | Set the `ctrl_enable` flag to true. May benefit from Yaw emulation |
+| Subnautica | Compatible | Set the `pitch_enable` flag to true |
+| SwingStar VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  |
+| Theseus | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Thumper | Compatible |  |
 | Tokyo Chronos | Incompatible | Only supports motion controls |
 | Ultrawings | Incompatible | Blackscreen on startup |
-| Wacky Wings | Compatible | Set the `ctrl_enable` flag to true. May benefit from Yaw emulation |
-| Windlands | Compatible | Set the `ctrl_enable` flag to true. Disable all the VR "comfort" settings in-game |
+| Wacky Wings | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
+| Windlands | Compatible | Set the `pitch_enable` flag to true. Disable all the VR "comfort" settings in-game |
 | Windlands 2 | Incompatible | Only supports motion controls |
 | Zone of the Enders 2 | Compatible | Disable all VR "comfort" settings in-game |
 
