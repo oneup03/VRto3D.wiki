@@ -6,6 +6,8 @@
 | [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Run in OpenXR mode (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` |
 | [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Run injector in OpenXR mode and adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) |
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true |
+| Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true |
+| Automobilista 2 | Compatible | Set the `pitch_enable` flag to true |
 | Battle Zone | Incompatible | Game sticks you in the floor - need to debug positional calibration |
 | Catlateral Damage | Incompatible | Only supports motion controls |
 | Dragonflight | Incompatible | Only supports motion controls |
@@ -18,6 +20,7 @@
 | The Invisible Hours | Incompatible | Only supports motion controls |
 | KIN | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  |
 | Lost Ember VR | Compatible | Disable all VR "comfort" settings in-game |
+| Lucky's Tale VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Mervils: a VR Adventure | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Moss & Moss 2 | Incompatible | Only supports motion controls |
 | Omega Agent | Compatible | Set the `pitch_enable` flag to true |
