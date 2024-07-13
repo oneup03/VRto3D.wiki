@@ -8,7 +8,7 @@
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true |
 | Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true |
 | Automobilista 2 | Compatible | Set the `pitch_enable` flag to true |
-| Battle Zone | Incompatible | Game sticks you in the floor - need to debug positional calibration |
+| Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game |
 | Catlateral Damage | Incompatible | Only supports motion controls |
 | Dragonflight | Incompatible | Only supports motion controls |
 | Dyschronia | Incompatible | Only supports motion controls |
@@ -26,7 +26,7 @@
 | Omega Agent | Compatible | Set the `pitch_enable` flag to true |
 | Poly Runner VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. In-game switch to gamepad  |
 | Project CARS | Compatible | Set the `pitch_enable` flag to true |
-| Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Set `hmd_height` to `0.1`  |
+| Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height to lower value  |
 | Rez Infinite | Compatible | May want to tweak in-game settings (3D Depth to max) |
 | Sayonara Umihara Kawase | Compatible | Recommend Diorama mode in-game |
 | Senza Peso | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
