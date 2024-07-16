@@ -1,10 +1,15 @@
 ### Here is a list of mods/games that have been tested and their current status with VRto3D.
+The status is categorized from Compatible > Playable > Incompatible.
+- Compatible games play just like native 3D games
+- Playable games have some issues, likely with the game camera or controls
+- Incompatible games just don't work for one reason or another
 
 | Game/Mod              | Status    | Notes                                                                                 |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|
 | [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods all block in-game camera y-axis movement or replace it with height adjustment. First person games are playable by setting the `pitch_enable` flag to true. Third person games are not as playable due to the y-axis height adjustment mod |
 | [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Run in OpenXR mode (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` |
 | [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Run injector in OpenXR mode and adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) |
+| [UUVR](https://raicuparta.com/rai-pal) | Playable | Unity injector is currently early in development and is not compatible with many games. There are currently weird issues with UI size and position in games that do work. Check out the [Flat2VR Discord](https://discord.com/channels/747967102895390741/971920366387740692) for more support |
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true |
 | Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true |
 | Automobilista 2 | Compatible | Set the `pitch_enable` flag to true |
