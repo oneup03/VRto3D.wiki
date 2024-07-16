@@ -10,8 +10,9 @@
 | Automobilista 2 | Compatible | Set the `pitch_enable` flag to true |
 | Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game |
 | Catlateral Damage | Incompatible | Only supports motion controls |
+| Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game |
 | Dragonflight | Incompatible | Only supports motion controls |
-| Dyschronia | Incompatible | Only supports motion controls |
+| Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers |
 | Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  |
 | The Falconeer | Compatible | Set the `pitch_enable` flag to true |
 | Gnomes vs Fairies | Compatible | Set the `pitch_enable` flag to true |
@@ -37,7 +38,7 @@
 | SwingStar VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  |
 | Theseus | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Thumper | Compatible |  |
-| Tokyo Chronos | Incompatible | Only supports motion controls |
+| Tokyo Chronos | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers |
 | Ultrawings | Incompatible | Blackscreen on startup |
 | Wacky Wings | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Windlands | Compatible | Set the `pitch_enable` flag to true. Disable all the VR "comfort" settings in-game |
