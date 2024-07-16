@@ -28,6 +28,7 @@
 | Poly Runner VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. In-game switch to gamepad  |
 | Project CARS | Compatible | Set the `pitch_enable` flag to true |
 | Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height to lower value  |
+| Republique VR | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers |
 | Rez Infinite | Compatible | May want to tweak in-game settings (3D Depth to max) |
 | Sayonara Umihara Kawase | Compatible | Recommend Diorama mode in-game |
 | Senza Peso | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
