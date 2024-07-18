@@ -3,6 +3,8 @@ The status is categorized from Compatible > Playable > Incompatible.
 - Compatible games play just like native 3D games
 - Playable games have some issues, likely with the game camera or controls
 - Incompatible games just don't work for one reason or another
+### If the Notes don't mention a particular value for pitch/yaw settings, assume you should have it set to the default values. 
+
 
 | Game/Mod              | Status    | Notes                                                                                 |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|
