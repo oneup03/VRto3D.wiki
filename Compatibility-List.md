@@ -9,13 +9,14 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Game/Mod              | Status    | Notes                                                                                 |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|
 | [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods all block in-game camera y-axis movement or replace it with height adjustment. First person games are playable by setting the `pitch_enable` flag to true. Third person games are not as playable due to the y-axis height adjustment mod |
-| [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Run in OpenXR mode (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` |
-| [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Run injector in OpenXR mode and adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) |
-| [UUVR](https://raicuparta.com/rai-pal) | Playable | Unity injector is currently early in development and is not compatible with many games. There are currently weird issues with UI size and position in games that do work. Check out the [Flat2VR Discord](https://discord.com/channels/747967102895390741/971920366387740692) for more support |
+| [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | First try running in OpenVR mode and if it doesn't work, run in OpenXR mode (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` |
+| [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues. Adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) |
+| [UUVR](https://raicuparta.com/rai-pal) | Playable | Unity injector is currently early in development and is not compatible with many games. There are currently weird issues with UI size and position in games that do work. Check out the [Flat2VR Discord](https://discord.com/channels/747967102895390741/1263394639524921414) for more support |
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true |
 | Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true |
 | Automobilista 2 | Compatible | Set the `pitch_enable` flag to true |
 | Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game |
+| BeamNG.Drive | Compatible | Start SteamVR first. Run in Vulkan mode, uncheck `Use VR Controllers` in settings and tweak others as desired. Press `Ctrl + Num0` twice to start VR |
 | Catlateral Damage | Incompatible | Only supports motion controls |
 | Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game |
 | Dragonflight | Incompatible | Only supports motion controls |
