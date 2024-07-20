@@ -42,7 +42,7 @@
 - `pitch_enable` to `true` to enable HMD pitch emulation
 - `pitch_radius` to `4.0` to make the camera move above/below your character as it pitches up/down
 - Adjust the `ctrl_deadzone` and `ctrl_sensitivity` for your controller if desired. May want to increase deadzone so pitching doesn't occur as easily - it has some judder
-### Install the XInput Plus tool as described in the General section above
+### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
 ### Install RealVR mod for Elden Ring
 - Extract the files into your game directory next to `eldenring.exe`
 - Run `RealConfig.bat` and choose a preset. A 2080ti can probably do Ultra minus ray tracing at 1080p 3D
@@ -66,7 +66,7 @@
 - The RealVR version for this is no longer available officially. You can search for `RED DEAD REDEMPTION 2 VR. FREE MOD`
 - Recent updates of RDR2 seem to have broken compatibility with RealVR, so you may need to find an old version like 1436.28
 - This game is hard to run with good performance.
-### Install the XInput Plus tool as described in the General section above
+### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
 ### Install RealVR mod for RDR2
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 ### Modify these settings in VRto3D's default.vrsettings file:
