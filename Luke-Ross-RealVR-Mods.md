@@ -4,6 +4,8 @@
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
 - RealVR will force a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. 3DtoVR forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution.
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
+- RealVR mods are not compatible with Single-Display mode of VRto3D
+- It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
 - `ctrl_toggle_key` you may want to change this to a value other than clicking the right stick [Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h). This toggles on/off HMD pitch control.
@@ -36,6 +38,7 @@
 ## Elden Ring
 - Working with Shadow of the Erdtree and Seamless Co-Op
 ### Run the game first and Configure the in-game settings as desired except for the ones below. It may be necessary to do this each time you run the game because the VR mod changes settings.
+- Screen Mode to `Windowed`
 - Antialiasing to `low` (avoids TAA artifacting)
 - Motion Blur and Depth of Field to `OFF`
 ### Modify these settings in VRto3D's default.vrsettings file:
