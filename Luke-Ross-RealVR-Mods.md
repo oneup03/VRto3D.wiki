@@ -37,7 +37,7 @@
 
 ## Elden Ring
 - Working with Shadow of the Erdtree and Seamless Co-Op
-### Run the game first and Configure the in-game settings as desired except for the ones below. It may be necessary to do this each time you run the game because the VR mod changes settings.
+### Run the game first and Configure the in-game settings as desired except for the ones below.
 - Screen Mode to `Windowed`
 - Antialiasing to `low` (avoids TAA artifacting)
 - Motion Blur and Depth of Field to `OFF`
