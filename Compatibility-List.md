@@ -45,6 +45,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Star Wars Squadrons | Compatible | May need to tweak some in-game settings such as audio output |
 | Subnautica | Compatible | Set the `pitch_enable` flag to true |
 | SwingStar VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  |
+| Tetris Effect Connected | Compatible |  |
 | Theseus | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true |
 | Thumper | Compatible |  |
 | Tokyo Chronos | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers |
