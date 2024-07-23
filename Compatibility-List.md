@@ -3,6 +3,10 @@ The status is categorized from Compatible > Playable > Incompatible.
 - Compatible games play just like native 3D games
 - Playable games have some issues, likely with the game camera or controls
 - Incompatible games just don't work for one reason or another
+Single Display column indicates if a game has been tested and works on a single display.
+- Yes - should work fine out of the box
+- Debug - requires `debug_enable` set to `true` to work. May require running mods in OpenXR mode
+- No - game has some issue preventing it from working
 ### If the Notes don't mention a particular value for pitch/yaw settings, assume you should have it set to the default values. 
 
 
@@ -22,6 +26,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game | |
 | Dragonflight | Incompatible | Only supports motion controls | |
 | Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
+| Epic Roller Coasters | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true | |
 | Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  | |
 | The Falconeer | Compatible | Set the `pitch_enable` flag to true | |
 | Gnomes vs Fairies | Compatible | Set the `pitch_enable` flag to true | |
