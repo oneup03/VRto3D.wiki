@@ -25,6 +25,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  | |
 | The Falconeer | Compatible | Set the `pitch_enable` flag to true | |
 | Gnomes vs Fairies | Compatible | Set the `pitch_enable` flag to true | |
+| Google Spotlight Stories | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true | |
 | House of the Dying Sun | Compatible | Set the `pitch_enable` flag to true | |
 | I Am Sakuya Touhou FPS Game VR | Compatible |  | |
 | The Invisible Hours | Incompatible | Only supports motion controls | |
