@@ -18,7 +18,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game | |
 | BeamNG.Drive | Compatible | Start SteamVR first. Run in Vulkan mode, uncheck `Use VR Controllers` in settings and tweak others as desired. Press `Ctrl + Num0` twice to start VR | |
 | Catlateral Damage | Incompatible | Only supports motion controls | |
-| Dirt Rally 2.0 | Compatible |  | No |
+| Dirt Rally 2.0 | Compatible | Use `Alt + Enter` to make the game windowed and move it to your second display. Adjust VR comfort settings in-game as desired | No |
 | Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game | |
 | Dragonflight | Incompatible | Only supports motion controls | |
 | Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
