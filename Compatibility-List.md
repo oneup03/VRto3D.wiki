@@ -8,17 +8,17 @@ The status is categorized from Compatible > Playable > Incompatible.
 
 | Game/Mod              | Status    | Notes                                                                                 | Single Display |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|----------------|
-| [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods will have janky or broken camera controls [See Guide](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods) | No |
+| [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods will have janky or broken camera controls [See Guide](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods) | Debug |
 | [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` | Yes |
-| [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues. Adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) | No UI |
+| [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues. Adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) | Debug |
 | [UUVR](https://raicuparta.com/rai-pal) | Playable | Unity injector is currently early in development and is not compatible with many games. There are currently weird issues with UI size and position in games that do work. Check out the [Flat2VR Discord](https://discord.com/channels/747967102895390741/1263394639524921414) for more support | |
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true | |
 | Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true | |
-| Automobilista 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true. Game refuses to run on anything but the main display. Make your 2D display primary then use `Win+Shift+Arrows` to move your headset window to your 3D display. Nothing will display until you get in-race | No |
+| Automobilista 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true. Game refuses to run on anything but the main display. Make your 2D display primary then use `Win+Shift+Arrows` to move your headset window to your 3D display. Nothing will display until you get in-race | |
 | Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game | |
 | BeamNG.Drive | Compatible | Start SteamVR first. Run in Vulkan mode, uncheck `Use VR Controllers` in settings and tweak others as desired. Press `Ctrl + Num0` twice to start VR | |
 | Catlateral Damage | Incompatible | Only supports motion controls | |
-| Dirt Rally 2.0 | Compatible | Use `Alt + Enter` to make the game windowed and move it to your second display. Adjust VR comfort settings in-game as desired | No |
+| Dirt Rally 2.0 | Compatible | Use `Alt + Enter` to make the game windowed and move it to your second display. Adjust VR comfort settings in-game as desired | Debug |
 | Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game | |
 | Dragonflight | Incompatible | Only supports motion controls | |
 | Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
@@ -37,7 +37,8 @@ The status is categorized from Compatible > Playable > Incompatible.
 | No Man's Sky | Incompatible | Game supports XInput, but it's currently broken in menus | |
 | Omega Agent | Compatible | Set the `pitch_enable` flag to true | |
 | Poly Runner VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. In-game switch to gamepad  | |
-| Project CARS | Compatible | Set the `pitch_enable` flag to true | |
+| Project CARS | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true | |
+| Project CARS 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true | Debug |
 | Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height to lower value  | |
 | Republique VR | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
 | Rez Infinite | Compatible | May want to tweak in-game settings (3D Depth to max) | |
