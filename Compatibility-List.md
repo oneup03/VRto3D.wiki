@@ -14,7 +14,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | [UUVR](https://raicuparta.com/rai-pal) | Playable | Unity injector is currently early in development and is not compatible with many games. There are currently weird issues with UI size and position in games that do work. Check out the [Flat2VR Discord](https://discord.com/channels/747967102895390741/1263394639524921414) for more support | |
 | Adventure Time: Magic Man's Head Games | Compatible | Set the `pitch_enable` flag to true | |
 | Assetto Corsa Competizione | Compatible | Set the `pitch_enable` flag to true | |
-| Automobilista 2 | Compatible | Set the `pitch_enable` flag to true | |
+| Automobilista 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true. Game refuses to run on anything but the main display. Make your 2D display primary then use `Win+Shift+Arrows` to move your headset window to your 3D display. Nothing will display until you get in-race | |
 | Battle Zone | Compatible | Set the `pitch_enable` and optionally `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height for the forced floor calibration. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game | |
 | BeamNG.Drive | Compatible | Start SteamVR first. Run in Vulkan mode, uncheck `Use VR Controllers` in settings and tweak others as desired. Press `Ctrl + Num0` twice to start VR | |
 | Catlateral Damage | Incompatible | Only supports motion controls | |
