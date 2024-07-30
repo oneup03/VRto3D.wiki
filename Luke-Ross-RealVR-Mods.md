@@ -70,7 +70,7 @@
 - Recent updates seem to have broken compatibility with RealVR, so you may need to find an old version like `1436.28`
 - This game is hard to run with good performance.
 ### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
-### Install RealVR mod for RDR2
+### Install RealVR mod
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 ### Modify these settings in VRto3D's default.vrsettings file:
 - `pitch_enable` to `true` to enable HMD pitch emulation
