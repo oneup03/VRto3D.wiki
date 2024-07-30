@@ -65,9 +65,9 @@
 - Current camera: `Game default`
 - Adjust the LX/LY/RX offsets as desired
 
-## Red Dead Redemption 2
-- The RealVR version for this is no longer available officially. You can search for `RED DEAD REDEMPTION 2 VR. FREE MOD`
-- Recent updates of RDR2 seem to have broken compatibility with RealVR, so you may need to find an old version like 1436.28
+## Western Simulator 2 (avoiding referencing real name)
+- The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
+- Recent updates seem to have broken compatibility with RealVR, so you may need to find an old version like `1436.28`
 - This game is hard to run with good performance.
 ### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
 ### Install RealVR mod for RDR2
@@ -76,7 +76,7 @@
 - `pitch_enable` to `true` to enable HMD pitch emulation
 - `pitch_radius` to `4.0` to make the camera move above/below your character as it pitches up/down. May need to tweak the value
 - Adjust the `ctrl_deadzone` and `ctrl_sensitivity` for your controller if desired.
-### Start RDR2 and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
 - Drag the Game (non-3D) window to your other monitor
     - You will need this window in focus for inputs to register in-game
 - Check in-game settings and change resolution - only choose 1:1 aspect ratio resolutions, so choose whichever is larger for your display: your width or height
