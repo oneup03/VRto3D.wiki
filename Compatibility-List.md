@@ -27,6 +27,7 @@ Single Display column indicates if a game has been tested and works on a single 
 | Doom VFR | Compatible | Set the `pitch_enable` flag to true. Enable smooth locomotion in-game | |
 | Dragonflight | Incompatible | Only supports motion controls | |
 | Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
+| EA WRC | Compatible | Enable VR in game and modify the VR comfort settings | Debug |
 | Epic Roller Coasters | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true | |
 | Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  | |
 | The Falconeer | Compatible | Set the `pitch_enable` flag to true | |
