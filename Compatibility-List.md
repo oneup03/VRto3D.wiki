@@ -4,7 +4,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 - Playable games have some issues, likely with the game camera or controls
 - Incompatible games just don't work for one reason or another
 
-Single Display column indicates if a game has been tested and works on a single display.
+Single Display column indicates if a game has been tested and works on a single display. The game window usually has to be run in windowed mode to work.
 - Yes - should work fine out of the box
 - Debug - requires `debug_enable` set to `true` to work. May require running mods in OpenXR mode
 - No - game has some issue preventing it from working
