@@ -55,6 +55,7 @@ Single Display column indicates if a game has been tested and works on a single 
 | Senza Peso | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true | |
 | Sky Squadron | Compatible | Launch game in normal mode, not VR mode. It will still display in VR, but XInput controls will work | |
 | Skyrim VR | Compatible | Set the `pitch_enable` flag to true. May benefit from Yaw emulation | |
+| The Spy Who Shrunk Me | Incompatible | Only supports motion controls | |
 | Star Wars Squadrons | Compatible | May need to tweak some in-game settings such as audio output | |
 | Subnautica | Compatible | Set the `pitch_enable` flag to true | |
 | SwingStar VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true  | |
