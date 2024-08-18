@@ -28,6 +28,7 @@ Single Display column indicates if a game has been tested and works on a single 
 | Dragonflight | Incompatible | Only supports motion controls | |
 | Dyschronia | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers | |
 | EA WRC | Compatible | Enable VR in game and modify the VR comfort settings | Debug |
+| Elite Dangerous | Compatible | Change the monitor in game to secondary. Set the `pitch_enable` and `yaw_enable` flags to true. Use the configured `ctrl_toggle_key` to toggle pitch & yaw on/off in-game. Use the configured `pose_reset_key` to recenter your view | |
 | Epic Roller Coasters | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true | |
 | Faceted Flight | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Game also uses right stick for control  | |
 | The Falconeer | Compatible | Set the `pitch_enable` flag to true | |
