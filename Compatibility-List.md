@@ -13,6 +13,7 @@ Single Display column indicates if a game has been tested and works on a single 
 
 | Game/Mod              | Status    | Notes                                                                                 | Single Display |
 |-----------------------|-----------|---------------------------------------------------------------------------------------|----------------|
+| HelixVision DX9 | Compatible | Follow the [setup instructions](https://github.com/oneup03/VRto3D/wiki/HelixVision,-Katanga,-and-DX9) to get DX9 HelixMod games working on Nvidia GPUs | Debug |
 | [REALVR](https://patreon.com/realvr) | Playable | Luke Ross' mods will have janky or broken camera controls [See Guide](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods) | Debug |
 | [REFramework](https://github.com/praydog/REFramework/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues (delete openvr_api.dll). If the in-game camera y-axis is locked, edit the corresponding LUA file in reframework/autorun and remove the section that starts with `Stop the player from rotating the camera vertically` from the `if` down to its `end` | Yes |
 | [UEVR](https://github.com/praydog/UEVR/releases) | Compatible | Try running in OpenVR mode first then OpenXR mode if you run into issues. Adjust VR_RenderingMethod and VR_SyncedSequentialMethod per guidelines on [Flat2VR discord](https://discord.com/channels/747967102895390741/1062167556129030164) | Debug |
