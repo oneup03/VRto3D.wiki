@@ -12,6 +12,7 @@
     - Launch HelixVision and navigate to `Settings -> Display Profile`
     - Check the Game Resolution box and ensure the Game resolution and refresh rate match your configured VRto3D render resolution and refresh rate
     - Check the Framerate Limit box and set it to `Full Display Frequency`
+    - Close HelixVision and SteamVR
 - Nvidia Control Panel (or run HelixVision and let it enable 3D)
     - Select the `Set up stereoscopic 3D` menu item
     - Select `3D Vision Discover`
@@ -19,6 +20,7 @@
     - Set Keyboard Shortcuts -> `Enable advanced in-game settings`
     - `Enable stereoscopic 3D`
     - `Apply`
+    - Close Nvidia Control Panel
 - Katanga
     - Run `katanga.exe` from your `Steam\steamapps\common\HelixVision\Tools\Katanga` folder
     - SteamVR should start on your configured VRto3D display and you should see a slideshow on a curved virtual monitor at the bottom of your screen
@@ -31,6 +33,7 @@
     - Run the game at least once to configure graphics settings according to any requirements from the 3DVision driver or Helixmod
     - Install the 3D fix - can be done manually by downloading it from [HelixMod](https://helixmod.blogspot.com/2013/10/game-list-automatically-updated.html) or through 3D Fix Manager
     - Run the game again and make sure you are seeing Anaglyph 3D
+    - Exit the game
 - Game Launch Shortcut (Can use HelixVision instead of this process, but it doesn't include all possible DX9 games)
     - Create a shortcut for katanga.exe on your desktop by `Right Click -> Send To -> Desktop`
         - Create a new shortcut for each game you want to run
