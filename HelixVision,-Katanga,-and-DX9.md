@@ -25,6 +25,7 @@
     - Hold the `Home` key until the display becomes flat
     - Use the `Arrow Keys` to move and resize the slideshow until it covers your field of view in SteamVR
     - Close Katanga
+
 ## Game Setup
 - Helixmod installation
     - Run the game at least once to configure graphics settings according to any requirements from the 3DVision driver or Helixmod
@@ -39,6 +40,7 @@
         - `--game-path "c:\your\path\to\game.exe"` A game's exe location can be found using Steam's `Manage -> Browse local files` or in 3D Fix Manager under the title of the game
         - `--launch-type DX9` or `--launch-type DX9Ex` Try the regular DX9 first and then DX9Ex if it fails
     - Click `OK` to close the Shortcut Properties
+
 ## Running the Game
 - It may be easier to get everything running on a multi-display setup, but single-display should work with gamepads
 - Launch the shortcut on your desktop you created or launch a game from HelixVision
@@ -49,3 +51,5 @@
 - If running multi-display, it may be necessary to shuffle windows around using `Alt + Enter` and `(Shift +) Win + Left/Right`
 - `Alt + Tab` to the game window for controls to work
 
+## Notes
+- It is possible to get stuck where you can't properly exit the game or SteamVR or Katanga. In these situations, use `Ctrl + Alt + Del` and select `Sign Out` and allow Windows to force close everything.
