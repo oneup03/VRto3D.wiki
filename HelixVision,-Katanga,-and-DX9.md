@@ -9,6 +9,9 @@
 ## HelixVision Setup
 - Install HelixVision from Steam
     - If you didn't buy it previously, someone posted it [here](https://steamcommunity.com/app/1127310/discussions/0/3726197825948436143/?ctp=3#c4029095496760535138) - I think Bo3b can remove it from his Steam community if he desires
+    - Launch HelixVision and navigate to `Settings -> Display Profile`
+    - Check the Game Resolution box and ensure the Game resolution and refresh rate match your configured VRto3D render resolution and refresh rate
+    - Check the Framerate Limit box and set it to `Full Display Frequency`
 - Nvidia Control Panel (or run HelixVision and let it enable 3D)
     - Select the `Set up stereoscopic 3D` menu item
     - Select `3D Vision Discover`
@@ -25,7 +28,7 @@
 ## Game Setup
 - Helixmod installation
     - Run the game at least once to configure graphics settings according to any requirements from the 3DVision driver or Helixmod
-    - Install the 3D fix - can be done manually or through 3D Fix Manager
+    - Install the 3D fix - can be done manually by downloading it from [HelixMod](https://helixmod.blogspot.com/2013/10/game-list-automatically-updated.html) or through 3D Fix Manager
     - Run the game again and make sure you are seeing Anaglyph 3D
 - Game Launch Shortcut (Can use HelixVision instead of this process, but it doesn't include all possible DX9 games)
     - Create a shortcut for katanga.exe on your desktop by `Right Click -> Send To -> Desktop`
