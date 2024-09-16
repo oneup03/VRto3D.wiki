@@ -2,7 +2,7 @@
 
 ## General Notes/Settings
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
-- RealVR will force a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. 3DtoVR forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution.
+- RealVR will force a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution.
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display
