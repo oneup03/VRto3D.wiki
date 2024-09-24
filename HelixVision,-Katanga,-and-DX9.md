@@ -6,6 +6,9 @@
 - Use [3D Fix Manager](https://helixmod.blogspot.com/2017/05/3d-fix-manager.html) to install 3DVision drivers
 - [VRto3D Setup](https://github.com/oneup03/VRto3D#base-installation) is completed and working for your display
 
+## VRto3D Setup
+- Set the `disable_hotkeys` VRto3D setting to `true` (be sure to set it back to `false` when not running a DX9 game!)
+
 ## HelixVision Setup
 - Install HelixVision from Steam
     - If you didn't buy it previously, someone posted it [here](https://steamcommunity.com/app/1127310/discussions/0/3726197825948436143/?ctp=3#c4029095496760535138) - I think Bo3b can remove it from his Steam community if he desires
@@ -53,6 +56,10 @@
     - It may also be necessary to use `Alt + Enter` on the game window to make it windowed
 - If running multi-display, it may be necessary to shuffle windows around using `Alt + Enter` and `(Shift +) Win + Left/Right`
 - `Alt + Tab` to the game window for controls to work
+- HelixMod in-game hotkeys:
+    - `Ctrl + F3/F4` adjust depth
+    - `Ctrl + F5/F6` adjust convergence
+    - `Ctrl + F7` saves depth & convergence settings
 
 ## Notes
 - It is possible to get stuck where you can't properly exit the game or SteamVR or Katanga. In these situations, use `Ctrl + Alt + Del` and select `Sign Out` and allow Windows to force close everything.
