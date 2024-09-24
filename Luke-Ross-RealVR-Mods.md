@@ -11,7 +11,7 @@
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
 - `ctrl_toggle_key` you may want to change this to a value other than clicking the right stick [Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h). This toggles on/off HMD pitch control.
-- `pitch_radius` this is useful for 3rd person games. It additionally makes the virtual HMD move up/down forward/back when pitching up/down. `4.0` seems like a good value to start testing with. This can be adjusted in-game using the `Ctrl [` and `Ctrl ]` hotkeys
+- `pitch_radius` this is useful for 3rd person games. It additionally makes the virtual HMD orbit (moving up/down & forward/back) when pitching up/down. `4.0` seems like a good value to start testing with. This can be adjusted in-game using the `Ctrl [` and `Ctrl ]` hotkeys
 - `ctrl_deadzone` this can be increased if you want to avoid accidentally pitching. There is some judder when the HMD moves, so you may want to increase this if you don't need to aim up/down much in-game. `0.15` seems like a good value
 - `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys
 
@@ -76,7 +76,7 @@
 - `pitch_enable` to `true` to enable HMD pitch emulation
 - `pitch_radius` to `4.0` to make the camera move above/below your character as it pitches up/down
 - Adjust the `ctrl_deadzone` and `ctrl_sensitivity` for your controller if desired. May want to increase deadzone so pitching doesn't occur as easily - it has some judder
-### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
+### Configure Steam Input as described [above](#xinput-blocking-using-steam-input) You may want to create an action set for zooming on the map.
 ### Install RealVR mod for Elden Ring
 - Extract the files into your game directory next to `eldenring.exe`
 - Run `RealConfig.bat` and choose a preset. A 2080ti can probably do Ultra minus ray tracing at 1080p 3D
@@ -86,7 +86,7 @@
 - Run game from `ersc_launcher.exe`
     - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
 ### Start Elden Ring and it should also start up your VRto3D driver and display in 3D on your screen.
-- Drag the Game (non-3D) window to your other monitor
+- Either drag the Game (non-3D) window to your other monitor or use `Ctrl + F8` to force the 3D window on top and then Alt+Tab to the game window
     - You will need this window in focus for inputs to register in-game
 - Check in-game settings and change resolution - can only choose 1:1 aspect ratio resolutions, so choose whichever is larger for your display: your width or height
 - Set anti-aliasing to `low` (This annoyingly doesn't save - have to do it every run)
@@ -94,13 +94,17 @@
 ### Open REALVR menu (usually PAUSE key) and set these settings:
 - VR rendering mode: `Legacy AER`
 - Current camera: `Game default`
-- Adjust the LX/LY/RX offsets as desired
+- Optionally Adjust the LX/LY/RX offsets
+### In-Game
+- Camera will still automatically move up/down some on slopes
+    - Moving it left/right will cause this to occur and will also reset it on flat ground
+    - Can also optionally nudge the mouse to move the camera height up/down
 
 ## Western Simulator 2 (avoiding referencing real name)
 - The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
 - Recent updates seem to have broken compatibility with RealVR, so you may need to find an old version like `1436.28`
 - This game is hard to run with good performance.
-### Install the XInput Plus tool as described [above](https://github.com/oneup03/VRto3D/wiki/Luke-Ross-RealVR-Mods#xinput-blocking-using-xinput-plus)
+### Can try Steam Input (untested) or Install the XInput Plus tool as described [above](#xinput-blocking-using-xinput-plus)
 ### Install RealVR mod
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 ### Modify these settings in VRto3D's default.vrsettings file:
