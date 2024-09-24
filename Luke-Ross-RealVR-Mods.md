@@ -104,7 +104,7 @@
 - The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
 - Recent updates seem to have broken compatibility with RealVR, so you may need to find an old version like `1436.28`
 - This game is hard to run with good performance.
-### Can try Steam Input (untested) or Install the XInput Plus tool as described [above](#xinput-blocking-using-xinput-plus)
+### Can try [Steam Input](#xinput-blocking-using-steam-input) (untested) or Install the [XInput Plus tool](#xinput-blocking-using-xinput-plus-only-try-this-as-a-last-resort)
 ### Install RealVR mod
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 ### Modify these settings in VRto3D's default.vrsettings file:
