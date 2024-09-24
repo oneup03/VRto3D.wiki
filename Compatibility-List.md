@@ -1,4 +1,6 @@
 ### Here is a list of mods/games that have been tested and their current status with VRto3D.
+If you aren't a member yet, join the [Flat2VR Discord](https://flat2vr.com) and use the `mod-access` and individual `mod-join` channels to add yourself to individual VR-mod channels
+
 The status is categorized from Compatible > Playable > Incompatible.
 - Compatible games play just like native 3D games
 - Playable games have some issues, likely with the game camera or controls
