@@ -110,6 +110,7 @@
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
     - Adjust others and try the Benchmark as desired
 - Exit the game
+- Optionally [disable TAA](https://www.pcgamingwiki.com/wiki/Cyberpunk_2077#Anti-aliasing_.28AA.29) and then you can force AA in Nvidia Control Panel
 
 ### VRto3D Settings
 - Close SteamVR if it is running
@@ -151,7 +152,7 @@
       "Cyberpunk2077.exe/user_store_key1" : 100,
       "Cyberpunk2077.exe/user_store_key2" : 101,
       "Cyberpunk2077.exe/user_store_key3" : 102,
-      "Cyberpunk2077.exe/yaw_enable" : false,
+      "Cyberpunk2077.exe/yaw_enable" : false
    }
 </pre>
 </details>
@@ -219,39 +220,39 @@
 <summary>Click to expand profile</summary>
 <pre>
    "vrto3d_display" : {
-      "RDR2.exe" : true,
-      "RDR2.exe/convergence" : 0.019999999552965164,
-      "RDR2.exe/ctrl_deadzone" : 0.05000000074505806,
-      "RDR2.exe/ctrl_sensitivity" : 0.28999999165534973,
-      "RDR2.exe/ctrl_toggle_key" : 256,
-      "RDR2.exe/ctrl_toggle_type" : 3,
-      "RDR2.exe/ctrl_xinput" : true,
-      "RDR2.exe/depth" : 0.5,
-      "RDR2.exe/hmd_height" : 1,
-      "RDR2.exe/load_xinput1" : false,
-      "RDR2.exe/load_xinput2" : true,
-      "RDR2.exe/load_xinput3" : true,
-      "RDR2.exe/num_user_settings" : 3,
-      "RDR2.exe/pitch_enable" : true,
-      "RDR2.exe/pitch_radius" : 3.2299973964691162,
-      "RDR2.exe/pose_reset_key" : 103,
-      "RDR2.exe/reset_xinput" : false,
-      "RDR2.exe/user_convergence1" : 0.019999999552965164,
-      "RDR2.exe/user_convergence2" : 0.019999999552965164,
-      "RDR2.exe/user_convergence3" : 0.019999999552965164,
-      "RDR2.exe/user_depth1" : 0.5,
-      "RDR2.exe/user_depth2" : 0.10000000149011612,
-      "RDR2.exe/user_depth3" : 0.25,
-      "RDR2.exe/user_key_type1" : 1,
-      "RDR2.exe/user_key_type2" : 2,
-      "RDR2.exe/user_key_type3" : 3,
-      "RDR2.exe/user_load_key1" : 97,
-      "RDR2.exe/user_load_key2" : 1024,
-      "RDR2.exe/user_load_key3" : 65536,
-      "RDR2.exe/user_store_key1" : 100,
-      "RDR2.exe/user_store_key2" : 101,
-      "RDR2.exe/user_store_key3" : 102,
-      "RDR2.exe/yaw_enable" : false,
+      "eldenring.exe" : true,
+      "eldenring.exe/convergence" : 0.019999999552965164,
+      "eldenring.exe/ctrl_deadzone" : 0.05000000074505806,
+      "eldenring.exe/ctrl_sensitivity" : 0.50999981164932251,
+      "eldenring.exe/ctrl_toggle_key" : 32,
+      "eldenring.exe/ctrl_toggle_type" : 2,
+      "eldenring.exe/ctrl_xinput" : true,
+      "eldenring.exe/depth" : 0.5,
+      "eldenring.exe/hmd_height" : 1,
+      "eldenring.exe/load_xinput1" : false,
+      "eldenring.exe/load_xinput2" : true,
+      "eldenring.exe/load_xinput3" : false,
+      "eldenring.exe/num_user_settings" : 3,
+      "eldenring.exe/pitch_enable" : true,
+      "eldenring.exe/pitch_radius" : 3.2899973392486572,
+      "eldenring.exe/pose_reset_key" : 103,
+      "eldenring.exe/reset_xinput" : false,
+      "eldenring.exe/user_convergence1" : 0.019999999552965164,
+      "eldenring.exe/user_convergence2" : 0.019999999552965164,
+      "eldenring.exe/user_convergence3" : 0.019999999552965164,
+      "eldenring.exe/user_depth1" : 0.5,
+      "eldenring.exe/user_depth2" : 0.10000000149011612,
+      "eldenring.exe/user_depth3" : 0.25,
+      "eldenring.exe/user_key_type1" : 1,
+      "eldenring.exe/user_key_type2" : 2,
+      "eldenring.exe/user_key_type3" : 3,
+      "eldenring.exe/user_load_key1" : 97,
+      "eldenring.exe/user_load_key2" : 1024,
+      "eldenring.exe/user_load_key3" : 99,
+      "eldenring.exe/user_store_key1" : 100,
+      "eldenring.exe/user_store_key2" : 101,
+      "eldenring.exe/user_store_key3" : 102,
+      "eldenring.exe/yaw_enable" : false
    }
 </pre>
 </details>
@@ -269,16 +270,13 @@
     - Set a `cooppassword` or the game won't launch!
 - Use `ersc_launcher.exe` when running the game
     - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
-### Optional Mods
-- Install [Elden Mod Loader](https://www.nexusmods.com/eldenring/mods/117) first 
-- [Disable Camera Wobble](https://www.nexusmods.com/eldenring/mods/5981)
-- [Fix the Camera](https://www.nexusmods.com/eldenring/mods/118)
-- [Center Camera On Player](https://www.nexusmods.com/eldenring/mods/3271)
+
 ### Start Elden Ring and it should also start up your VRto3D driver and display in 3D on your screen.
 - Either drag the Game (non-3D) window to your other monitor or use `Ctrl + F8` to foreground the Headset Window and then Alt+Tab to the game window
 - Camera will still automatically move up/down some on slopes
     - Moving it left/right will cause this to occur and will also reset it on flat ground
     - Can also optionally nudge the mouse to move the camera height up/down
+    - The in-game `Reset Camera y-axis` option may also help, but may interfere with lock-on
 </details>
 
 
@@ -370,7 +368,7 @@ ResScaleOverride=11
       "RDR2.exe/user_store_key1" : 100,
       "RDR2.exe/user_store_key2" : 101,
       "RDR2.exe/user_store_key3" : 102,
-      "RDR2.exe/yaw_enable" : false,
+      "RDR2.exe/yaw_enable" : false
    }
 </pre>
 </details>
