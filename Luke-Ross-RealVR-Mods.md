@@ -139,6 +139,7 @@
 - Select `Enable Steam Input` and then `Apply Layout`
 - Modify the settings further as desired
 ### Install RealVR mod
+- Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Launch the game once
 - Open the RealVR menu using `PAUSE` and adjust these settings
@@ -160,8 +161,13 @@
 BaseWindowSize=1536,864
 ResScaleOverride=11
 ```
+- Exit the game
 - Temporarily rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
-- Start the game and change Graphics options to display in `Windowed` mode at a 16:9 resolution then close the game.
+- Start the game
+- Change Graphics options to display in `Windowed` mode at a 16:9 resolution
+- Edit any other settings you want now, as you can't open settings while VR is active
+- If using multi-monitor, change the display monitor
+- Exit the game
 - Rename back to `RealVR64.dll`
 ### VRto3D Settings
 - Close SteamVR if it is running
@@ -208,7 +214,10 @@ ResScaleOverride=11
 </pre>
 </details>
 
-- This profile enables Pitch emulation with a radius. A lower depth preset is active when holding the left trigger. Clicking the Guide button will toggle between a lower and higher depth preset.
+- This profile sets:
+    - Pitch emulation with a radius
+    - A lower depth preset is active when holding the left trigger
+    - Clicking the Guide button will toggle between a lower and higher depth preset
 - Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
