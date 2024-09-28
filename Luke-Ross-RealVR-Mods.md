@@ -65,7 +65,7 @@
 - Load in game and verify that the right stick's y-axis does nothing. Sometimes the tool isn't able to block it and you're out of luck.
 </details>
 
-## RealVR Installation
+### RealVR Installation
 - Sign up for Luke Ross' [Patreon](https://www.patreon.com/realvr/posts)
 - Download the latest RealVR release
 - Extract the files next to your game's exe
