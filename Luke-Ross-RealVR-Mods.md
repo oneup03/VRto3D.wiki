@@ -216,6 +216,7 @@ ResScaleOverride=11
 
 - This profile sets:
     - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding left bumper
     - A lower depth preset is active when holding the left trigger
     - Clicking the Guide button will toggle between a lower and higher depth preset
 - Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
