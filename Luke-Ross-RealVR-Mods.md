@@ -93,6 +93,7 @@
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory
 - Run `RealConfig.bat`
 - Launch the game once
+- Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust these settings
     - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
@@ -173,35 +174,108 @@
 <details>
 <summary>Click to expand Elden Ring Instructions</summary>
 
-- Working with Shadow of the Erdtree and Seamless Co-Op
-### Run the game first and Configure the in-game settings as desired except for the ones below.
-- Screen Mode to `Windowed`
-- Antialiasing to `low` (avoids TAA artifacting)
-- Motion Blur and Depth of Field to `OFF`
-### Modify these settings in VRto3D's default.vrsettings file:
-- `pitch_enable` to `true` to enable HMD pitch emulation
-- `pitch_radius` to `4.0` to make the camera move above/below your character as it pitches up/down
-- Adjust the `ctrl_deadzone` and `ctrl_sensitivity` for your controller if desired. May want to increase deadzone so pitching doesn't occur as easily - it has some judder
-### Configure Steam Input as described [above](#xinput-blocking-using-steam-input) You may want to create an action set for zooming on the map.
+- Works with Shadow of the Erdtree and Seamless Co-Op
+- Camera isn't perfect, but should be playable
+
+### Steam Input Profile to fix camera controls
+- Connect your XInput controller
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Copy this link and paste it into your web browser. Let it open Steam
+- steam://controllerconfig/1245620/3339545669
+- Select `Enable Steam Input` and then `Apply Layout`
+- This changes Action Sets when you press `Select/Back`
+- Modify the settings further as desired
+
 ### Install RealVR mod for Elden Ring
-- Extract the files into your game directory next to `eldenring.exe`
-- Run `RealConfig.bat` and choose a preset. A 2080ti can probably do Ultra minus ray tracing at 1080p 3D
+- Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
+- Run `RealConfig.bat` and choose a preset - maybe try High
+- Run the game from Steam
+- Press `PAUSE` to dismiss RealVR
+- Change in-game settings:
+    - Screen Mode to `Windowed`
+    - Resolution - can only choose 1:1 aspect ratio resolutions, so experiment with what gives you best visuals/performance
+    - May want to disable Ray Tracing for performance
+    - Antialiasing to `low` (avoids TAA halo)
+    - Motion Blur and Depth of Field to `OFF`
+    - Camera Auto Rotation and Camera Auto Wall Recovery to `OFF`
+- Load your save game
+- Open the RealVR menu using `PAUSE` and adjust these settings
+    - Have to click the top button on the Quick Menu to get to main settings
+    - When changing to `OpenVR` render, you may additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-28 151237](https://github.com/user-attachments/assets/0546b7f7-8356-4788-92d2-59a35bd2e1de)
+![Screenshot 2024-09-28 151255](https://github.com/user-attachments/assets/9a274fba-597c-4da8-a660-c74a80757314)
+![Screenshot 2024-09-28 151314](https://github.com/user-attachments/assets/f617a150-b85c-4bf7-9ab6-b3262e3b71dc)
+</details>
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+<pre>
+   "vrto3d_display" : {
+      "RDR2.exe" : true,
+      "RDR2.exe/convergence" : 0.019999999552965164,
+      "RDR2.exe/ctrl_deadzone" : 0.05000000074505806,
+      "RDR2.exe/ctrl_sensitivity" : 0.28999999165534973,
+      "RDR2.exe/ctrl_toggle_key" : 256,
+      "RDR2.exe/ctrl_toggle_type" : 3,
+      "RDR2.exe/ctrl_xinput" : true,
+      "RDR2.exe/depth" : 0.5,
+      "RDR2.exe/hmd_height" : 1,
+      "RDR2.exe/load_xinput1" : false,
+      "RDR2.exe/load_xinput2" : true,
+      "RDR2.exe/load_xinput3" : true,
+      "RDR2.exe/num_user_settings" : 3,
+      "RDR2.exe/pitch_enable" : true,
+      "RDR2.exe/pitch_radius" : 3.2299973964691162,
+      "RDR2.exe/pose_reset_key" : 103,
+      "RDR2.exe/reset_xinput" : false,
+      "RDR2.exe/user_convergence1" : 0.019999999552965164,
+      "RDR2.exe/user_convergence2" : 0.019999999552965164,
+      "RDR2.exe/user_convergence3" : 0.019999999552965164,
+      "RDR2.exe/user_depth1" : 0.5,
+      "RDR2.exe/user_depth2" : 0.10000000149011612,
+      "RDR2.exe/user_depth3" : 0.25,
+      "RDR2.exe/user_key_type1" : 1,
+      "RDR2.exe/user_key_type2" : 2,
+      "RDR2.exe/user_key_type3" : 3,
+      "RDR2.exe/user_load_key1" : 97,
+      "RDR2.exe/user_load_key2" : 1024,
+      "RDR2.exe/user_load_key3" : 65536,
+      "RDR2.exe/user_store_key1" : 100,
+      "RDR2.exe/user_store_key2" : 101,
+      "RDR2.exe/user_store_key3" : 102,
+      "RDR2.exe/yaw_enable" : false,
+   }
+</pre>
+</details>
+
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is toggled when pressing Select/Back
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
 - Extract the files into your game directory next to `eldenring.exe`
 - Modify `SeamlessCoop/ersc_settings.ini` as desired
-- Run game from `ersc_launcher.exe`
+    - Set a `cooppassword` or the game won't launch!
+- Use `ersc_launcher.exe` when running the game
     - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
+### Optional Mods
+- Install [Elden Mod Loader](https://www.nexusmods.com/eldenring/mods/117) first 
+- [Disable Camera Wobble](https://www.nexusmods.com/eldenring/mods/5981)
+- [Fix the Camera](https://www.nexusmods.com/eldenring/mods/118)
+- [Center Camera On Player](https://www.nexusmods.com/eldenring/mods/3271)
 ### Start Elden Ring and it should also start up your VRto3D driver and display in 3D on your screen.
-- Either drag the Game (non-3D) window to your other monitor or use `Ctrl + F8` to force the 3D window on top and then Alt+Tab to the game window
-    - You will need this window in focus for inputs to register in-game
-- Check in-game settings and change resolution - can only choose 1:1 aspect ratio resolutions, so choose whichever is larger for your display: your width or height
-- Set anti-aliasing to `low` (This annoyingly doesn't save - have to do it every run)
-- May need to turn `off` ray-tracing to get good performance
-### Open REALVR menu (usually PAUSE key) and set these settings:
-- VR rendering mode: `Legacy AER`
-- Current camera: `Game default`
-- Optionally Adjust the LX/LY/RX offsets
-### In-Game
+- Either drag the Game (non-3D) window to your other monitor or use `Ctrl + F8` to foreground the Headset Window and then Alt+Tab to the game window
 - Camera will still automatically move up/down some on slopes
     - Moving it left/right will cause this to occur and will also reset it on flat ground
     - Can also optionally nudge the mouse to move the camera height up/down
