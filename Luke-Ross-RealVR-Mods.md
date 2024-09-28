@@ -2,7 +2,7 @@
 
 ## General Notes/Settings
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
-- RealVR usually forces a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution.
+- RealVR usually forces a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution. Some games will work if changing to other aspect ratios, but it maybe safer to stay with 1:1
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
 - Convergence adjustments do not work with RealVR mods, so do not use Ctrl + F5/F6
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
@@ -63,6 +63,7 @@
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high as it will affect performance
     - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts
+    - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts
 
 # Game Specific Configurations
 
@@ -102,16 +103,86 @@
 
 ## Western Simulator 2 (avoiding referencing real name)
 - The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
-- Recent updates seem to have broken compatibility with RealVR, so you may need to find an old version like `1436.28`
-- This game is hard to run with good performance.
-### Can try [Steam Input](#xinput-blocking-using-steam-input) (untested) or Install the [XInput Plus tool](#xinput-blocking-using-xinput-plus-only-try-this-as-a-last-resort)
+- Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
+    - Opening settings with VR enabled probably will crash the game
+- If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
+![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
+### Use [Steam Input Profile](steam://controllerconfig/1174180/3339080842) - modify further as needed
 ### Install RealVR mod
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
-### Modify these settings in VRto3D's default.vrsettings file:
-- `pitch_enable` to `true` to enable HMD pitch emulation
-- `pitch_radius` to `4.0` to make the camera move above/below your character as it pitches up/down. May need to tweak the value
-- Adjust the `ctrl_deadzone` and `ctrl_sensitivity` for your controller if desired.
+- Launch the game once
+- Open the RealVR menu using `PAUSE` and adjust these settings
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-28 001236](https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c)
+![Screenshot 2024-09-28 001356](https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3)
+</details>
+
+- Press `PAUSE` to close the RealVR window and then quit the game
+- Edit `commandline.txt` and add these lines with your desired render resolution:
+```
+-width 1920
+-height 1080
+```
+- Edit `RealVR.ini` and change these settings. `BaseWindowSize` should be your `(desired render resolution) / 1.25`
+```
+BaseWindowSize=1536,864
+ResScaleOverride=11
+```
+- Temporarily rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
+- Start the game and change Graphics options to display in `Windowed` mode at a 16:9 resolution then close the game.
+- Rename back to `RealVR64.dll`
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+<pre>
+   "vrto3d_display" : {
+      "RDR2.exe" : true,
+      "RDR2.exe/convergence" : 0.019999999552965164,
+      "RDR2.exe/ctrl_deadzone" : 0.05000000074505806,
+      "RDR2.exe/ctrl_sensitivity" : 0.28999999165534973,
+      "RDR2.exe/ctrl_toggle_key" : 256,
+      "RDR2.exe/ctrl_toggle_type" : 3,
+      "RDR2.exe/ctrl_xinput" : true,
+      "RDR2.exe/depth" : 0.5,
+      "RDR2.exe/hmd_height" : 1,
+      "RDR2.exe/load_xinput1" : false,
+      "RDR2.exe/load_xinput2" : true,
+      "RDR2.exe/load_xinput3" : true,
+      "RDR2.exe/num_user_settings" : 3,
+      "RDR2.exe/pitch_enable" : true,
+      "RDR2.exe/pitch_radius" : 3.2299973964691162,
+      "RDR2.exe/pose_reset_key" : 103,
+      "RDR2.exe/reset_xinput" : false,
+      "RDR2.exe/user_convergence1" : 0.019999999552965164,
+      "RDR2.exe/user_convergence2" : 0.019999999552965164,
+      "RDR2.exe/user_convergence3" : 0.019999999552965164,
+      "RDR2.exe/user_depth1" : 0.5,
+      "RDR2.exe/user_depth2" : 0.10000000149011612,
+      "RDR2.exe/user_depth3" : 0.25,
+      "RDR2.exe/user_key_type1" : 1,
+      "RDR2.exe/user_key_type2" : 2,
+      "RDR2.exe/user_key_type3" : 3,
+      "RDR2.exe/user_load_key1" : 97,
+      "RDR2.exe/user_load_key2" : 1024,
+      "RDR2.exe/user_load_key3" : 65536,
+      "RDR2.exe/user_store_key1" : 100,
+      "RDR2.exe/user_store_key2" : 101,
+      "RDR2.exe/user_store_key3" : 102,
+      "RDR2.exe/yaw_enable" : false,
+   }
+</pre>
+</details>
+
+- This profile enables Pitch emulation with a radius. A lower depth preset is active when holding the left trigger. Clicking the Guide button will toggle between a lower and higher depth preset.
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
-- Drag the Game (non-3D) window to your other monitor
-    - You will need this window in focus for inputs to register in-game
-- Check in-game settings and change resolution - only choose 1:1 aspect ratio resolutions, so choose whichever is larger for your display: your width or height
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+- The camera may still automatically move when it hits obstructions, so you may need to use your mouse to recenter it
