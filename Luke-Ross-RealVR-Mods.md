@@ -69,7 +69,7 @@
 
 ## Elden Ring
 <details>
-<summary>Click to expand Western Simulator 2 Instructions</summary>
+<summary>Click to expand Elden Ring Instructions</summary>
 
 - Working with Shadow of the Erdtree and Seamless Co-Op
 ### Run the game first and Configure the in-game settings as desired except for the ones below.
