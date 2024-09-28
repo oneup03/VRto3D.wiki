@@ -53,7 +53,7 @@
 <details>
 <summary>XInput Plus Instructions</summary>
 
-- Download the [XInput Plus](https://0dd14lab.net/bin/xinputplus/) and extract it to a folder
+- Download [XInput Plus](https://0dd14lab.net/bin/xinputplus/) and extract it to a folder
 - This tool will allow you to disable the y-axis output of your XInput controller. This will cause issues in games that use the right joystick for a weapon wheel, map zoom, etc
 - Download the tool and run it
 - Set the Target Program to the main exe of your game
