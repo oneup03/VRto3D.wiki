@@ -1,6 +1,8 @@
 # These are configuration settings necessary to get RealVR mods working
 
 ## General Notes/Settings
+- This section has general guidelines for how to get RealVR mods working from scratch
+- Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
 - RealVR usually forces a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution. Some games will work if changing to other aspect ratios, but it maybe safer to stay with 1:1
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
@@ -10,14 +12,18 @@
 
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
-- `ctrl_toggle_key` you may want to change this to a value other than clicking the right stick [Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h). This toggles on/off HMD pitch control.
+- `ctrl_toggle_key` This toggles on/off HMD pitch control. If a game has a radial menu that uses the right stick, you want to set this to the XInput button that pulls up the radial menu. If you only occasionally need to toggle off pitch control, set this to Start/Select/Guide. [Button Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h)
+- `ctrl_toggle_type` if a game has a radial menu that uses the right stick, set this to `"hold"` If pitch control only needs to be disabled occasionally, set this to `"toggle"`
 - `pitch_radius` this is useful for 3rd person games. It additionally makes the virtual HMD orbit (moving up/down & forward/back) when pitching up/down. `4.0` seems like a good value to start testing with. This can be adjusted in-game using the `Ctrl [` and `Ctrl ]` hotkeys
 - `ctrl_deadzone` this can be increased if you want to avoid accidentally pitching. There is some judder when the HMD moves, so you may want to increase this if you don't need to aim up/down much in-game. `0.15` seems like a good value
-- `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys
+- `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys. Making it less sensitive moves the HMD slower and results in less judder
 
 ### XInput blocking using Steam Input
-- This is the recommended way to disable the y-axis output of your XInput controller. You can create a configuration that temporarily enables the y-axis for things like weapon wheels or maps.
+- This is the recommended way to disable the y-axis output of your XInput controller.
+- This should only be needed for games that are primarily third-person perspective
+- You can create a configuration that temporarily enables the y-axis for things like weapon wheels or maps.
 - Connect your XInput controller to your PC
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
 - Navigate to your Game's Library Page and click on the `Controller Layout` icon
 - In the window that opens, select the `Edit Layout` button
 - Disable Right Stick y-axis
@@ -43,7 +49,11 @@
     - Repeat for any other buttons as necessary
 - Back out until the window closes
 
-### XInput blocking using [XInput Plus](https://0dd14lab.net/bin/xinputplus/) (Only try this as a last resort)
+### XInput blocking using XInput Plus (Only try this as a last resort)
+<details>
+<summary>XInput Plus Instructions</summary>
+
+- Download the [XInput Plus](https://0dd14lab.net/bin/xinputplus/) and extract it to a folder
 - This tool will allow you to disable the y-axis output of your XInput controller. This will cause issues in games that use the right joystick for a weapon wheel, map zoom, etc
 - Download the tool and run it
 - Set the Target Program to the main exe of your game
@@ -53,6 +63,7 @@
 - Click Apply
 - Try running the game and you should hear an audible **BEEP** to indicate that the tool is working. If nothing is heard, try a different XInput version
 - Load in game and verify that the right stick's y-axis does nothing. Sometimes the tool isn't able to block it and you're out of luck.
+</details>
 
 ## RealVR Installation
 - Sign up for Luke Ross' [Patreon](https://www.patreon.com/realvr/posts)
@@ -62,8 +73,13 @@
     - Respond to any configuration questions as desired
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high as it will affect performance
-    - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts
-    - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts
+    - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
+    - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts when viewing fast moving objects
+<details>
+<summary>Blocky Tearing Artifacts</summary>
+
+![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
+</details>
 
 # Game Specific Configurations
 
