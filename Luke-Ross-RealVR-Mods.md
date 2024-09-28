@@ -10,6 +10,9 @@
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, RealVR often forces a borderless window that will cause issues with modifying RealVR settings
 
+<details>
+<summary>Click to expand General Instructions</summary>
+
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
 - `ctrl_toggle_key` This toggles on/off HMD pitch control. If a game has a radial menu that uses the right stick, you want to set this to the XInput button that pulls up the radial menu. If you only occasionally need to toggle off pitch control, set this to Start/Select/Guide. [Button Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h)
@@ -81,6 +84,7 @@
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
 </details>
+</details>
 
 # Game Specific Configurations
 
@@ -97,6 +101,7 @@
 - Open the RealVR menu using `PAUSE` and adjust these settings
     - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - You can try tweaking additional settings in the `CP2077` tab as well
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -164,6 +169,7 @@
 - Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +`
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - While driving or in 3rd person perspectives, you may want to use the Guide button to toggle off pitch emulation
@@ -272,11 +278,108 @@
     - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
 
 ### Start Elden Ring and it should also start up your VRto3D driver and display in 3D on your screen.
-- Either drag the Game (non-3D) window to your other monitor or use `Ctrl + F8` to foreground the Headset Window and then Alt+Tab to the game window
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Camera will still automatically move up/down some on slopes
     - Moving it left/right will cause this to occur and will also reset it on flat ground
     - Can also optionally nudge the mouse to move the camera height up/down
     - The in-game `Reset Camera y-axis` option may also help, but may interfere with lock-on
+</details>
+
+
+## Horizon Zero Dawn
+<details>
+<summary>Click to expand Horizon Zero Dawn Instructions</summary>
+
+### Steam Input Profile to fix camera controls
+- Connect your XInput controller
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Copy this link and paste it into your web browser. Let it open Steam
+- steam://controllerconfig/1151640/3339613919
+- Select `Enable Steam Input` and then `Apply Layout`
+- Modify the settings further as desired
+
+### Install RealVR mod
+- Extract the contents of RealVR into your `Horizon Zero Dawn` directory
+- Run `RealConfig.bat`
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Open the RealVR menu using `PAUSE` and adjust these settings
+    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-28 173450](https://github.com/user-attachments/assets/a4b96ba7-6c91-4b74-bcff-a700653ccd88)
+![Screenshot 2024-09-28 173512](https://github.com/user-attachments/assets/33b13d7a-e36e-4999-97bd-14edc759884a)
+</details>
+
+- Change in-game settings:
+    - Necessary to use a 1:1 aspect ratio or cutscenes will render with chonky characters
+    - Recommended settings (choose your own resolution)
+![Screenshot 2024-09-28 174625](https://github.com/user-attachments/assets/5c7c12f1-8f80-4ba3-ae47-43866de64344)
+    - Graphics: Disable `Motion Blur`
+    - Adjust others as desired
+- Exit the game
+
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+<pre>
+   "vrto3d_display" : {
+      "HorizonZeroDawn.exe" : true,
+      "HorizonZeroDawn.exe/convergence" : 0.019999999552965164,
+      "HorizonZeroDawn.exe/ctrl_deadzone" : 0.05000000074505806,
+      "HorizonZeroDawn.exe/ctrl_sensitivity" : 0.56000041961669922,
+      "HorizonZeroDawn.exe/ctrl_toggle_key" : 256,
+      "HorizonZeroDawn.exe/ctrl_toggle_type" : 3,
+      "HorizonZeroDawn.exe/ctrl_xinput" : true,
+      "HorizonZeroDawn.exe/depth" : 0.5,
+      "HorizonZeroDawn.exe/hmd_height" : 1,
+      "HorizonZeroDawn.exe/load_xinput1" : false,
+      "HorizonZeroDawn.exe/load_xinput2" : true,
+      "HorizonZeroDawn.exe/load_xinput3" : true,
+      "HorizonZeroDawn.exe/num_user_settings" : 3,
+      "HorizonZeroDawn.exe/pitch_enable" : true,
+      "HorizonZeroDawn.exe/pitch_radius" : 2.9199976921081543,
+      "HorizonZeroDawn.exe/pose_reset_key" : 103,
+      "HorizonZeroDawn.exe/reset_xinput" : false,
+      "HorizonZeroDawn.exe/user_convergence1" : 0.019999999552965164,
+      "HorizonZeroDawn.exe/user_convergence2" : 0.019999999552965164,
+      "HorizonZeroDawn.exe/user_convergence3" : 0.019999999552965164,
+      "HorizonZeroDawn.exe/user_depth1" : 0.5,
+      "HorizonZeroDawn.exe/user_depth2" : 0.10000000149011612,
+      "HorizonZeroDawn.exe/user_depth3" : 0.25,
+      "HorizonZeroDawn.exe/user_key_type1" : 1,
+      "HorizonZeroDawn.exe/user_key_type2" : 2,
+      "HorizonZeroDawn.exe/user_key_type3" : 3,
+      "HorizonZeroDawn.exe/user_load_key1" : 97,
+      "HorizonZeroDawn.exe/user_load_key2" : 1024,
+      "HorizonZeroDawn.exe/user_load_key3" : 65536,
+      "HorizonZeroDawn.exe/user_store_key1" : 100,
+      "HorizonZeroDawn.exe/user_store_key2" : 101,
+      "HorizonZeroDawn.exe/user_store_key3" : 102,
+      "HorizonZeroDawn.exe/yaw_enable" : false
+   }
+</pre>
+</details>
+
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding left bumper
+    - A lower depth preset is active when holding the left trigger
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+- HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
 </details>
 
 
@@ -382,6 +485,7 @@ ResScaleOverride=11
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - The camera may still automatically move when it hits obstructions, so you may need to use your mouse to recenter it
