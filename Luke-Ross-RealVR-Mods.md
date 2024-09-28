@@ -107,8 +107,13 @@
     - Opening settings with VR enabled probably will crash the game
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
 ![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
-### Use this Steam Input Profile to fix camera controls - modify further as needed
-[Steam Controller Config](steam%3A//controllerconfig/1174180/3339080842)
+### Steam Input Profile to fix camera controls
+- Connect your XInput controller
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Copy this link and paste it into your web browser. Let it open Steam
+- steam://controllerconfig/1174180/3339080842
+- Select `Enable Steam Input` and then `Apply Layout`
+- Modify the settings further as desired
 ### Install RealVR mod
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Launch the game once
