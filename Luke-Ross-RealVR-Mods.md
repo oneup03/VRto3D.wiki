@@ -121,7 +121,7 @@
       "Cyberpunk2077.exe" : true,
       "Cyberpunk2077.exe/convergence" : 0.019999999552965164,
       "Cyberpunk2077.exe/ctrl_deadzone" : 0.05000000074505806,
-      "Cyberpunk2077.exe/ctrl_sensitivity" : 1,
+      "Cyberpunk2077.exe/ctrl_sensitivity" : 0.67000031471252441,
       "Cyberpunk2077.exe/ctrl_toggle_key" : 1024,
       "Cyberpunk2077.exe/ctrl_toggle_type" : 2,
       "Cyberpunk2077.exe/ctrl_xinput" : true,
