@@ -72,6 +72,7 @@
 - Run `RealConfig.bat`
     - Respond to any configuration questions as desired
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
+    - Set the VR Renderer to SteamVR/OpenVR
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high as it will affect performance
     - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
     - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts when viewing fast moving objects
@@ -82,6 +83,91 @@
 </details>
 
 # Game Specific Configurations
+
+## Cyberpunk 2077
+<details>
+<summary>Click to expand Cyberpunk 2077 Instructions</summary>
+
+### Steam Input Profile is not needed for this game since it is 1st-person primarily
+### Install RealVR mod
+- Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory
+- Run `RealConfig.bat`
+- Launch the game once
+- Open the RealVR menu using `PAUSE` and adjust these settings
+    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+    - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
+    - You can try tweaking additional settings in the `CP2077` tab as well
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![image](https://github.com/user-attachments/assets/203a1e1d-8239-434f-b9ad-1616273237b6)
+</details>
+
+- Change in-game settings:
+    - Video: `Windowed` mode
+    - Video: `Monitor` to be your second monitor if using multiple displays
+    - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
+    - Adjust others and try the Benchmark as desired
+- Exit the game
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+<pre>
+   "vrto3d_display" : {
+      "Cyberpunk2077.exe" : true,
+      "Cyberpunk2077.exe/convergence" : 0.019999999552965164,
+      "Cyberpunk2077.exe/ctrl_deadzone" : 0.05000000074505806,
+      "Cyberpunk2077.exe/ctrl_sensitivity" : 1,
+      "Cyberpunk2077.exe/ctrl_toggle_key" : 1024,
+      "Cyberpunk2077.exe/ctrl_toggle_type" : 2,
+      "Cyberpunk2077.exe/ctrl_xinput" : true,
+      "Cyberpunk2077.exe/depth" : 0.10000000149011612,
+      "Cyberpunk2077.exe/hmd_height" : 1,
+      "Cyberpunk2077.exe/load_xinput1" : false,
+      "Cyberpunk2077.exe/load_xinput2" : false,
+      "Cyberpunk2077.exe/load_xinput3" : true,
+      "Cyberpunk2077.exe/num_user_settings" : 3,
+      "Cyberpunk2077.exe/pitch_enable" : true,
+      "Cyberpunk2077.exe/pitch_radius" : 0,
+      "Cyberpunk2077.exe/pose_reset_key" : 103,
+      "Cyberpunk2077.exe/reset_xinput" : false,
+      "Cyberpunk2077.exe/user_convergence1" : 0.019999999552965164,
+      "Cyberpunk2077.exe/user_convergence2" : 0.019999999552965164,
+      "Cyberpunk2077.exe/user_convergence3" : 0.019999999552965164,
+      "Cyberpunk2077.exe/user_depth1" : 0.5,
+      "Cyberpunk2077.exe/user_depth2" : 0.10000000149011612,
+      "Cyberpunk2077.exe/user_depth3" : 0.01699967123568058,
+      "Cyberpunk2077.exe/user_key_type1" : 1,
+      "Cyberpunk2077.exe/user_key_type2" : 2,
+      "Cyberpunk2077.exe/user_key_type3" : 3,
+      "Cyberpunk2077.exe/user_load_key1" : 97,
+      "Cyberpunk2077.exe/user_load_key2" : 98,
+      "Cyberpunk2077.exe/user_load_key3" : 65536,
+      "Cyberpunk2077.exe/user_store_key1" : 100,
+      "Cyberpunk2077.exe/user_store_key2" : 101,
+      "Cyberpunk2077.exe/user_store_key3" : 102,
+      "Cyberpunk2077.exe/yaw_enable" : false,
+   }
+</pre>
+</details>
+
+- This profile sets:
+    - Pitch emulation without a radius
+    - Pitch emulation is toggled when pressing the Guide button
+    - A lower depth preset is active when holding the left trigger
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+- While driving or in 3rd person perspectives, you may want to use the Guide button to toggle off pitch emulation
+- Lower depth presets were used in this profile as higher ones make TAA ghosting more noticeable
+</details>
+
 
 ## Elden Ring
 <details>
@@ -120,6 +206,7 @@
     - Moving it left/right will cause this to occur and will also reset it on flat ground
     - Can also optionally nudge the mouse to move the camera height up/down
 </details>
+
 
 ## Western Simulator 2
 <details>
