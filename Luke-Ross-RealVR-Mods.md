@@ -68,6 +68,9 @@
 # Game Specific Configurations
 
 ## Elden Ring
+<details>
+<summary>Click to expand Western Simulator 2 Instructions</summary>
+
 - Working with Shadow of the Erdtree and Seamless Co-Op
 ### Run the game first and Configure the in-game settings as desired except for the ones below.
 - Screen Mode to `Windowed`
@@ -100,8 +103,12 @@
 - Camera will still automatically move up/down some on slopes
     - Moving it left/right will cause this to occur and will also reset it on flat ground
     - Can also optionally nudge the mouse to move the camera height up/down
+</details>
 
-## Western Simulator 2 (avoiding referencing real name)
+## Western Simulator 2
+<details>
+<summary>Click to expand Western Simulator 2 Instructions</summary>
+
 - The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
@@ -193,3 +200,4 @@ ResScaleOverride=11
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - The camera may still automatically move when it hits obstructions, so you may need to use your mouse to recenter it
+</details>
