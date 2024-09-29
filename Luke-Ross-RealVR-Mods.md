@@ -309,7 +309,7 @@
 - Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust these settings
     - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
-    - This is one of the few games that offers 16:9 aspect ratio. Select it and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
+    - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
 <summary>Click to expand RealVR Settings</summary>
