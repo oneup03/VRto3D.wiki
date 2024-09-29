@@ -94,28 +94,43 @@
 
 ### Steam Input Profile is not needed for this game since it is 1st-person primarily
 ### Install RealVR mod
-- Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory
+- Recommended to disable/replace TAA
+    - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
+```
+[Developer/FeatureToggles]
+Antialiasing = false
+ScreenSpaceReflection = false
+```
+    - Download the latest [ReShade](https://reshade.me/#download)
+    - Run the ReShade installer
+    - Browse to to your `Cyberpunk 2077\bin\x64\Cyberpunk2077.exe` then click Next
+    - Select DirectX 12 and click Next
+    - Make sure `SweetFX` is checked and click Next, Next, Finish
+- Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
+- Change in-game settings:
+    - Video: `Windowed` mode
+    - Video: Set your `Resolution` to your desired render resolution
+    - Video: `Monitor` to be your second monitor if using multiple displays
+    - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
 - Open the RealVR menu using `PAUSE` and adjust these settings
     - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - You can try tweaking additional settings in the `CP2077` tab as well
+    - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
 <details>
 <summary>Click to expand RealVR Settings</summary>
 
 ![image](https://github.com/user-attachments/assets/203a1e1d-8239-434f-b9ad-1616273237b6)
+![Screenshot 2024-09-28 204728](https://github.com/user-attachments/assets/9e96265e-675c-4c11-8cf2-0512d2cb586e)
+![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
 </details>
 
-- Change in-game settings:
-    - Video: `Windowed` mode
-    - Video: `Monitor` to be your second monitor if using multiple displays
-    - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-    - Adjust others and try the Benchmark as desired
+- Adjust Graphics settings and try the Benchmark as desired
 - Exit the game
-- Optionally [disable TAA](https://www.pcgamingwiki.com/wiki/Cyberpunk_2077#Anti-aliasing_.28AA.29) and then you can force AA in Nvidia Control Panel
 
 ### VRto3D Settings
 - Close SteamVR if it is running
@@ -123,7 +138,8 @@
     - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
 <details>
 <summary>Click to expand profile</summary>
-<pre>
+
+```
    "vrto3d_display" : {
       "Cyberpunk2077.exe" : true,
       "Cyberpunk2077.exe/convergence" : 0.019999999552965164,
@@ -159,7 +175,7 @@
       "Cyberpunk2077.exe/user_store_key3" : 102,
       "Cyberpunk2077.exe/yaw_enable" : false
    }
-</pre>
+```
 </details>
 
 - This profile sets:
@@ -224,7 +240,8 @@
     - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
 <details>
 <summary>Click to expand profile</summary>
-<pre>
+
+```
    "vrto3d_display" : {
       "eldenring.exe" : true,
       "eldenring.exe/convergence" : 0.019999999552965164,
@@ -260,7 +277,7 @@
       "eldenring.exe/user_store_key3" : 102,
       "eldenring.exe/yaw_enable" : false
    }
-</pre>
+```
 </details>
 
 - This profile sets:
@@ -333,7 +350,8 @@
     - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
 <details>
 <summary>Click to expand profile</summary>
-<pre>
+
+```
    "vrto3d_display" : {
       "GhostOfTsushima.exe" : true,
       "GhostOfTsushima.exe/convergence" : 0.019999999552965164,
@@ -369,7 +387,7 @@
       "GhostOfTsushima.exe/user_store_key3" : 102,
       "GhostOfTsushima.exe/yaw_enable" : false
    }
-</pre>
+```
 </details>
 
 - This profile sets:
@@ -428,7 +446,8 @@
     - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
 <details>
 <summary>Click to expand profile</summary>
-<pre>
+
+```
    "vrto3d_display" : {
       "HorizonZeroDawn.exe" : true,
       "HorizonZeroDawn.exe/convergence" : 0.019999999552965164,
@@ -464,7 +483,7 @@
       "HorizonZeroDawn.exe/user_store_key3" : 102,
       "HorizonZeroDawn.exe/yaw_enable" : false
    }
-</pre>
+```
 </details>
 
 - This profile sets:
@@ -536,7 +555,8 @@ ResScaleOverride=11
     - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
 <details>
 <summary>Click to expand profile</summary>
-<pre>
+
+```
    "vrto3d_display" : {
       "RDR2.exe" : true,
       "RDR2.exe/convergence" : 0.019999999552965164,
@@ -572,7 +592,7 @@ ResScaleOverride=11
       "RDR2.exe/user_store_key3" : 102,
       "RDR2.exe/yaw_enable" : false
    }
-</pre>
+```
 </details>
 
 - This profile sets:
