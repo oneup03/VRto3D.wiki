@@ -4,11 +4,11 @@
 - This section has general guidelines for how to get RealVR mods working from scratch
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
-- RealVR usually forces a 1:1 aspect ratio in the 2D game window. Don't try to change to any other ratio or you will get rendering issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so don't worry about the 2D window's resolution. Some games will work if changing to other aspect ratios, but it maybe safer to stay with 1:1
+- RealVR usually forces a 1:1 aspect ratio in the 2D game window. In most but not all games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
-- Convergence adjustments do not work with RealVR mods, so do not use Ctrl + F5/F6
+- Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
-- It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, RealVR often forces a borderless window that will cause issues with modifying RealVR settings
+- It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
 
 <details>
 <summary>Click to expand General Instructions</summary>
@@ -287,6 +287,106 @@
 </details>
 
 
+## Ghost of Tsushima
+<details>
+<summary>Click to expand Ghost of Tsushima Instructions</summary>
+
+- Opening RealVR menu with `PAUSE` when Steam Input is enabled will crash the game, so be careful
+
+### Steam Input Profile to fix camera controls
+- Connect your XInput controller
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Copy this link and paste it into your web browser. Let it open Steam
+- steam://controllerconfig/2215430/3339627693
+- Select `Enable Steam Input` and then `Apply Layout`
+- Modify the settings further as desired
+
+### Install RealVR mod
+- Disable Steam Input in Steam by clicking on the Controller Icon and then `Disable Steam Input` to avoid crashing
+- Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
+- Run `RealConfig.bat`
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Open the RealVR menu using `PAUSE` and adjust these settings
+    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+    - This is one of the few games that offers 16:9 aspect ratio. Select it and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-28 184223](https://github.com/user-attachments/assets/84b0e148-be58-4c69-a456-d5a6bfb60da3)
+![Screenshot 2024-09-28 184250](https://github.com/user-attachments/assets/e39d4df5-648f-46c9-8eea-804bbb24db3c)
+</details>
+
+- Change in-game settings:
+    - Display: Select `windowed` mode (This may take a few restarts to stick)
+    - Display: Optionally change monitor for multi-display use
+    - Graphics: `Motion Blur Strength` to `0`
+    - Graphics: `Depth of Field` to `Off`
+    - Adjust others as desired
+- Exit the game
+- Enable Steam Input in Steam by clicking on the Controller Icon and then `Enable Steam Input`
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+<pre>
+   "vrto3d_display" : {
+      "GhostOfTsushima.exe" : true,
+      "GhostOfTsushima.exe/convergence" : 0.019999999552965164,
+      "GhostOfTsushima.exe/ctrl_deadzone" : 0.05000000074505806,
+      "GhostOfTsushima.exe/ctrl_sensitivity" : 0.40000057220458984,
+      "GhostOfTsushima.exe/ctrl_toggle_key" : 8,
+      "GhostOfTsushima.exe/ctrl_toggle_type" : 3,
+      "GhostOfTsushima.exe/ctrl_xinput" : true,
+      "GhostOfTsushima.exe/depth" : 0.5,
+      "GhostOfTsushima.exe/hmd_height" : 1,
+      "GhostOfTsushima.exe/load_xinput1" : false,
+      "GhostOfTsushima.exe/load_xinput2" : true,
+      "GhostOfTsushima.exe/load_xinput3" : false,
+      "GhostOfTsushima.exe/num_user_settings" : 3,
+      "GhostOfTsushima.exe/pitch_enable" : true,
+      "GhostOfTsushima.exe/pitch_radius" : 2.5799980163574219,
+      "GhostOfTsushima.exe/pose_reset_key" : 103,
+      "GhostOfTsushima.exe/reset_xinput" : false,
+      "GhostOfTsushima.exe/user_convergence1" : 0.019999999552965164,
+      "GhostOfTsushima.exe/user_convergence2" : 0.019999999552965164,
+      "GhostOfTsushima.exe/user_convergence3" : 0.019999999552965164,
+      "GhostOfTsushima.exe/user_depth1" : 0.5,
+      "GhostOfTsushima.exe/user_depth2" : 0.10000000149011612,
+      "GhostOfTsushima.exe/user_depth3" : 0.25,
+      "GhostOfTsushima.exe/user_key_type1" : 1,
+      "GhostOfTsushima.exe/user_key_type2" : 2,
+      "GhostOfTsushima.exe/user_key_type3" : 3,
+      "GhostOfTsushima.exe/user_load_key1" : 97,
+      "GhostOfTsushima.exe/user_load_key2" : 1024,
+      "GhostOfTsushima.exe/user_load_key3" : 99,
+      "GhostOfTsushima.exe/user_store_key1" : 100,
+      "GhostOfTsushima.exe/user_store_key2" : 101,
+      "GhostOfTsushima.exe/user_store_key3" : 102,
+      "GhostOfTsushima.exe/yaw_enable" : false
+   }
+</pre>
+</details>
+
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding DPad Right
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+- You may occasionally need to adjust the camera height using your mouse
+- If the game suddenly looks very aliased, close it and SteamVR and try running the game again
+</details>
+
+
 ## Horizon Zero Dawn
 <details>
 <summary>Click to expand Horizon Zero Dawn Instructions</summary>
@@ -321,7 +421,6 @@
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
 - Exit the game
-
 
 ### VRto3D Settings
 - Close SteamVR if it is running
