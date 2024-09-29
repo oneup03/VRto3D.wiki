@@ -94,14 +94,14 @@
 
 ### Steam Input Profile is not needed for this game since it is 1st-person primarily
 ### Install RealVR mod
-- Recommended to disable/replace TAA
+- Recommended to disable TAA
     - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
 ```
 [Developer/FeatureToggles]
 Antialiasing = false
 ScreenSpaceReflection = false
 ```
-    - Download the latest [ReShade](https://reshade.me/#download)
+- Download the latest [ReShade](https://reshade.me/#download) to install SMAA/FXAA
     - Run the ReShade installer
     - Browse to to your `Cyberpunk 2077\bin\x64\Cyberpunk2077.exe` then click Next
     - Select DirectX 12 and click Next
