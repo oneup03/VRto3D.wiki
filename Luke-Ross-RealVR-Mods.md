@@ -189,7 +189,7 @@ ScreenSpaceReflection = false
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - While driving or in 3rd person perspectives, you may want to use the Guide button to toggle off pitch emulation
-- Lower depth presets were used in this profile as higher ones make TAA ghosting more noticeable
+- Lower depths were used due to how close things get to the camera
 </details>
 
 
