@@ -94,7 +94,7 @@
 
 ### Steam Input Profile is not needed for this game since it is 1st-person primarily
 ### Install RealVR mod
-- Recommended to disable TAA
+- Disable TAA
     - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
 ```
 [Developer/FeatureToggles]
