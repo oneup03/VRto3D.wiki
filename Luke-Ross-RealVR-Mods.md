@@ -75,6 +75,8 @@
 - Run `RealConfig.bat`
     - Respond to any configuration questions as desired
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
+    - Sometimes the menu won't be visible in your headset window, so you will need to use pitch emulation to look up
+    - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
     - Set the VR Renderer to SteamVR/OpenVR
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high as it will affect performance
     - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
