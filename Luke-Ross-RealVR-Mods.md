@@ -609,6 +609,7 @@ ScreenSpaceReflection = false
 <summary>Click to expand Gangsters 1 DE Instructions</summary>
 
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
+- TAA Ghosting is pretty bad in this game at higher depth settings
 
 ### Steam Input Profile to fix camera controls
 - Connect your XInput controller
