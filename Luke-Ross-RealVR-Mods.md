@@ -4,7 +4,7 @@
 - This section has general guidelines for how to get RealVR mods working from scratch
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - All RealVR mods lock normal pitching up/down of the camera and 3rd person games additionally move the camera up/down instead, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
-- RealVR usually forces a 1:1 aspect ratio in the 2D game window. In most but not all games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D
+- RealVR usually forces a 1:1 aspect ratio in the 2D game window. In some games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D regardless of the game window's aspect ratio
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
@@ -76,9 +76,10 @@
     - Respond to any configuration questions as desired
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
     - Sometimes the menu won't be visible in your headset window, so you will need to use pitch emulation to look up
+    - The menu font size can be changed by holding `Ctrl` and using `Mouse Scroll`
     - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
     - Set the VR Renderer to SteamVR/OpenVR
-    - Check render resolution (if available in the particular game mod) and ensure it isn't super high as it will affect performance
+    - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
     - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
     - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts when viewing fast moving objects
 <details>
@@ -94,7 +95,7 @@
 <details>
 <summary>Click to expand Cyberpunk 2077 Instructions</summary>
 
-### Steam Input Profile is not needed for this game since it is 1st-person primarily
+### Steam Input Profile is not needed for this game since it is primarily 1st-person
 ### Install RealVR mod
 - Disable TAA
     - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
@@ -559,7 +560,7 @@ ScreenSpaceReflection = false
       "Spider-Man.exe/ctrl_toggle_key" : 256,
       "Spider-Man.exe/ctrl_toggle_type" : 3,
       "Spider-Man.exe/ctrl_xinput" : true,
-      "Spider-Man.exe/depth" : 0.10000000149011612,
+      "Spider-Man.exe/depth" : 0.5,
       "Spider-Man.exe/hmd_height" : 1,
       "Spider-Man.exe/load_xinput1" : false,
       "Spider-Man.exe/load_xinput2" : true,
@@ -603,12 +604,103 @@ ScreenSpaceReflection = false
 </details>
 
 
+## Gangsters 1 DE
+<details>
+<summary>Click to expand Gangsters 1 DE Instructions</summary>
+
+- The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
+
+### Steam Input Profile to fix camera controls
+- Connect your XInput controller
+- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Copy this link and paste it into your web browser. Let it open Steam
+- steam://controllerconfig/1030840/3340722570
+- Select `Enable Steam Input` and then `Apply Layout`
+- Modify the settings further as desired
+### Install RealVR mod
+- Extract the contents of RealVR v5.0.2 into your game's directory
+- Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Change in-game Display settings:
+    - Set `Fullscreen, Depth of Field, Motion Blur` to `OFF`
+    - Set `Window Borders` to `ON`
+    - Set your `Resolution` to your desired render resolution
+- Open the RealVR menu using `PAUSE` and adjust these settings
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-30 124343](https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f)
+![Screenshot 2024-09-30 124444](https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397)
+</details>
+
+- Exit the game
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+
+```
+   "vrto3d_display" : {
+      "mafiadefinitiveedition.exe" : true,
+      "mafiadefinitiveedition.exe/convergence" : 0.019999999552965164,
+      "mafiadefinitiveedition.exe/ctrl_deadzone" : 0.05000000074505806,
+      "mafiadefinitiveedition.exe/ctrl_sensitivity" : 0.54000043869018555,
+      "mafiadefinitiveedition.exe/ctrl_toggle_key" : 256,
+      "mafiadefinitiveedition.exe/ctrl_toggle_type" : 3,
+      "mafiadefinitiveedition.exe/ctrl_xinput" : true,
+      "mafiadefinitiveedition.exe/depth" : 0.5,
+      "mafiadefinitiveedition.exe/hmd_height" : 1,
+      "mafiadefinitiveedition.exe/load_xinput1" : false,
+      "mafiadefinitiveedition.exe/load_xinput2" : true,
+      "mafiadefinitiveedition.exe/load_xinput3" : false,
+      "mafiadefinitiveedition.exe/num_user_settings" : 3,
+      "mafiadefinitiveedition.exe/pitch_enable" : true,
+      "mafiadefinitiveedition.exe/pitch_radius" : 2.4299981594085693,
+      "mafiadefinitiveedition.exe/pose_reset_key" : 103,
+      "mafiadefinitiveedition.exe/reset_xinput" : false,
+      "mafiadefinitiveedition.exe/user_convergence1" : 0.019999999552965164,
+      "mafiadefinitiveedition.exe/user_convergence2" : 0.019999999552965164,
+      "mafiadefinitiveedition.exe/user_convergence3" : 0.019999999552965164,
+      "mafiadefinitiveedition.exe/user_depth1" : 0.5,
+      "mafiadefinitiveedition.exe/user_depth2" : 0.10000000149011612,
+      "mafiadefinitiveedition.exe/user_depth3" : 0.25,
+      "mafiadefinitiveedition.exe/user_key_type1" : 1,
+      "mafiadefinitiveedition.exe/user_key_type2" : 2,
+      "mafiadefinitiveedition.exe/user_key_type3" : 3,
+      "mafiadefinitiveedition.exe/user_load_key1" : 97,
+      "mafiadefinitiveedition.exe/user_load_key2" : 1024,
+      "mafiadefinitiveedition.exe/user_load_key3" : 99,
+      "mafiadefinitiveedition.exe/user_store_key1" : 100,
+      "mafiadefinitiveedition.exe/user_store_key2" : 101,
+      "mafiadefinitiveedition.exe/user_store_key3" : 102,
+      "mafiadefinitiveedition.exe/yaw_enable" : false
+   }
+```
+</details>
+
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding left bumper
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+</details>
+
 
 ## Western Simulator 2
 <details>
 <summary>Click to expand Western Simulator 2 Instructions</summary>
 
-- The RealVR version for this is no longer available officially. You can search for `Western Simulator 2 VR. FREE MOD`
+- The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
@@ -625,6 +717,7 @@ ScreenSpaceReflection = false
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Launch the game once
+- Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust these settings
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -644,7 +737,6 @@ ScreenSpaceReflection = false
 BaseWindowSize=1536,864
 ResScaleOverride=11
 ```
-- Exit the game
 - Temporarily rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
 - Change Graphics options to display in `Windowed` mode at a 16:9 resolution
