@@ -525,7 +525,7 @@ ScreenSpaceReflection = false
     - Graphics: `Motion Blur Strength and Film Grain Strength` to `0`
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
-- Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
+- Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
 - Run `RealConfig.bat`
 - Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust these settings
@@ -591,7 +591,7 @@ ScreenSpaceReflection = false
     - Pitch emulation without a radius
     - Pitch emulation is disabled while holding left shoulder
     - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +`
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
 - If you do not hear a beep, VRto3D failed to load the settings profile
