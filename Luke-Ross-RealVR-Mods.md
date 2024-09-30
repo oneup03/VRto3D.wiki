@@ -501,6 +501,107 @@ ScreenSpaceReflection = false
 </details>
 
 
+## Spider-Man
+<details>
+<summary>Click to expand Spider-Man Instructions</summary>
+
+- Opening RealVR menu with `PAUSE` when Steam Input is enabled will crash the game, so be careful
+- Worst camera for any RealVR mod
+    - Camera moves around a lot so it's not possible to just replace it with HMD movement
+    - It is playable using the in-game camera's height movement and pitch emulation without a radius
+    - Pitch emulation was tuned to match full-speed camera movement up/down
+    - Slightly moving the right stick up/down will only pitch the camera and not move it up/down, so you can use this to adjust the pitch separate from the up/down as needed
+
+### Steam Input Profile not included because it makes the camera worse
+
+### Install RealVR mod
+- Disable Steam Input in Steam by clicking on the Controller Icon and then `Disable Steam Input` to avoid crashing
+- Launch the game once
+- Change in-game settings:
+    - Display: Resolution to your render resolution
+    - Display: Select `windowed` mode
+    - Display: Optionally change monitor for multi-display use
+    - Display: Aspect Ratio `16:9`
+    - Graphics: `Motion Blur Strength and Film Grain Strength` to `0`
+    - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
+    - Adjust others as desired
+- Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
+- Run `RealConfig.bat`
+- Press `PAUSE` to dismiss RealVR
+- Open the RealVR menu using `PAUSE` and adjust these settings
+    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+    - Don't touch `Target Pixels Per Degree` as it seems to default to your configured VRto3D render resolution
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences - both look pretty bad with the fast movement of this game
+    - Nothing interesting on the `Spidey` tab
+<details>
+<summary>Click to expand RealVR Settings</summary>
+
+![Screenshot 2024-09-29 195100](https://github.com/user-attachments/assets/035241b8-8e06-4f5a-9580-5151941d36ef)
+</details>
+
+- Exit the game
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
+    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
+<details>
+<summary>Click to expand profile</summary>
+
+```
+   "vrto3d_display" : {
+      "Spider-Man.exe" : true,
+      "Spider-Man.exe/convergence" : 0.019999999552965164,
+      "Spider-Man.exe/ctrl_deadzone" : 0.05000000074505806,
+      "Spider-Man.exe/ctrl_sensitivity" : 0.57000041007995605,
+      "Spider-Man.exe/ctrl_toggle_key" : 256,
+      "Spider-Man.exe/ctrl_toggle_type" : 3,
+      "Spider-Man.exe/ctrl_xinput" : true,
+      "Spider-Man.exe/depth" : 0.10000000149011612,
+      "Spider-Man.exe/hmd_height" : 1,
+      "Spider-Man.exe/load_xinput1" : false,
+      "Spider-Man.exe/load_xinput2" : true,
+      "Spider-Man.exe/load_xinput3" : false,
+      "Spider-Man.exe/num_user_settings" : 3,
+      "Spider-Man.exe/pitch_enable" : true,
+      "Spider-Man.exe/pitch_radius" : 0,
+      "Spider-Man.exe/pose_reset_key" : 103,
+      "Spider-Man.exe/reset_xinput" : false,
+      "Spider-Man.exe/user_convergence1" : 0.019999999552965164,
+      "Spider-Man.exe/user_convergence2" : 0.019999999552965164,
+      "Spider-Man.exe/user_convergence3" : 0.019999999552965164,
+      "Spider-Man.exe/user_depth1" : 0.5,
+      "Spider-Man.exe/user_depth2" : 0.10000000149011612,
+      "Spider-Man.exe/user_depth3" : 0.25,
+      "Spider-Man.exe/user_key_type1" : 1,
+      "Spider-Man.exe/user_key_type2" : 2,
+      "Spider-Man.exe/user_key_type3" : 3,
+      "Spider-Man.exe/user_load_key1" : 97,
+      "Spider-Man.exe/user_load_key2" : 1024,
+      "Spider-Man.exe/user_load_key3" : 99,
+      "Spider-Man.exe/user_store_key1" : 100,
+      "Spider-Man.exe/user_store_key2" : 101,
+      "Spider-Man.exe/user_store_key3" : 102,
+      "Spider-Man.exe/yaw_enable" : false
+   }
+```
+</details>
+
+- This profile sets:
+    - Pitch emulation without a radius
+    - Pitch emulation is disabled while holding left shoulder
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Make the game window in focus for control to work
+- You may occasionally need to adjust the camera height using your mouse
+</details>
+
+
+
 ## Western Simulator 2
 <details>
 <summary>Click to expand Western Simulator 2 Instructions</summary>
