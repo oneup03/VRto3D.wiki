@@ -87,8 +87,8 @@ ScreenSpaceReflection = false
 <details>
 <summary>Click to expand RealVR Settings</summary>
 
-![image](https://github.com/user-attachments/assets/203a1e1d-8239-434f-b9ad-1616273237b6)
-![Screenshot 2024-09-28 204728](https://github.com/user-attachments/assets/9e96265e-675c-4c11-8cf2-0512d2cb586e)
+![Screenshot 2024-10-04 223057](https://github.com/user-attachments/assets/faaeb749-502e-47d4-a416-dfcd79dcbb41)
+![Screenshot 2024-10-04 223308](https://github.com/user-attachments/assets/b85be290-909c-445b-9393-bc214e76d8b9)
 ![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
 </details>
 
