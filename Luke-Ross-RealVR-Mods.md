@@ -112,9 +112,10 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17267190/eldenring.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267678/eldenring.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
+    - hmd_height to 0 for RealVR
 
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
