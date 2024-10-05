@@ -50,7 +50,7 @@
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267186/Cyberpunk2077.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - A lower depth preset is active when holding the left trigger
     - A higher depth preset toggle when you press the guide button
@@ -115,7 +115,7 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267190/eldenring.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
@@ -169,7 +169,7 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267191/GhostOfTsushima.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
@@ -214,7 +214,7 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267194/HorizonZeroDawn.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - A medium depth preset is active when holding the left trigger
     - A lower depth preset toggle when you press the guide button
