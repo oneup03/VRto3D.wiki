@@ -24,6 +24,7 @@
     - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
 
 ![Screenshot 2024-10-04 235821](https://github.com/user-attachments/assets/14e87447-ddbe-4f82-a116-c283ecceeee8)
+
     - Sometimes the menu won't be fully visible, so try to adjust the `Normal HUD Size` to `0.8`
     - The menu font size can be changed by holding `Ctrl` and using `Mouse Scroll`
     - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
