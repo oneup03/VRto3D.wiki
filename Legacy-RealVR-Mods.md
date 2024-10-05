@@ -87,6 +87,16 @@
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - TAA Ghosting is pretty bad in this game at higher depth settings
 
+### VRto3D Settings
+- Close SteamVR if it is running
+- Save [this profile](https://github.com/user-attachments/files/17265056/mafiadefinitiveedition.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding left bumper
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+
 ### Steam Input Profile to fix camera controls
 - Connect your XInput controller
 - In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
@@ -94,6 +104,7 @@
 - steam://controllerconfig/1030840/3340722570
 - Select `Enable Steam Input` and then `Apply Layout`
 - Modify the settings further as desired
+
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
@@ -113,16 +124,6 @@
 
 - Exit the game
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17265056/mafiadefinitiveedition.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
-    - Pitch emulation with a radius
-    - Pitch emulation is disabled while holding left bumper
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
-
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
@@ -138,8 +139,19 @@
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
-
 ![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
+
+### VRto3D Settings
+- Close SteamVR if it is running
+- Save [this profile](https://github.com/user-attachments/files/17265070/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - Pitch emulation with a radius
+    - Pitch emulation is disabled while holding left bumper
+    - A lower depth preset is active when holding the left trigger
+    - Clicking the Guide button will toggle between a lower and higher depth preset
+- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+
 ### Steam Input Profile to fix camera controls
 - Connect your XInput controller
 - In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
@@ -147,6 +159,7 @@
 - steam://controllerconfig/1174180/3339080842
 - Select `Enable Steam Input` and then `Apply Layout`
 - Modify the settings further as desired
+
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
@@ -178,16 +191,6 @@ ResScaleOverride=11
 - If using multi-monitor, change the display monitor
 - Exit the game
 - Rename back to `RealVR64.dll`
-### VRto3D Settings
-- Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17265070/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
-    - Pitch emulation with a radius
-    - Pitch emulation is disabled while holding left bumper
-    - A lower depth preset is active when holding the left trigger
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
 ### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
 - If you do not hear a beep, VRto3D failed to load the settings profile
