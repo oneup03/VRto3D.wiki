@@ -8,16 +8,21 @@
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
+- These instructions are only for RealVR `v14.1.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
+- HFOV/VFOV optimizations don't work with VRto3D
 
 
 ### RealVR Installation
 - Sign up for Luke Ross' [Patreon](https://www.patreon.com/realvr/posts)
 - Download the latest RealVR release
+- If you previously installed RealVR to a game, it's a good idea to completely remove it by deleting `RealRepo` `cudart64_110.dll` `dxgi.dll` `openvr_api.dll` `RealConfig.bat` `RealVR.ini` `RealVR64.log` from the game's exe folder
 - Extract the files next to your game's exe
 - Run `RealConfig.bat`
     - Respond to any configuration questions as desired
+- Run the game
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
-    - Sometimes the menu won't be visible in your headset window, so you will need to use pitch emulation `pitch_enable` to look up
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
+    - Sometimes the menu won't be fully visible, so try to adjust the `Normal HUD Size` to `0.8`
     - The menu font size can be changed by holding `Ctrl` and using `Mouse Scroll`
     - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
     - Set the VR Renderer to OpenXR
@@ -29,7 +34,13 @@
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
 </details>
+
+- Exit the Game
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 </details>
+
+
 
 # Game Specific Configurations
 
@@ -37,8 +48,15 @@
 <details>
 <summary>Click to expand Cyberpunk 2077 Instructions</summary>
 
-### Steam Input Profile is not needed for this game since it is primarily 1st-person
-### Install RealVR mod
+### VRto3D Settings for Cyberpunk
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - A lower depth preset is active when holding the left trigger
+    - A higher depth preset toggle when you press the guide button
+    - This profile can be modified to replace the left trigger with `VK_RMOUSE`
+
+### Install RealVR mod for Cyberpunk
 - Disable TAA
     - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
 ```
@@ -51,6 +69,7 @@ ScreenSpaceReflection = false
     - Browse to to your `Cyberpunk 2077\bin\x64\Cyberpunk2077.exe` then click Next
     - Select DirectX 12 and click Next
     - Make sure `SweetFX` is checked and click Next, Next, Finish
+- Delete `dxgi.dll` from your `Cyberpunk 2077\bin\x64` directory
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
 - Launch the game once
@@ -60,11 +79,10 @@ ScreenSpaceReflection = false
     - Video: Set your `Resolution` to your desired render resolution
     - Video: `Monitor` to be your second monitor if using multiple displays
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-- Open the RealVR menu using `PAUSE` and adjust these settings
-    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
-    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-    - You can try tweaking additional settings in the `CP2077` tab as well
+    - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -76,64 +94,15 @@ ScreenSpaceReflection = false
 
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
-    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
-<details>
-<summary>Click to expand profile</summary>
-
-```
-   "vrto3d_display" : {
-      "Cyberpunk2077.exe" : true,
-      "Cyberpunk2077.exe/convergence" : 0.019999999552965164,
-      "Cyberpunk2077.exe/ctrl_deadzone" : 0.05000000074505806,
-      "Cyberpunk2077.exe/ctrl_sensitivity" : 0.67000031471252441,
-      "Cyberpunk2077.exe/ctrl_toggle_key" : 1024,
-      "Cyberpunk2077.exe/ctrl_toggle_type" : 2,
-      "Cyberpunk2077.exe/ctrl_xinput" : true,
-      "Cyberpunk2077.exe/depth" : 0.10000000149011612,
-      "Cyberpunk2077.exe/hmd_height" : 1,
-      "Cyberpunk2077.exe/load_xinput1" : false,
-      "Cyberpunk2077.exe/load_xinput2" : false,
-      "Cyberpunk2077.exe/load_xinput3" : true,
-      "Cyberpunk2077.exe/num_user_settings" : 3,
-      "Cyberpunk2077.exe/pitch_enable" : true,
-      "Cyberpunk2077.exe/pitch_radius" : 0,
-      "Cyberpunk2077.exe/pose_reset_key" : 103,
-      "Cyberpunk2077.exe/reset_xinput" : false,
-      "Cyberpunk2077.exe/user_convergence1" : 0.019999999552965164,
-      "Cyberpunk2077.exe/user_convergence2" : 0.019999999552965164,
-      "Cyberpunk2077.exe/user_convergence3" : 0.019999999552965164,
-      "Cyberpunk2077.exe/user_depth1" : 0.5,
-      "Cyberpunk2077.exe/user_depth2" : 0.10000000149011612,
-      "Cyberpunk2077.exe/user_depth3" : 0.01699967123568058,
-      "Cyberpunk2077.exe/user_key_type1" : 1,
-      "Cyberpunk2077.exe/user_key_type2" : 2,
-      "Cyberpunk2077.exe/user_key_type3" : 3,
-      "Cyberpunk2077.exe/user_load_key1" : 97,
-      "Cyberpunk2077.exe/user_load_key2" : 98,
-      "Cyberpunk2077.exe/user_load_key3" : 65536,
-      "Cyberpunk2077.exe/user_store_key1" : 100,
-      "Cyberpunk2077.exe/user_store_key2" : 101,
-      "Cyberpunk2077.exe/user_store_key3" : 102,
-      "Cyberpunk2077.exe/yaw_enable" : false
-   }
-```
-</details>
-
-- This profile sets:
-    - Pitch emulation without a radius
-    - Pitch emulation is toggled when pressing the Guide button
-    - A lower depth preset is active when holding the left trigger
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start Cyberpunk
+- It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
-- While driving or in 3rd person perspectives, you may want to use the Guide button to toggle off pitch emulation
+- If you have a multi-display setup, you can play this game with mouse & keyboard
 - Lower depths were used due to how close things get to the camera
 </details>
 
@@ -143,16 +112,12 @@ ScreenSpaceReflection = false
 <summary>Click to expand Elden Ring Instructions</summary>
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
-- Camera isn't perfect, but should be playable
 
-### Steam Input Profile to fix camera controls
-- Connect your XInput controller
-- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
-- Copy this link and paste it into your web browser. Let it open Steam
-- steam://controllerconfig/1245620/3339545669
-- Select `Enable Steam Input` and then `Apply Layout`
-- This changes Action Sets when you press `Select/Back`
-- Modify the settings further as desired
+### VRto3D Settings for Elden Ring
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - Clicking the Guide button will toggle between a lower and higher depth preset
 
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
@@ -165,11 +130,10 @@ ScreenSpaceReflection = false
     - May want to disable Ray Tracing for performance
     - Antialiasing to `low` (avoids TAA halo)
     - Motion Blur and Depth of Field to `OFF`
-    - Camera Auto Rotation and Camera Auto Wall Recovery to `OFF`
 - Load your save game
-- Open the RealVR menu using `PAUSE` and adjust these settings
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Have to click the top button on the Quick Menu to get to main settings
-    - When changing to `OpenVR` render, you may additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -179,58 +143,9 @@ ScreenSpaceReflection = false
 ![Screenshot 2024-09-28 151314](https://github.com/user-attachments/assets/f617a150-b85c-4bf7-9ab6-b3262e3b71dc)
 </details>
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
-    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
-<details>
-<summary>Click to expand profile</summary>
-
-```
-   "vrto3d_display" : {
-      "eldenring.exe" : true,
-      "eldenring.exe/convergence" : 0.019999999552965164,
-      "eldenring.exe/ctrl_deadzone" : 0.05000000074505806,
-      "eldenring.exe/ctrl_sensitivity" : 0.50999981164932251,
-      "eldenring.exe/ctrl_toggle_key" : 32,
-      "eldenring.exe/ctrl_toggle_type" : 2,
-      "eldenring.exe/ctrl_xinput" : true,
-      "eldenring.exe/depth" : 0.5,
-      "eldenring.exe/hmd_height" : 1,
-      "eldenring.exe/load_xinput1" : false,
-      "eldenring.exe/load_xinput2" : true,
-      "eldenring.exe/load_xinput3" : false,
-      "eldenring.exe/num_user_settings" : 3,
-      "eldenring.exe/pitch_enable" : true,
-      "eldenring.exe/pitch_radius" : 3.2899973392486572,
-      "eldenring.exe/pose_reset_key" : 103,
-      "eldenring.exe/reset_xinput" : false,
-      "eldenring.exe/user_convergence1" : 0.019999999552965164,
-      "eldenring.exe/user_convergence2" : 0.019999999552965164,
-      "eldenring.exe/user_convergence3" : 0.019999999552965164,
-      "eldenring.exe/user_depth1" : 0.5,
-      "eldenring.exe/user_depth2" : 0.10000000149011612,
-      "eldenring.exe/user_depth3" : 0.25,
-      "eldenring.exe/user_key_type1" : 1,
-      "eldenring.exe/user_key_type2" : 2,
-      "eldenring.exe/user_key_type3" : 3,
-      "eldenring.exe/user_load_key1" : 97,
-      "eldenring.exe/user_load_key2" : 1024,
-      "eldenring.exe/user_load_key3" : 99,
-      "eldenring.exe/user_store_key1" : 100,
-      "eldenring.exe/user_store_key2" : 101,
-      "eldenring.exe/user_store_key3" : 102,
-      "eldenring.exe/yaw_enable" : false
-   }
-```
-</details>
-
-- This profile sets:
-    - Pitch emulation with a radius
-    - Pitch emulation is toggled when pressing Select/Back
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
+- Exit the game
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
 - Extract the files into your game directory next to `eldenring.exe`
@@ -239,13 +154,10 @@ ScreenSpaceReflection = false
 - Use `ersc_launcher.exe` when running the game
     - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
 
-### Start Elden Ring and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start Elden Ring
+- It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Camera will still automatically move up/down some on slopes
-    - Moving it left/right will cause this to occur and will also reset it on flat ground
-    - Can also optionally nudge the mouse to move the camera height up/down
-    - The in-game `Reset Camera y-axis` option may also help, but may interfere with lock-on
 </details>
 
 
@@ -253,24 +165,27 @@ ScreenSpaceReflection = false
 <details>
 <summary>Click to expand Ghost of Tsushima Instructions</summary>
 
-- Opening RealVR menu with `PAUSE` when Steam Input is enabled will crash the game, so be careful
+- Steam overlay will conflict with RealVR and crash this game
 
-### Steam Input Profile to fix camera controls
-- Connect your XInput controller
-- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
-- Copy this link and paste it into your web browser. Let it open Steam
-- steam://controllerconfig/2215430/3339627693
-- Select `Enable Steam Input` and then `Apply Layout`
-- Modify the settings further as desired
+### VRto3D Settings for Ghost of Tsushima
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - Clicking the Guide button will toggle between a lower and higher depth preset
 
-### Install RealVR mod
-- Disable Steam Input in Steam by clicking on the Controller Icon and then `Disable Steam Input` to avoid crashing
+### Install RealVR mod for Ghost of Tsushima
 - Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
 - Run `RealConfig.bat`
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust these settings
-    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+- Change in-game settings:
+    - Display: Select `windowed` mode (This may take a few restarts to stick)
+    - Display: Optionally change monitor for multi-display use
+    - Graphics: `Motion Blur Strength` to `0`
+    - Graphics: `Depth of Field` to `Off`
+    - Adjust others as desired
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
@@ -280,72 +195,15 @@ ScreenSpaceReflection = false
 ![Screenshot 2024-09-28 184250](https://github.com/user-attachments/assets/e39d4df5-648f-46c9-8eea-804bbb24db3c)
 </details>
 
-- Change in-game settings:
-    - Display: Select `windowed` mode (This may take a few restarts to stick)
-    - Display: Optionally change monitor for multi-display use
-    - Graphics: `Motion Blur Strength` to `0`
-    - Graphics: `Depth of Field` to `Off`
-    - Adjust others as desired
 - Exit the game
-- Enable Steam Input in Steam by clicking on the Controller Icon and then `Enable Steam Input`
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
-    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
-<details>
-<summary>Click to expand profile</summary>
-
-```
-   "vrto3d_display" : {
-      "GhostOfTsushima.exe" : true,
-      "GhostOfTsushima.exe/convergence" : 0.019999999552965164,
-      "GhostOfTsushima.exe/ctrl_deadzone" : 0.05000000074505806,
-      "GhostOfTsushima.exe/ctrl_sensitivity" : 0.40000057220458984,
-      "GhostOfTsushima.exe/ctrl_toggle_key" : 8,
-      "GhostOfTsushima.exe/ctrl_toggle_type" : 3,
-      "GhostOfTsushima.exe/ctrl_xinput" : true,
-      "GhostOfTsushima.exe/depth" : 0.5,
-      "GhostOfTsushima.exe/hmd_height" : 1,
-      "GhostOfTsushima.exe/load_xinput1" : false,
-      "GhostOfTsushima.exe/load_xinput2" : true,
-      "GhostOfTsushima.exe/load_xinput3" : false,
-      "GhostOfTsushima.exe/num_user_settings" : 3,
-      "GhostOfTsushima.exe/pitch_enable" : true,
-      "GhostOfTsushima.exe/pitch_radius" : 2.5799980163574219,
-      "GhostOfTsushima.exe/pose_reset_key" : 103,
-      "GhostOfTsushima.exe/reset_xinput" : false,
-      "GhostOfTsushima.exe/user_convergence1" : 0.019999999552965164,
-      "GhostOfTsushima.exe/user_convergence2" : 0.019999999552965164,
-      "GhostOfTsushima.exe/user_convergence3" : 0.019999999552965164,
-      "GhostOfTsushima.exe/user_depth1" : 0.5,
-      "GhostOfTsushima.exe/user_depth2" : 0.10000000149011612,
-      "GhostOfTsushima.exe/user_depth3" : 0.25,
-      "GhostOfTsushima.exe/user_key_type1" : 1,
-      "GhostOfTsushima.exe/user_key_type2" : 2,
-      "GhostOfTsushima.exe/user_key_type3" : 3,
-      "GhostOfTsushima.exe/user_load_key1" : 97,
-      "GhostOfTsushima.exe/user_load_key2" : 1024,
-      "GhostOfTsushima.exe/user_load_key3" : 99,
-      "GhostOfTsushima.exe/user_store_key1" : 100,
-      "GhostOfTsushima.exe/user_store_key2" : 101,
-      "GhostOfTsushima.exe/user_store_key3" : 102,
-      "GhostOfTsushima.exe/yaw_enable" : false
-   }
-```
-</details>
-
-- This profile sets:
-    - Pitch emulation with a radius
-    - Pitch emulation is disabled while holding DPad Right
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start Ghost of Tsushima
+- It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
-- You may occasionally need to adjust the camera height using your mouse
 - If the game suddenly looks very aliased, close it and SteamVR and try running the game again
 </details>
 
@@ -354,21 +212,30 @@ ScreenSpaceReflection = false
 <details>
 <summary>Click to expand Horizon Zero Dawn Instructions</summary>
 
-### Steam Input Profile to fix camera controls
-- Connect your XInput controller
-- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
-- Copy this link and paste it into your web browser. Let it open Steam
-- steam://controllerconfig/1151640/3339613919
-- Select `Enable Steam Input` and then `Apply Layout`
-- Modify the settings further as desired
+### VRto3D Settings for Horizon Zero Dawn
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - A medium depth preset is active when holding the left trigger
+    - A lower depth preset toggle when you press the guide button
 
-### Install RealVR mod
+### Install RealVR mod for Horizon Zero Dawn
 - Extract the contents of RealVR into your `Horizon Zero Dawn` directory
 - Run `RealConfig.bat`
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust these settings
-    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
+- Change in-game settings:
+    - Aspect ratio `1:1` is necessary or cutscenes will render with chonky characters
+    - Choose your render resolution
+    - Adaptive performance FPS `120fps`
+    - FPS limit `Unlimited`
+    - Display mode `Borderless`
+    - VSync `Off`
+    - Optionally change Monitor for multi-display
+    - Graphics: Disable `Motion Blur`
+    - Adjust others as desired
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -377,68 +244,12 @@ ScreenSpaceReflection = false
 ![Screenshot 2024-09-28 173512](https://github.com/user-attachments/assets/33b13d7a-e36e-4999-97bd-14edc759884a)
 </details>
 
-- Change in-game settings:
-    - Necessary to use a 1:1 aspect ratio or cutscenes will render with chonky characters
-    - Recommended settings (choose your own resolution)
-![Screenshot 2024-09-28 174625](https://github.com/user-attachments/assets/5c7c12f1-8f80-4ba3-ae47-43866de64344)
-    - Graphics: Disable `Motion Blur`
-    - Adjust others as desired
 - Exit the game
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
-    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
-<details>
-<summary>Click to expand profile</summary>
-
-```
-   "vrto3d_display" : {
-      "HorizonZeroDawn.exe" : true,
-      "HorizonZeroDawn.exe/convergence" : 0.019999999552965164,
-      "HorizonZeroDawn.exe/ctrl_deadzone" : 0.05000000074505806,
-      "HorizonZeroDawn.exe/ctrl_sensitivity" : 0.56000041961669922,
-      "HorizonZeroDawn.exe/ctrl_toggle_key" : 256,
-      "HorizonZeroDawn.exe/ctrl_toggle_type" : 3,
-      "HorizonZeroDawn.exe/ctrl_xinput" : true,
-      "HorizonZeroDawn.exe/depth" : 0.5,
-      "HorizonZeroDawn.exe/hmd_height" : 1,
-      "HorizonZeroDawn.exe/load_xinput1" : false,
-      "HorizonZeroDawn.exe/load_xinput2" : true,
-      "HorizonZeroDawn.exe/load_xinput3" : true,
-      "HorizonZeroDawn.exe/num_user_settings" : 3,
-      "HorizonZeroDawn.exe/pitch_enable" : true,
-      "HorizonZeroDawn.exe/pitch_radius" : 2.9199976921081543,
-      "HorizonZeroDawn.exe/pose_reset_key" : 103,
-      "HorizonZeroDawn.exe/reset_xinput" : false,
-      "HorizonZeroDawn.exe/user_convergence1" : 0.019999999552965164,
-      "HorizonZeroDawn.exe/user_convergence2" : 0.019999999552965164,
-      "HorizonZeroDawn.exe/user_convergence3" : 0.019999999552965164,
-      "HorizonZeroDawn.exe/user_depth1" : 0.5,
-      "HorizonZeroDawn.exe/user_depth2" : 0.10000000149011612,
-      "HorizonZeroDawn.exe/user_depth3" : 0.25,
-      "HorizonZeroDawn.exe/user_key_type1" : 1,
-      "HorizonZeroDawn.exe/user_key_type2" : 2,
-      "HorizonZeroDawn.exe/user_key_type3" : 3,
-      "HorizonZeroDawn.exe/user_load_key1" : 97,
-      "HorizonZeroDawn.exe/user_load_key2" : 1024,
-      "HorizonZeroDawn.exe/user_load_key3" : 65536,
-      "HorizonZeroDawn.exe/user_store_key1" : 100,
-      "HorizonZeroDawn.exe/user_store_key2" : 101,
-      "HorizonZeroDawn.exe/user_store_key3" : 102,
-      "HorizonZeroDawn.exe/yaw_enable" : false
-   }
-```
-</details>
-
-- This profile sets:
-    - Pitch emulation with a radius
-    - Pitch emulation is disabled while holding left bumper
-    - A lower depth preset is active when holding the left trigger
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start Horizon Zero Dawn
+- It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
@@ -450,33 +261,33 @@ ScreenSpaceReflection = false
 <details>
 <summary>Click to expand Spider-Man Instructions</summary>
 
-- Opening RealVR menu with `PAUSE` when Steam Input is enabled will crash the game, so be careful
-- Worst camera for any RealVR mod
-    - Camera moves around a lot so it's not possible to just replace it with HMD movement
-    - It is playable using the in-game camera's height movement and pitch emulation without a radius
-    - Pitch emulation was tuned to match full-speed camera movement up/down
-    - Slightly moving the right stick up/down will only pitch the camera and not move it up/down, so you can use this to adjust the pitch separate from the up/down as needed
+- Steam overlay will conflict with RealVR and crash this game
+- RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
 
-### Steam Input Profile not included because it makes the camera worse
+### VRto3D Settings for Spider-Man
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - Clicking the Guide button will toggle between a lower and higher depth preset
 
-### Install RealVR mod
-- Disable Steam Input in Steam by clicking on the Controller Icon and then `Disable Steam Input` to avoid crashing
+### Install RealVR mod for Spider-Man
+- Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
+- Run `RealConfig.bat`
 - Launch the game once
 - Change in-game settings:
-    - Display: Resolution to your render resolution
+    - Display: DO NOT TOUCH RESOLUTION OR ASPECT RATIO
     - Display: Select `windowed` mode
     - Display: Optionally change monitor for multi-display use
-    - Display: Aspect Ratio `16:9`
+    - Display: Set Upscale Method to `OFF`
+    - Display: Set Anti-Aliasing to `SMAA`
     - Graphics: `Motion Blur Strength and Film Grain Strength` to `0`
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
-- Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
-- Run `RealConfig.bat`
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust these settings
-    - When changing to `OpenVR` render, you will additionally have to select `I know what I'm doing` and `Don't Show Again` and `Always Ignore`
-    - Don't touch `Target Pixels Per Degree` as it seems to default to your configured VRto3D render resolution
-    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences - both look pretty bad with the fast movement of this game
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
+    - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -485,62 +296,12 @@ ScreenSpaceReflection = false
 </details>
 
 - Exit the game
+- Open `RealVR.ini` and add this line under `[RVR]`
+    - `IgnorePosesFor3DDisplaySupport=1`
 
-### VRto3D Settings
-- Close SteamVR if it is running
-- Copy this profile into your `Steam\config\steamvr.vrsettings` only copy the contents inside `{ }` if you already have a `"vrto3d_display"` entry.
-    - This has to be in proper JSON format, so make sure that `"vrto3d_display"` is inside the main outer `{ }` and that there's a comma on the entry preceding it.
-<details>
-<summary>Click to expand profile</summary>
-
-```
-   "vrto3d_display" : {
-      "Spider-Man.exe" : true,
-      "Spider-Man.exe/convergence" : 0.019999999552965164,
-      "Spider-Man.exe/ctrl_deadzone" : 0.05000000074505806,
-      "Spider-Man.exe/ctrl_sensitivity" : 0.57000041007995605,
-      "Spider-Man.exe/ctrl_toggle_key" : 256,
-      "Spider-Man.exe/ctrl_toggle_type" : 3,
-      "Spider-Man.exe/ctrl_xinput" : true,
-      "Spider-Man.exe/depth" : 0.5,
-      "Spider-Man.exe/hmd_height" : 1,
-      "Spider-Man.exe/load_xinput1" : false,
-      "Spider-Man.exe/load_xinput2" : true,
-      "Spider-Man.exe/load_xinput3" : false,
-      "Spider-Man.exe/num_user_settings" : 3,
-      "Spider-Man.exe/pitch_enable" : true,
-      "Spider-Man.exe/pitch_radius" : 0,
-      "Spider-Man.exe/pose_reset_key" : 103,
-      "Spider-Man.exe/reset_xinput" : false,
-      "Spider-Man.exe/user_convergence1" : 0.019999999552965164,
-      "Spider-Man.exe/user_convergence2" : 0.019999999552965164,
-      "Spider-Man.exe/user_convergence3" : 0.019999999552965164,
-      "Spider-Man.exe/user_depth1" : 0.5,
-      "Spider-Man.exe/user_depth2" : 0.10000000149011612,
-      "Spider-Man.exe/user_depth3" : 0.25,
-      "Spider-Man.exe/user_key_type1" : 1,
-      "Spider-Man.exe/user_key_type2" : 2,
-      "Spider-Man.exe/user_key_type3" : 3,
-      "Spider-Man.exe/user_load_key1" : 97,
-      "Spider-Man.exe/user_load_key2" : 1024,
-      "Spider-Man.exe/user_load_key3" : 99,
-      "Spider-Man.exe/user_store_key1" : 100,
-      "Spider-Man.exe/user_store_key2" : 101,
-      "Spider-Man.exe/user_store_key3" : 102,
-      "Spider-Man.exe/yaw_enable" : false
-   }
-```
-</details>
-
-- This profile sets:
-    - Pitch emulation without a radius
-    - Pitch emulation is disabled while holding left shoulder
-    - Clicking the Guide button will toggle between a lower and higher depth preset
-- Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +`
-- Adjust the `ctrl_deadzone` in the profile for your controller if desired
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Start Spider-Man
+- It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
-- You may occasionally need to adjust the camera height using your mouse
 </details>
