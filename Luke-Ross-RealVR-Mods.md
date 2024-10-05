@@ -266,7 +266,7 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17267382/Spider-Man.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
