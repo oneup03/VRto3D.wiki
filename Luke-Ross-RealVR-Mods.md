@@ -84,7 +84,7 @@ ScreenSpaceReflection = false
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
-<details>
+    - <details>
 <summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-10-04 223057](https://github.com/user-attachments/assets/faaeb749-502e-47d4-a416-dfcd79dcbb41)
