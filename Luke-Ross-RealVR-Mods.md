@@ -292,7 +292,7 @@ ScreenSpaceReflection = false
 <details>
 <summary>Click to expand RealVR Settings</summary>
 
-![Screenshot 2024-09-29 195100](https://github.com/user-attachments/assets/035241b8-8e06-4f5a-9580-5151941d36ef)
+![Screenshot 2024-10-05 150507](https://github.com/user-attachments/assets/7894b1b5-1928-4cd1-aa4f-34b91230bc5b)
 </details>
 
 - Exit the game
