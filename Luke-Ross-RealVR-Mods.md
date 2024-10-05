@@ -21,7 +21,6 @@
     - Respond to any configuration questions as desired
 - Run the game
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood` ![Screenshot 2024-10-04 235821](https://github.com/user-attachments/assets/14e87447-ddbe-4f82-a116-c283ecceeee8)
     - Sometimes the menu won't be fully visible, so try to adjust the `Normal HUD Size` to `0.8`
     - The menu font size can be changed by holding `Ctrl` and using `Mouse Scroll`
     - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
@@ -36,7 +35,8 @@
 </details>
 
 - Exit the Game
-- Open `RealVR.ini` and add this line under `[RVR]`
+- This should be automatic, but if you don't have normal camera control in-game
+    - Open `RealVR.ini` and add this line under `[RVR]`
     - `IgnorePosesFor3DDisplaySupport=1`
 </details>
 
@@ -80,7 +80,6 @@ ScreenSpaceReflection = false
     - Video: `Monitor` to be your second monitor if using multiple displays
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
@@ -94,8 +93,6 @@ ScreenSpaceReflection = false
 
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game
-- Open `RealVR.ini` and add this line under `[RVR]`
-    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### Start Cyberpunk
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -132,7 +129,6 @@ ScreenSpaceReflection = false
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
@@ -144,8 +140,6 @@ ScreenSpaceReflection = false
 </details>
 
 - Exit the game
-- Open `RealVR.ini` and add this line under `[RVR]`
-    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
 - Extract the files into your game directory next to `eldenring.exe`
@@ -185,7 +179,6 @@ ScreenSpaceReflection = false
     - Graphics: `Depth of Field` to `Off`
     - Adjust others as desired
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
@@ -196,8 +189,6 @@ ScreenSpaceReflection = false
 </details>
 
 - Exit the game
-- Open `RealVR.ini` and add this line under `[RVR]`
-    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### Start Ghost of Tsushima
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -235,7 +226,6 @@ ScreenSpaceReflection = false
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 <details>
 <summary>Click to expand RealVR Settings</summary>
@@ -245,8 +235,6 @@ ScreenSpaceReflection = false
 </details>
 
 - Exit the game
-- Open `RealVR.ini` and add this line under `[RVR]`
-    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### Start Horizon Zero Dawn
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -285,7 +273,6 @@ ScreenSpaceReflection = false
     - Adjust others as desired
 - Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
-    - You may get a `SteamVR detected` message. Select `Don't Show Again` and `Understood`
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
@@ -296,8 +283,6 @@ ScreenSpaceReflection = false
 </details>
 
 - Exit the game
-- Open `RealVR.ini` and add this line under `[RVR]`
-    - `IgnorePosesFor3DDisplaySupport=1`
 
 ### Start Spider-Man
 - It should also start up your VRto3D driver and display in 3D on your screen
