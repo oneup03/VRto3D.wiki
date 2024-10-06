@@ -23,7 +23,7 @@
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
     - Sometimes the menu won't be fully visible, so try to adjust the `Normal HUD Size` to `0.8`
     - The menu font size can be changed by holding `Ctrl` and using `Mouse Scroll`
-    - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter`
+    - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter` and `Space`
     - Set the VR Renderer to OpenXR
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
     - `Legacy AER` render mode has the least amount of artifacts but is less smooth
@@ -34,6 +34,7 @@
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
 </details>
 
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
 - Exit the Game
 - This should be automatic, but if you don't have normal camera control in-game
     - Open `RealVR.ini` and add this line under `[RVR]`
@@ -215,6 +216,7 @@ ScreenSpaceReflection = false
 - Run `RealConfig.bat`
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
+- Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals and use the Game Window for controls
 - Change in-game settings:
     - Aspect ratio `1:1` is necessary or cutscenes will render with chonky characters
     - Choose your render resolution
