@@ -34,7 +34,7 @@
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
 </details>
 
-- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 - Exit the Game
 - This should be automatic, but if you don't have normal camera control in-game
     - Open `RealVR.ini` and add this line under `[RVR]`
@@ -153,7 +153,7 @@ ScreenSpaceReflection = false
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 </details>
 
 
@@ -245,7 +245,7 @@ ScreenSpaceReflection = false
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
-- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 </details>
 
 
