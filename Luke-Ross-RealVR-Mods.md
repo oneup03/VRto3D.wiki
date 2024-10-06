@@ -153,6 +153,7 @@ ScreenSpaceReflection = false
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
 </details>
 
 
@@ -216,7 +217,7 @@ ScreenSpaceReflection = false
 - Run `RealConfig.bat`
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
-- Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals and use the Game Window for controls
+- Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals (press `Ctrl+F8` to foreground it) and use the Game Window for controls
 - Change in-game settings:
     - Aspect ratio `1:1` is necessary or cutscenes will render with chonky characters
     - Choose your render resolution
@@ -244,6 +245,7 @@ ScreenSpaceReflection = false
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
+- If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click the `Stop VR` then waiting a bit and then clicking `Start VR` again
 </details>
 
 
