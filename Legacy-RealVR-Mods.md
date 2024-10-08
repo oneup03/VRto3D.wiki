@@ -12,6 +12,7 @@
 
 <details>
 <summary>Click to expand General Instructions</summary>
+<div>
 
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any Legacy RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
@@ -76,6 +77,7 @@
 - Set the VR Renderer to SteamVR/OpenVR
 - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
 - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
+</div>
 </details>
 
 # Game Specific Configurations
