@@ -107,7 +107,6 @@
 - Open the RealVR menu using `PAUSE` and adjust these settings
 <details>
 <summary>Click to expand RealVR Settings</summary>
-<img>https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f</img>
 <img src="https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f" alt="Screenshot 2024-09-30 124343">
 <img src="https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397" alt="Screenshot 2024-09-30 124444">
 </details>
@@ -121,9 +120,6 @@
 
 
 ## Western Simulator 2
-<details>
-<summary>Click to expand Western Simulator 2 Instructions</summary>
-
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
@@ -158,9 +154,8 @@
 - Open the RealVR menu using `PAUSE` and adjust these settings
 <details>
 <summary>Click to expand RealVR Settings</summary>
-
-![Screenshot 2024-09-28 001236](https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c)
-![Screenshot 2024-09-28 001356](https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3)
+<img src="https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c" alt="Screenshot 2024-09-28 001236">
+<img src="https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3" alt="Screenshot 2024-09-28 001356">
 </details>
 
 - Press `PAUSE` to close the RealVR window and then quit the game
@@ -187,4 +182,3 @@ ResScaleOverride=11
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - The camera may still automatically move when it hits obstructions, so you may need to use your mouse to recenter it
-</details>
