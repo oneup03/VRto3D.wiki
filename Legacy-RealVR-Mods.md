@@ -10,10 +10,6 @@
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
 
-<details>
-<summary>Click to expand General Instructions</summary>
-<div>
-
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any Legacy RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
 - `ctrl_toggle_key` This toggles on/off HMD pitch control. If a game has a radial menu that uses the right stick, you want to set this to the XInput button that pulls up the radial menu. If you only occasionally need to toggle off pitch control, set this to Start/Select/Guide. [Button Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h)
@@ -54,9 +50,6 @@
 - Back out until the window closes
 
 ### XInput blocking using XInput Plus (Only try this as a last resort)
-<details>
-<summary>XInput Plus Instructions</summary>
-
 - Download [XInput Plus](https://0dd14lab.net/bin/xinputplus/) and extract it to a folder
 - This tool will allow you to disable the y-axis output of your XInput controller. This will cause issues in games that use the right joystick for a weapon wheel, map zoom, etc
 - Download the tool and run it
@@ -67,7 +60,6 @@
 - Click Apply
 - Try running the game and you should hear an audible **BEEP** to indicate that the tool is working. If nothing is heard, try a different XInput version
 - Load in game and verify that the right stick's y-axis does nothing. Sometimes the tool isn't able to block it and you're out of luck.
-</details>
 
 ### RealVR Notes
 - The RealVR menu can usually be pulled up in-game using the `PAUSE` key
@@ -77,15 +69,11 @@
 - Set the VR Renderer to SteamVR/OpenVR
 - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
 - It seems that `Legacy AER` mode works best for 3D with the least amount of artifacts but is less smooth and you may experience eye flipping
-</div>
-</details>
+
 
 # Game Specific Configurations
 
 ## Gangsters 1 DE
-<details>
-<summary>Click to expand Gangsters 1 DE Instructions</summary>
-
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - TAA Ghosting is pretty bad in this game at higher depth settings
 
@@ -119,9 +107,8 @@
 - Open the RealVR menu using `PAUSE` and adjust these settings
 <details>
 <summary>Click to expand RealVR Settings</summary>
-
-![Screenshot 2024-09-30 124343](https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f)
-![Screenshot 2024-09-30 124444](https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397)
+<img>https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f</img>
+<img>https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397</img>
 </details>
 
 - Exit the game
@@ -130,7 +117,6 @@
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
-</details>
 
 
 ## Western Simulator 2
