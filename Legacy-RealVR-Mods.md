@@ -108,7 +108,8 @@
 <details>
 <summary>Click to expand RealVR Settings</summary>
 <img>https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f</img>
-<img>https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397</img>
+<img src="https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f" alt="Screenshot 2024-09-30 124343">
+<img src="https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397" alt="Screenshot 2024-09-30 124444">
 </details>
 
 - Exit the game
