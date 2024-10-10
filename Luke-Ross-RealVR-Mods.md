@@ -28,26 +28,27 @@
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
     - `Legacy AER` render mode has the least amount of artifacts but is less smooth
     - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts when viewing fast moving objects
-<details>
-<summary>Blocky Tearing Artifacts</summary>
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
-</details>
 
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 - Exit the Game
 - This should be automatic, but if you don't have normal camera control in-game
     - Open `RealVR.ini` and add this line under `[RVR]`
     - `IgnorePosesFor3DDisplaySupport=1`
-</details>
 
 
 
 # Game Specific Configurations
 
+- [Cyberpunk 2077](#cyberpunk-2077)
+- [Elden Ring](#elden-ring)
+- [Ghost of Tsushima](#ghost-of-tsushima)
+- [Horizon Zero Dawn](#horizon-zero-dawn)
+- [Spider-Man](#spider-man)
+
+
 ## Cyberpunk 2077
-<details>
-<summary>Click to expand Cyberpunk 2077 Instructions</summary>
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
@@ -84,13 +85,12 @@ ScreenSpaceReflection = false
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
-<details>
-<summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-10-05 145055](https://github.com/user-attachments/assets/269d0313-a81a-40b8-ae31-cf45f1047ef3)
+
 ![Screenshot 2024-10-04 223308](https://github.com/user-attachments/assets/b85be290-909c-445b-9393-bc214e76d8b9)
+
 ![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
-</details>
 
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game
@@ -102,12 +102,9 @@ ScreenSpaceReflection = false
 - Make the game window in focus for control to work
 - If you have a multi-display setup, you can play this game with mouse & keyboard
 - Lower depths were used due to how close things get to the camera
-</details>
 
 
 ## Elden Ring
-<details>
-<summary>Click to expand Elden Ring Instructions</summary>
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
 
@@ -132,13 +129,12 @@ ScreenSpaceReflection = false
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-<details>
-<summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-09-28 151237](https://github.com/user-attachments/assets/0546b7f7-8356-4788-92d2-59a35bd2e1de)
+
 ![Screenshot 2024-10-05 143645](https://github.com/user-attachments/assets/7b2036b3-185d-44dd-a079-83221ea9a076)
+
 ![Screenshot 2024-09-28 151314](https://github.com/user-attachments/assets/f617a150-b85c-4bf7-9ab6-b3262e3b71dc)
-</details>
 
 - Exit the game
 
@@ -154,12 +150,9 @@ ScreenSpaceReflection = false
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
-</details>
 
 
 ## Ghost of Tsushima
-<details>
-<summary>Click to expand Ghost of Tsushima Instructions</summary>
 
 - Steam overlay will conflict with RealVR and crash this game
 
@@ -183,12 +176,10 @@ ScreenSpaceReflection = false
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-<details>
-<summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-10-05 144806](https://github.com/user-attachments/assets/c610a2f2-7686-4a3a-ba54-69d1e1b1e299)
+
 ![Screenshot 2024-09-28 184250](https://github.com/user-attachments/assets/e39d4df5-648f-46c9-8eea-804bbb24db3c)
-</details>
 
 - Exit the game
 
@@ -198,12 +189,9 @@ ScreenSpaceReflection = false
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
 - If the game suddenly looks very aliased, close it and SteamVR and try running the game again
-</details>
 
 
 ## Horizon Zero Dawn
-<details>
-<summary>Click to expand Horizon Zero Dawn Instructions</summary>
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
@@ -230,12 +218,10 @@ ScreenSpaceReflection = false
     - Adjust others as desired
 - Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-<details>
-<summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-10-05 145738](https://github.com/user-attachments/assets/bb593404-a430-48b1-8017-9a8ccb6e7343)
+
 ![Screenshot 2024-09-28 173512](https://github.com/user-attachments/assets/33b13d7a-e36e-4999-97bd-14edc759884a)
-</details>
 
 - Exit the game
 
@@ -246,12 +232,9 @@ ScreenSpaceReflection = false
 - Make the game window in focus for control to work
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
-</details>
 
 
 ## Spider-Man
-<details>
-<summary>Click to expand Spider-Man Instructions</summary>
 
 - Steam overlay will conflict with RealVR and crash this game
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
@@ -280,11 +263,8 @@ ScreenSpaceReflection = false
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
-<details>
-<summary>Click to expand RealVR Settings</summary>
 
 ![Screenshot 2024-10-05 150507](https://github.com/user-attachments/assets/7894b1b5-1928-4cd1-aa4f-34b91230bc5b)
-</details>
 
 - Exit the game
 
@@ -293,4 +273,3 @@ ScreenSpaceReflection = false
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
-</details>
