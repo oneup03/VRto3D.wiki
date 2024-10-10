@@ -105,11 +105,10 @@
     - Set `Window Borders` to `ON`
     - Set your `Resolution` to your desired render resolution
 - Open the RealVR menu using `PAUSE` and adjust these settings
-<details>
-<summary>Click to expand RealVR Settings</summary>
-<img src="https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f" alt="Screenshot 2024-09-30 124343">
-<img src="https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397" alt="Screenshot 2024-09-30 124444">
-</details>
+
+![Screenshot 2024-09-30 124343](https://github.com/user-attachments/assets/1de0e2ee-164a-458e-9a8b-493aa40dda8f)
+
+![Screenshot 2024-09-30 124444](https://github.com/user-attachments/assets/f3a4d90d-a503-4314-9ba9-f2d1c711f397)
 
 - Exit the game
 
@@ -152,11 +151,10 @@
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Open the RealVR menu using `PAUSE` and adjust these settings
-<details>
-<summary>Click to expand RealVR Settings</summary>
-<img src="https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c" alt="Screenshot 2024-09-28 001236">
-<img src="https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3" alt="Screenshot 2024-09-28 001356">
-</details>
+
+![Screenshot 2024-09-28 001236](https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c)
+
+![Screenshot 2024-09-28 001356](https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3)
 
 - Press `PAUSE` to close the RealVR window and then quit the game
 - Edit `commandline.txt` and add these lines with your desired render resolution:
