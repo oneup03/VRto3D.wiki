@@ -74,6 +74,7 @@ ScreenSpaceReflection = false
 - Delete `dxgi.dll` from your `Cyberpunk 2077\bin\x64` directory
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
+- Download [CyberpunkIni.zip](https://github.com/user-attachments/files/17350502/CyberpunkIni.zip) and extract the ini files to your `Cyberpunk 2077\bin\x64` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -81,7 +82,7 @@ ScreenSpaceReflection = false
     - Video: Set your `Resolution` to your desired render resolution
     - Video: `Monitor` to be your second monitor if using multiple displays
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini` and `ReShadePreset.ini`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
@@ -117,6 +118,7 @@ ScreenSpaceReflection = false
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
 - Run `RealConfig.bat` and choose a preset - maybe try High
+- Download and extract [EldenIni.zip](https://github.com/user-attachments/files/17350523/EldenIni.zip) to your `ELDEN RING\Game` directory and overwrite
 - Run the game from Steam
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -126,7 +128,7 @@ ScreenSpaceReflection = false
     - Antialiasing to `low` (avoids TAA halo)
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -165,6 +167,7 @@ ScreenSpaceReflection = false
 ### Install RealVR mod for Ghost of Tsushima
 - Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
 - Run `RealConfig.bat`
+- Download and extract [GhostIni.zip](https://github.com/user-attachments/files/17350560/GhostIni.zip) to your `Ghost of Tsushima DIRECTOR'S CUT` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -173,7 +176,7 @@ ScreenSpaceReflection = false
     - Graphics: `Motion Blur Strength` to `0`
     - Graphics: `Depth of Field` to `Off`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -203,6 +206,7 @@ ScreenSpaceReflection = false
 ### Install RealVR mod for Horizon Zero Dawn
 - Extract the contents of RealVR into your `Horizon Zero Dawn` directory
 - Run `RealConfig.bat`
+- Download and extract [HorizonIni.zip](https://github.com/user-attachments/files/17350572/HorizonIni.zip) to your `Horizon Zero Dawn` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals (press `Ctrl+F8` to foreground it) and use the Game Window for controls
@@ -216,7 +220,7 @@ ScreenSpaceReflection = false
     - Optionally change Monitor for multi-display
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
 ![Screenshot 2024-10-05 145738](https://github.com/user-attachments/assets/bb593404-a430-48b1-8017-9a8ccb6e7343)
@@ -248,6 +252,7 @@ ScreenSpaceReflection = false
 ### Install RealVR mod for Spider-Man
 - Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
 - Run `RealConfig.bat`
+- Download and extract [SpiderIni.zip](https://github.com/user-attachments/files/17350579/SpiderIni.zip) to your `Marvel's Spider-Man Remastered` directory and overwrite
 - Launch the game once
 - Change in-game settings:
     - Display: DO NOT TOUCH RESOLUTION OR ASPECT RATIO
@@ -259,7 +264,7 @@ ScreenSpaceReflection = false
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
