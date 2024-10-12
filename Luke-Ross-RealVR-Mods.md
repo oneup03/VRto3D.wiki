@@ -146,6 +146,7 @@ ScreenSpaceReflection = false
     - Set a `cooppassword` or the game won't launch!
 - Use `ersc_launcher.exe` to run the game
     - Running the game from Steam will prevent Seamless Co-Op from loading, so create a shortcut to `ersc_launcher.exe` on your Desktop
+- Elden Mod Loader is also compatible if you want to add in more mods
 
 ### Start Elden Ring
 - It should also start up your VRto3D driver and display in 3D on your screen
