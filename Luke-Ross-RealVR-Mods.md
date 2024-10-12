@@ -118,7 +118,7 @@ ScreenSpaceReflection = false
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
 - Run `RealConfig.bat` and choose a preset - maybe try High
-- Download and extract [EldenIni.zip](https://github.com/user-attachments/files/17350523/EldenIni.zip) to your `ELDEN RING\Game` directory and overwrite
+- Download and extract [EldenIni.zip](https://github.com/user-attachments/files/17350630/EldenIni.zip) to your `ELDEN RING\Game` directory and overwrite
 - Run the game from Steam
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
