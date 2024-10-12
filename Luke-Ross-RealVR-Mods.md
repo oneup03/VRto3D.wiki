@@ -279,3 +279,52 @@ ScreenSpaceReflection = false
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Make the game window in focus for control to work
+
+
+## Uncharted Legacy of Thieves
+
+### VRto3D Settings for Uncharted
+- Close SteamVR if it is running
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- This profile sets:
+    - A lower depth preset is active when holding the left trigger
+    - A lower depth preset toggle when you press the guide button
+
+### Install RealVR mod for Uncharted
+- Download the latest [ReShade](https://reshade.me/#download) to install SMAA/FXAA
+    - Run the ReShade installer
+    - Browse to to your `Uncharted Legacy of Thieves Collection\u4.exe` then click Next
+    - Select DirectX 12 and click Next
+    - Make sure `SweetFX` is checked and click Next, Next, Finish
+- Delete `dxgi.dll` from your `Uncharted Legacy of Thieves Collection` directory
+- Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
+- Extract the contents of RealVR into your `Uncharted Legacy of Thieves Collection` directory (overwrite if asked)
+- Run `RealConfig.bat`
+- Download [UnchartedIni.zip]() and extract the ini files to your `Uncharted Legacy of Thieves Collection` directory and overwrite
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Change in-game settings:
+    - Display: `Windowed` mode
+    - Display: `Monitor` to be your second monitor if using multiple displays
+    - Display: `Render Scale` should be adjusted as desired
+    - Display: Other settings should have been disabled by RealVR already
+    - Resolution should be set using RealVR and Aspect Ratio Auto should work
+    - Advanced Graphics can be modified as desired
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini` and `ReShadePreset.ini`
+    - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
+    - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
+
+
+
+![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
+
+- Exit the game
+
+### Start Uncharted
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- Annoyingly, the game doesn't seem to remember your `Monitor` setting, so you may need to change it every time
+- You will likely notice some dithering due to disabling TAA
+- Make the game window in focus for control to work
