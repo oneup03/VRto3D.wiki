@@ -144,8 +144,8 @@ ScreenSpaceReflection = false
 - Extract the files into your game directory next to `eldenring.exe`
 - Modify `SeamlessCoop/ersc_settings.ini` as desired
     - Set a `cooppassword` or the game won't launch!
-- Use `ersc_launcher.exe` when running the game
-    - Don't rename to `start_protected_game.exe` as it may cause the mod to not load
+- Use `ersc_launcher.exe` to run the game
+    - Running the game from Steam will prevent Seamless Co-Op from loading, so create a shortcut to `ersc_launcher.exe` on your Desktop
 
 ### Start Elden Ring
 - It should also start up your VRto3D driver and display in 3D on your screen
