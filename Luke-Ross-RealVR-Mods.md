@@ -46,6 +46,7 @@
 - [Ghost of Tsushima](#ghost-of-tsushima)
 - [Horizon Zero Dawn](#horizon-zero-dawn)
 - [Spider-Man](#spider-man)
+- [Uncharted](#uncharted-legacy-of-thieves)
 
 
 ## Cyberpunk 2077
@@ -74,7 +75,7 @@ ScreenSpaceReflection = false
 - Delete `dxgi.dll` from your `Cyberpunk 2077\bin\x64` directory
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
-- Download [CyberpunkIni.zip](https://github.com/user-attachments/files/17350502/CyberpunkIni.zip) and extract the ini files to your `Cyberpunk 2077\bin\x64` directory and overwrite
+- Download and extract [CyberpunkIni.zip](https://github.com/user-attachments/files/17350502/CyberpunkIni.zip) to your `Cyberpunk 2077\bin\x64` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -285,7 +286,7 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/17351473/u4.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - A lower depth preset is active when holding the left trigger
     - A lower depth preset toggle when you press the guide button
@@ -300,7 +301,7 @@ ScreenSpaceReflection = false
 - Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
 - Extract the contents of RealVR into your `Uncharted Legacy of Thieves Collection` directory (overwrite if asked)
 - Run `RealConfig.bat`
-- Download [UnchartedIni.zip]() and extract the ini files to your `Uncharted Legacy of Thieves Collection` directory and overwrite
+- Download and extract [UnchartedIni.zip](https://github.com/user-attachments/files/17351482/UnchartedIni.zip) to your `Uncharted Legacy of Thieves Collection` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -315,7 +316,11 @@ ScreenSpaceReflection = false
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
 
+![Screenshot 2024-10-12 144941](https://github.com/user-attachments/assets/8693ccbe-0609-479d-8d0e-8ebaf48c5ae4)
 
+![Screenshot 2024-10-12 145000](https://github.com/user-attachments/assets/158d558d-5d99-4d61-a563-ca5edc3ea6d4)
+
+![Screenshot 2024-10-12 145040](https://github.com/user-attachments/assets/bed471b4-1257-41fc-80b2-d282fa39d5cb)
 
 ![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
 
