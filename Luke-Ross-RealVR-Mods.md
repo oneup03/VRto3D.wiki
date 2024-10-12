@@ -298,7 +298,7 @@ ScreenSpaceReflection = false
     - Select DirectX 12 and click Next
     - Make sure `SweetFX` is checked and click Next, Next, Finish
 - Delete `dxgi.dll` from your `Uncharted Legacy of Thieves Collection` directory
-- Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
+- Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest) (NOT the pdb one), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
 - Extract the contents of RealVR into your `Uncharted Legacy of Thieves Collection` directory (overwrite if asked)
 - Run `RealConfig.bat`
 - Download and extract [UnchartedIni.zip](https://github.com/user-attachments/files/17351482/UnchartedIni.zip) to your `Uncharted Legacy of Thieves Collection` directory and overwrite
