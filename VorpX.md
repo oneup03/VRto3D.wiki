@@ -10,6 +10,20 @@ https://www.vorpx.com/forums/topic/good-full-vr-games-for-beginners/
 
 https://docs.google.com/spreadsheets/d/17I07-RpOsVpc1XzswJ4zobAisT0ouoONXeNwGDjqDI0/edit?usp=sharing
 
+
+You may want to start SteamVR then temporarily change your primary monitor to your 2nd monitor so that games will launch there
+VorpX will have various pop-ups that recommend certain in-game settings and whatnot that usually can be dismissed by some on-screen hotkey
+Full VR Mode will look the best if it's not too zoomed in
+Try Cinema Mode after that, but you will have to adjust the screen distance
+Immersive Mode seems to be the worst option
+![Screenshot 2024-10-18 235531](https://github.com/user-attachments/assets/5810566d-0aa8-4428-be35-77f6963c7f01)
+![Screenshot 2024-10-19 000006](https://github.com/user-attachments/assets/9928da9a-7e97-4942-8c20-6f865aea0056)
+![Screenshot 2024-10-19 000048](https://github.com/user-attachments/assets/4acc3784-ad66-43a7-8555-22c1ddce6914)
+
+
+
+
+
  
 Quick Reference
 
