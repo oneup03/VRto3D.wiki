@@ -8,7 +8,7 @@ https://www.vorpx.com/forums/topic/geometry-vr-game-list/
 
 https://www.vorpx.com/forums/topic/good-full-vr-games-for-beginners/
 
-
+https://docs.google.com/spreadsheets/d/17I07-RpOsVpc1XzswJ4zobAisT0ouoONXeNwGDjqDI0/edit?usp=sharing
 
  
 Quick Reference
