@@ -41,12 +41,14 @@
 
 # Game Specific Configurations
 
-- [Cyberpunk 2077](#cyberpunk-2077) NOT 3DVision compatible
-- [Elden Ring](#elden-ring) 3DVision compatible
-- [Ghost of Tsushima](#ghost-of-tsushima) NOT 3DVision compatible
-- [Horizon Zero Dawn](#horizon-zero-dawn) 3DVision compatible
-- [Spider-Man](#spider-man) NOT 3DVision compatible
-- [Uncharted](#uncharted-legacy-of-thieves) 3DVision compatible
+| Game                                        | 3DVision Compatible       |
+|---------------------------------------------|---------------------------|
+| [Cyberpunk 2077](#cyberpunk-2077)           | No                        |
+| [Elden Ring](#elden-ring)                   | Yes                       |
+| [Ghost of Tsushima](#ghost-of-tsushima)     | No                        |
+| [Horizon Zero Dawn](#horizon-zero-dawn)     | Yes                       |
+| [Spider-Man](#spider-man)                   | No                        |
+| [Uncharted](#uncharted-legacy-of-thieves)   | Yes                       |
 
 
 ## Cyberpunk 2077
