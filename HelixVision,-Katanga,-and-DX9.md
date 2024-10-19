@@ -11,7 +11,7 @@
 
 ## HelixVision Setup
 - Install HelixVision from Steam
-    - If you didn't buy it previously, someone posted it [here](https://steamcommunity.com/app/1127310/discussions/0/3726197825948436143/?ctp=3#c4029095496760535138) - I think Bo3b can remove it from his Steam community if he desires
+    - If you didn't buy it previously, someone posted it [here](https://steamcommunity.com/app/1127310/discussions/0/3726197825948436143/?ctp=3#c4029095496760535138) but this version is untested and may not work. - I think Bo3b can remove it from his Steam community if he wants to
     - Launch HelixVision and navigate to `Settings -> Display Profile`
     - Check the Game Resolution box and ensure the Game resolution and refresh rate match your configured VRto3D render resolution and refresh rate
     - Check the Framerate Limit box and set it to `Full Display Frequency`
