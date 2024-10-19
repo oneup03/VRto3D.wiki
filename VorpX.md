@@ -1,3 +1,16 @@
+## VorpX is a paid software that injects into a wide variety of game and either provides a DirectVR mode or a Cinematic/Immersive 3D mode
+- Available for purchase and download [here](https://www.vorpx.com/)
+- Make sure you already have VRto3D setup for your display first.
+- VorpX is 3DVision compatible
+
+
+
+![Screenshot 2024-10-19 095759](https://github.com/user-attachments/assets/5cea5139-1135-4e7f-9bc7-bd068a1c6a1f)
+![Screenshot 2024-10-17 190535](https://github.com/user-attachments/assets/776b7403-937a-4201-91f7-75efbda0c499)
+![Screenshot 2024-10-17 190628](https://github.com/user-attachments/assets/55315329-1e51-4ac9-9e61-911c4b22614d)
+
+
+
 https://www.vorpx.com/supported-games/
 
 https://store.steampowered.com/curator/38688993/
@@ -22,6 +35,7 @@ Immersive Mode seems to be the worst option
 
 
 
+![Screenshot 2024-10-17 190715](https://github.com/user-attachments/assets/cf964d09-67da-42ac-b2d7-6cd0a23f014e)
 
 
  
@@ -48,10 +62,6 @@ Here you find the most important keyboard shortcuts, a full list of all shortcut
        The in-game configuration menu can be navigated either by using the cursor keys or by using the mouse. When using the mouse, menu buttons can bepressed with both the left and the right mouse button.  
        The <middle mouse button> (click or press and hold) activates vorpX's EdgePeek feature, which let's you lookaround the screen. This is very useful for navigating menus, looking at hidden health indicators, maps etc., or for avoidingnausea in cutscenes. Try it! You might want to unbind the middle mouse button from any game actions, in case a game uses it for something.  
        <SHIFT> + <middle mouse button> (press and hold) activates vorpX's VR Hotkeys,which allows you to select actions by just looking at a 'button'. This is useful in games that require pressing more shorcuts than just WASD.The hotkeys can be individually configured for each game directly in the in-game configuration menu.  
-
-5. Head Tracking Sensitivity
-
-In games without Direct VR head tracking support, the head tracking sensitivity may have to be adjusted manually. Make sure to configure it according to the mouse sensitivity you are using for a game.
 
 6. Gamepad Emulation
 
