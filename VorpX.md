@@ -24,7 +24,7 @@
 - These settings are recommended for VRto3D (can disable hints)
 - ![Screenshot 2024-10-19 095759](https://github.com/user-attachments/assets/5cea5139-1135-4e7f-9bc7-bd068a1c6a1f)
 - If you want to use mouse & keyboard, you will want to rebind `EdgePeek, Magnifier, VR Hotkey Menu` to something other than the default `Mouse M` so that they don't activate easily
-- ![Screenshot 2024-10-17 190535](https://github.com/user-attachments/assets/776b7403-937a-4201-91f7-75efbda0c499)
+- ![Screenshot 2024-10-19 103643](https://github.com/user-attachments/assets/f22c6684-4742-4e1d-b7cb-d3bf1dc73311)
 - ![Screenshot 2024-10-17 190628](https://github.com/user-attachments/assets/55315329-1e51-4ac9-9e61-911c4b22614d)
 
 4. In-Game Usage
