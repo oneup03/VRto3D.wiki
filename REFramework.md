@@ -23,8 +23,8 @@
 
 | Game                                        | 3DVision Compatible       |
 |---------------------------------------------|---------------------------|
-| Dragon's Dogma 2 (#dragons-dogma-2-and-kunitsu-gami) | No               |
-| Kunitsu-Gami (#dragons-dogma-2-and-kunitsu-gami)     | No               |
+| [Dragon's Dogma 2](#dragons-dogma-2-and-kunitsu-gami) | No              |
+| [Kunitsu-Gami](#dragons-dogma-2-and-kunitsu-gami)     | No              |
 | [Monster Hunter Rise](#monster-hunter-rise) | Yes                       |
 | [RE 4](#re-4)                               | Yes                       |
 | [RE VIllage](#re-village)                   | Yes                       |
