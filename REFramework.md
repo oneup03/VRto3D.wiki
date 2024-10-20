@@ -1,4 +1,4 @@
-# REFramework is a VR mod for games built in Capcoms RE Engine
+# REFramework is a VR mod for Capcom's RE Engine
 - The main GitHub is [here](https://github.com/praydog/REFramework) but there are newer versions available as [nightlies](https://github.com/praydog/REFramework-nightly/releases) and on the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/runs/11318179052)
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
