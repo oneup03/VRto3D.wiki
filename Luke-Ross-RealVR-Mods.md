@@ -85,7 +85,7 @@ ScreenSpaceReflection = false
     - Video: Set your `Resolution` to your desired render resolution
     - Video: `Monitor` to be your second monitor if using multiple displays
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini` and `ReShadePreset.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `CyberpunkIni.zip`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
@@ -120,7 +120,7 @@ ScreenSpaceReflection = false
 
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
-- Run `RealConfig.bat` and choose a preset - maybe try High
+- Run `RealConfig.bat` and choose a preset - maybe try Medium
 - Download and extract [EldenIni.zip](https://github.com/user-attachments/files/17350630/EldenIni.zip) to your `ELDEN RING\Game` directory and overwrite
 - Run the game from Steam
 - Press `PAUSE` to dismiss RealVR
@@ -131,7 +131,7 @@ ScreenSpaceReflection = false
     - Antialiasing to `low` (avoids TAA halo)
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `EldenIni.zip`
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -180,7 +180,7 @@ ScreenSpaceReflection = false
     - Graphics: `Motion Blur Strength` to `0`
     - Graphics: `Depth of Field` to `Off`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `GhostIni.zip`
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -224,7 +224,7 @@ ScreenSpaceReflection = false
     - Optionally change Monitor for multi-display
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `HorizonIni.zip`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
 ![Screenshot 2024-10-05 145738](https://github.com/user-attachments/assets/bb593404-a430-48b1-8017-9a8ccb6e7343)
@@ -268,7 +268,7 @@ ScreenSpaceReflection = false
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `SpiderIni.zip`
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
@@ -313,7 +313,7 @@ ScreenSpaceReflection = false
     - Display: Other settings should have been disabled by RealVR already
     - Resolution should be set using RealVR and Aspect Ratio Auto should work
     - Advanced Graphics can be modified as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `RealVR.ini` and `ReShadePreset.ini`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `UnchartedIni.zip`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
