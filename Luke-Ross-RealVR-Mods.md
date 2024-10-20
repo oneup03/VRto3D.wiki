@@ -47,6 +47,7 @@
 | [Elden Ring](#elden-ring)                   | Yes                       |
 | [Ghost of Tsushima](#ghost-of-tsushima)     | No                        |
 | [Horizon Zero Dawn](#horizon-zero-dawn)     | Yes                       |
+| Horizon Forbidden West                      | No                        |
 | [Spider-Man](#spider-man)                   | No                        |
 | [Uncharted](#uncharted-legacy-of-thieves)   | Yes                       |
 
