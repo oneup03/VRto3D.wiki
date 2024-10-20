@@ -31,7 +31,7 @@
 
 
 ## Dragon's Dogma 2 and Kunitsu-Gami
-- no VRto3D profile created for either yet
+- no VRto3D profile created for either yet - create one and share it!
 - REFramework support is WIP but the games are relatively playable in their current states
 - Both use the `DD2.zip` 
 - Can try either the REFramework [nightly](https://github.com/praydog/REFramework-nightly/releases) or the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/runs/11318179052)
