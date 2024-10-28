@@ -1,6 +1,7 @@
-## vorpX is a paid software that injects into a wide variety of game and either provides a DirectVR mode or a Cinematic/Immersive 3D mode
+## vorpX is a paid software that injects into a wide variety of games and either provides a DirectVR mode or a Cinematic/Immersive 3D mode
 - Available for purchase and download [here](https://www.vorpx.com/)
-- Make sure you already have VRto3D setup for your display first.
+- It has a built-in SbS display mode that you may want to try first, but if you need support for a different type of 3D display, you can use VRto3D to help with that
+- Make sure you already have VRto3D setup for your display first
 - vorpX is 3DVision compatible
 - Can run in single-display mode using `Ctrl + F8` with a gamepad
 - Can run in multi-display mode with a gamepad or mouse & keyoard

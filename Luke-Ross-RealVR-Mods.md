@@ -56,8 +56,8 @@
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442524/Cyberpunk2077.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - A lower depth preset is active when holding the left trigger
     - A higher depth preset toggle when you press the guide button
     - This profile can be modified to replace the left trigger with `VK_RMOUSE`
@@ -78,7 +78,7 @@ ScreenSpaceReflection = false
 - Delete `dxgi.dll` from your `Cyberpunk 2077\bin\x64` directory
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
-- Download and extract [CyberpunkIni.zip](https://github.com/user-attachments/files/17350502/CyberpunkIni.zip) to your `Cyberpunk 2077\bin\x64` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/Cyberpunk2077Ini.zip) to your `Cyberpunk 2077\bin\x64` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -115,14 +115,14 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442528/eldenring.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
 - Run `RealConfig.bat` and choose a preset - maybe try Medium
-- Download and extract [EldenIni.zip](https://github.com/user-attachments/files/17350630/EldenIni.zip) to your `ELDEN RING\Game` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/EldenRingIni.zip) to your `ELDEN RING\Game` directory and overwrite
 - Run the game from Steam
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -165,14 +165,14 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442530/GhostOfTsushima.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
 ### Install RealVR mod for Ghost of Tsushima
 - Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
 - Run `RealConfig.bat`
-- Download and extract [GhostIni.zip](https://github.com/user-attachments/files/17350560/GhostIni.zip) to your `Ghost of Tsushima DIRECTOR'S CUT` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/GhostTsushimaIni.zip) to your `Ghost of Tsushima DIRECTOR'S CUT` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
@@ -203,15 +203,15 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442532/HorizonZeroDawn.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - A medium depth preset is active when holding the left trigger
     - A lower depth preset toggle when you press the guide button
 
 ### Install RealVR mod for Horizon Zero Dawn
 - Extract the contents of RealVR into your `Horizon Zero Dawn` directory
 - Run `RealConfig.bat`
-- Download and extract [HorizonIni.zip](https://github.com/user-attachments/files/17350572/HorizonIni.zip) to your `Horizon Zero Dawn` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/HorizonZeroDawnIni.zip) to your `Horizon Zero Dawn` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals (press `Ctrl+F8` to foreground it) and use the Game Window for controls
@@ -250,14 +250,14 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442533/Spider-Man.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
 
 ### Install RealVR mod for Spider-Man
 - Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
 - Run `RealConfig.bat`
-- Download and extract [SpiderIni.zip](https://github.com/user-attachments/files/17350579/SpiderIni.zip) to your `Marvel's Spider-Man Remastered` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/SpiderManIni.zip) to your `Marvel's Spider-Man Remastered` directory and overwrite
 - Launch the game once
 - Change in-game settings:
     - Display: DO NOT TOUCH RESOLUTION OR ASPECT RATIO
@@ -289,8 +289,8 @@ ScreenSpaceReflection = false
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17442534/u4.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
     - A lower depth preset is active when holding the left trigger
     - A lower depth preset toggle when you press the guide button
 
@@ -304,7 +304,7 @@ ScreenSpaceReflection = false
 - Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest) (NOT the pdb one), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
 - Extract the contents of RealVR into your `Uncharted Legacy of Thieves Collection` directory (overwrite if asked)
 - Run `RealConfig.bat`
-- Download and extract [UnchartedIni.zip](https://github.com/user-attachments/files/17351482/UnchartedIni.zip) to your `Uncharted Legacy of Thieves Collection` directory and overwrite
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/UnchartedLegacyIni.zip) to your `Uncharted Legacy of Thieves Collection` directory and overwrite
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:

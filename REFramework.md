@@ -1,5 +1,5 @@
 # REFramework is a VR mod for Capcom's RE Engine
-- The main GitHub is [here](https://github.com/praydog/REFramework) but there are newer versions available as [nightlies](https://github.com/praydog/REFramework-nightly/releases) and on the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/runs/11318179052)
+- The main GitHub is [here](https://github.com/praydog/REFramework) but there are newer versions available as [nightlies](https://github.com/praydog/REFramework-nightly/releases) and on the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - 3DVision is compatible with older RE Engine games, but the drivers are too old for newer ones (Dragon's Dogma 2 and newer)
@@ -34,38 +34,47 @@
 - no VRto3D profile created for either yet - create one and share it!
 - REFramework support is WIP but the games are relatively playable in their current states
 - Both use the `DD2.zip` 
-- Can try either the REFramework [nightly](https://github.com/praydog/REFramework-nightly/releases) or the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/runs/11318179052)
+- Can try either the REFramework [nightly](https://github.com/praydog/REFramework-nightly/releases) or the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
 
 
 ## Monster Hunter Rise
 
-- Unfortunately, the `pd_upscaler` build currently crashes MHRise
-- There are some rendering issues with the release and nightly versions of REFramework and MHRise, but it's roughly 90% fixed. The pd_upscaler version should fix these when the crashing is fixed
-    - One-eye issues: Some NPC hair in the Hubs, Great Wroggi boss, Bombadgy enemy
-    - Sometimes shadows in the Hub flicker when interacting with a shop
-    - Some UI elements don't render at all (weapon thumbnails in blacksmith menu)
-    - Some maybe TAA haloing in darker areas, but it's generally not visible otherwise
-- On the positive side, a lot of the UI has depth that matches geometry - for example, text bubbles appear above NPCs and the target lock indicator appears at the monster's depth
+- Features
+    - Dynamic UI depth
+    - Multiplayer compatible
+- Remaining issues:
+    - Ambient Occlusion is broken - hopefully will be fixed in future
+    - Some UI elements don't render correctly (weapon thumbnails in blacksmith menu, zoomed map when holding L1)
 
 ### VRto3D Settings for MHRise
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17448947/MonsterHunterRise.exe_config.json) into your `Documents\My Games\vrto3d\` folder
-- This profile sets:
-    - A lower depth preset toggle when you press the guide button for menus/NPCs
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A lower depth preset toggle for menus/NPCs when you press the guide button
 
 ### REFramework Installation for MHRise
-- Download either the [latest release](https://github.com/praydog/REFramework/releases/latest) or [nightly](https://github.com/praydog/REFramework-nightly/releases) `MHRISE.zip` and extract it to your `MonsterHunterRise` folder
-- Delete `openvr_api.dll` from the folder
-- Download [re2_fw_config.txt](https://github.com/user-attachments/files/17448983/re2_fw_config.txt) and also place it in your `MonsterHunterRise` folder
+- Create a GitHub account if you don't have one and login
+- Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
+- Download the latest `MHRISE.zip` and extract it twice to your `MonsterHunterRise` folder (you should be placing several `.dll` files and the `reframework` folder next to `MonsterHunterRise.exe`)
+- Delete `openvr_api.dll` from your `MonsterHunterRise` folder
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRiseIni.zip) to your `MonsterHunterRise` folder
 - Optionally, additional MHRise mods that are compatible with REFramework can be added if desired - [SpiritBirds](https://www.nexusmods.com/monsterhunterrise/mods/886) and [Remove Monster Kill-Cam Plus Stylish SlowMo Finishers](https://www.nexusmods.com/monsterhunterrise/mods/93) work
 - Run the game and REFramework should initialize and load up SteamVR
 - Change in-game settings:
-    - Display: Screen Mode to `Windowed Mode`
-    - Display: Resolution to your render resolution
-    - Display: Display Frequency to `59.95Hz`
-    - REFramework should already force off Advanced Graphics Settings that are incompatible
-    - Game Settings - HUD Settings - Open Settings Menu and adjust as desired. Recommendations:
+    - Display:
+        - `Output Display Settings` to your second display if you are using a multi-display setup
+        - `Screen Mode` to `Windowed Mode`
+        - `Resolution Settings` to your render resolution
+        - `Display Frequency` to `59.95Hz` or whatever frequency per-eye your display can do
+        - `Nvidia DLSS` to `Off`
+    - Display - Advanced Graphics Settings:
+        - `Ambient Occlusion` to `Off`
+        - `Anti-Aliasing` can use `TAA + FXAA`
+        - `Motion Blur` `Lens Distortion` `Depth of Field` `Film Grain` and `Filters` to `Off`
+    - After loading a character: `Game Settings - HUD Settings - Open Settings Menu` and adjust as desired. Recommendations:
     - ![Screenshot 2024-10-20 001141](https://github.com/user-attachments/assets/304ca494-a998-42cc-9b41-8093191f7c25)
 - Close out of the game and SteamVR
-- Start MHRise again and verify that everything works properly
+- Start MHRise again and SteamVR should load up
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
