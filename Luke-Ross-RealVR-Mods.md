@@ -58,9 +58,8 @@
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - A lower depth preset is active when holding the left trigger
+    - A lower depth preset is active when holding the left trigger or right mouse button
     - A higher depth preset toggle when you press the guide button
-    - This profile can be modified to replace the left trigger with `VK_RMOUSE`
 
 ### Install RealVR mod for Cyberpunk
 - Disable TAA
