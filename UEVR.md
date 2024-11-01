@@ -6,7 +6,8 @@ In-Game resolution affects UI resolution in VR, but not geometry resolution
 Run game once before anything else
 Set in-game settings:
 Windowed Mode
-Disable Frame Generation, Motion Blur, Depth of Field, Chromatic Aberration/Lens Effect
+Disable Frame Generation, Motion Blur, Depth of Field, Chromatic Aberration/Lens Effect, Film Grain, HDR
+Ray Tracing may work if you have the hardware to run it
 
 
 
