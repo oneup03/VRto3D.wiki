@@ -51,6 +51,11 @@ In-Game UEVR menu can be opened/closed using `INSERT`
 Main thing you want to adjust is likely the UI Size and Distance to make it more comfortable for 3D.
 ![image](https://github.com/user-attachments/assets/a0598e03-6106-41cf-b15e-3614fe9f5159)
 
+![image](https://github.com/user-attachments/assets/83f802a6-8314-4081-bf13-4ad3e4c39485)
+
+![image](https://github.com/user-attachments/assets/71310fed-450d-4dc1-832a-a9115993320b)
+
+
 Be sure to close the menu or controls probably won't work
 
 
