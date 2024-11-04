@@ -21,13 +21,13 @@
 
 # Game Specific Configurations
 
-| Game                                        | 3DVision Compatible       |
-|---------------------------------------------|---------------------------|
-| [Dragon's Dogma 2](#dragons-dogma-2-and-kunitsu-gami) | No              |
-| [Kunitsu-Gami](#dragons-dogma-2-and-kunitsu-gami)     | No              |
-| [Monster Hunter Rise](#monster-hunter-rise) | Yes                       |
-| [RE 4](#re-4)                               | Yes                       |
-| [RE VIllage](#re-village)                   | Yes                       |
+| Game                                                  | 3DVision Compatible       |
+|-------------------------------------------------------|---------------------------|
+| [Dragon's Dogma 2](#dragons-dogma-2-and-kunitsu-gami) | No                        |
+| [Kunitsu-Gami](#dragons-dogma-2-and-kunitsu-gami)     | No                        |
+| [Monster Hunter Rise](#monster-hunter-rise)           | Yes                       |
+| [Resident Evil 4](#resident-evil-4-remake)            | Yes                       |
+| [Resident Evil VIllage](#resident-evil-village)       | Yes                       |
 
 
 ## Dragon's Dogma 2 and Kunitsu-Gami
@@ -35,6 +35,10 @@
 - REFramework support is WIP but the games are relatively playable in their current states
 - Both use the `DD2.zip` 
 - Can try either the REFramework [nightly](https://github.com/praydog/REFramework-nightly/releases) or the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
+- May need to try these settings in `re2_fw_config.txt`
+    - `VR_AllowEngineOverlays= false`
+    - `VR_AlternateFrameRendering=true`
+    - `VR_AsyncRendering_V2=false`
 
 
 ## Monster Hunter Rise
@@ -43,8 +47,9 @@
     - Dynamic UI depth
     - Multiplayer compatible
 - Remaining issues:
-    - Ambient Occlusion is broken - hopefully will be fixed in future
+    - Ambient Occlusion is broken - disable it for now, hopefully fixed in future
     - Some UI elements don't render correctly (weapon thumbnails in blacksmith menu, zoomed map when holding L1)
+    - Zoom in/out doesn't work for the in-game camera tool for taking pictures of things
 
 ### VRto3D Settings for MHRise
 - Close SteamVR if it is running
@@ -78,3 +83,56 @@
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
+
+## Resident Evil 4 REmake
+
+- Full game and chainsaw demo both work
+- Features
+    - Dynamic crosshair depth
+    - Dynamic UI depth
+    - Different depth/convergence setting while aiming
+- Remaining issues:
+    - There's two versions of REFramework to choose between, each with pros/cons
+    - Nightly Version:
+        - TAA is broken, but it's disabled by the mod
+        - Shimmering foliage, but can be reduced by increasing resolution or in-game `Image Quality` setting
+        - Some UI renders differently in each eye
+    - pd-upscaler Version:
+        - TAA is fixed, which also fixes shimmering foliage
+        - UI is good
+        - Some foliage only renders in one eye
+        - 2D Game Window won't render anything, but you don't need this for 3D gameplay
+
+### VRto3D Settings for RE4
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A higher depth preset toggle when you press the guide button or Numpad 2
+    - A lower depth preset when you hold Left Trigger or Right Mouse Button
+
+### REFramework Installation for RE4
+- Nightly Version
+    - Go to the [latest nightly](https://github.com/praydog/REFramework-nightly/releases/latest)
+    - Download the latest `RE4.zip` and extract it to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
+- pd-upscaler Version
+    - Create a GitHub account if you don't have one and login
+    - Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
+    - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
+- Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRiseIni.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
+- Run the game and REFramework should initialize and load up SteamVR
+- Change in-game settings:
+    - Graphics:
+        - `Screen Resolution` to your render resolution
+        - `Refresh Rate` to `59.95Hz` or whatever frequency per-eye your display can do
+        - `Display Mode` to `Windowed Mode`
+        - `Ray Tracing` to `Off`
+        - `FidelityFX Super Resolution` to `Off`
+        - `Rendering Mode` to `Normal`
+        - `Contact Shadows` to `Off`
+        - `Lens Distortion` to `Off`
+        - `Depth of Field` to `Off`
+- Close out of the game and SteamVR
+- Start RE4 again and SteamVR should load up
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible.
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported.
