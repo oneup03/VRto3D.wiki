@@ -59,7 +59,8 @@
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset is active when holding the left trigger or right mouse button
-    - A higher depth preset toggle when you press the guide button
+    - A higher depth preset toggle when you press the guide button or Numpad 2
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Cyberpunk
 - Disable TAA
@@ -117,6 +118,7 @@ ScreenSpaceReflection = false
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Elden Ring
 - Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
@@ -167,6 +169,7 @@ ScreenSpaceReflection = false
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Ghost of Tsushima
 - Extract the contents of RealVR into your `Ghost of Tsushima DIRECTOR'S CUT` directory
@@ -204,8 +207,9 @@ ScreenSpaceReflection = false
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - A medium depth preset is active when holding the left trigger
-    - A lower depth preset toggle when you press the guide button
+    - A medium depth preset is active when holding the left trigger or right mouse button
+    - A lower depth preset toggle when you press the guide button or Numpad 2
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Horizon Zero Dawn
 - Extract the contents of RealVR into your `Horizon Zero Dawn` directory
@@ -252,6 +256,7 @@ ScreenSpaceReflection = false
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Spider-Man
 - Extract the contents of RealVR into your `Marvel's Spider-Man Remastered` directory
@@ -290,8 +295,9 @@ ScreenSpaceReflection = false
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - A lower depth preset is active when holding the left trigger
-    - A lower depth preset toggle when you press the guide button
+    - A lower depth preset is active when holding the left trigger or right mouse button
+    - A lower depth preset toggle when you press the guide button or Numpad 2
+    - Depth reset on Numpad 1
 
 ### Install RealVR mod for Uncharted
 - Download the latest [ReShade](https://reshade.me/#download) to install SMAA/FXAA

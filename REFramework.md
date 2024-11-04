@@ -56,6 +56,7 @@
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset toggle for menus/NPCs when you press the guide button
+    - Depth reset on Numpad 1
 
 ### REFramework Installation for MHRise
 - Create a GitHub account if you don't have one and login
@@ -109,6 +110,7 @@
 - This game's profile sets:
     - A higher depth preset toggle when you press the guide button or Numpad 2
     - A lower depth preset when you hold Left Trigger or Right Mouse Button
+    - Depth reset on Numpad 1
 
 ### REFramework Installation for RE4
 - Nightly Version
