@@ -121,7 +121,7 @@
     - Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
     - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
 - Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
-- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRiseIni.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
 - Run the game and REFramework should initialize and load up SteamVR
 - Change in-game settings:
     - Graphics:
@@ -136,5 +136,5 @@
         - `Depth of Field` to `Off`
 - Close out of the game and SteamVR
 - Start RE4 again and SteamVR should load up
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible.
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported.
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported

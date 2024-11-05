@@ -86,7 +86,7 @@ ScreenSpaceReflection = false
     - Video: Set your `Resolution` to your desired render resolution
     - Video: `Monitor` to be your second monitor if using multiple displays
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `CyberpunkIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `Cyberpunk2077Ini.zip`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
@@ -103,10 +103,9 @@ ScreenSpaceReflection = false
 ### Start Cyberpunk
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
-- If you have a multi-display setup, you can play this game with mouse & keyboard
 - Lower depths were used due to how close things get to the camera
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
 
 
 ## Elden Ring
@@ -133,7 +132,7 @@ ScreenSpaceReflection = false
     - Antialiasing to `low` (avoids TAA halo)
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `EldenIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `EldenRingIni.zip`
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -156,8 +155,9 @@ ScreenSpaceReflection = false
 ### Start Elden Ring
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Ghost of Tsushima
@@ -183,7 +183,7 @@ ScreenSpaceReflection = false
     - Graphics: `Motion Blur Strength` to `0`
     - Graphics: `Depth of Field` to `Off`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `GhostIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `GhostTsushimaIni.zip`
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
@@ -196,9 +196,9 @@ ScreenSpaceReflection = false
 ### Start Ghost of Tsushima
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
 - If the game suddenly looks very aliased, close it and SteamVR and try running the game again
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Horizon Zero Dawn
@@ -228,7 +228,7 @@ ScreenSpaceReflection = false
     - Optionally change Monitor for multi-display
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `HorizonIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `HorizonZeroDawnIni.zip`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
 
 ![Screenshot 2024-10-05 145738](https://github.com/user-attachments/assets/bb593404-a430-48b1-8017-9a8ccb6e7343)
@@ -240,10 +240,10 @@ ScreenSpaceReflection = false
 ### Start Horizon Zero Dawn
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
 
 
 ## Spider-Man
@@ -273,7 +273,7 @@ ScreenSpaceReflection = false
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
 - Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `SpiderIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `SpiderManIni.zip`
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - Nothing interesting on the `Spidey` tab
@@ -285,8 +285,8 @@ ScreenSpaceReflection = false
 ### Start Spider-Man
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Uncharted Legacy of Thieves
@@ -319,7 +319,7 @@ ScreenSpaceReflection = false
     - Display: Other settings should have been disabled by RealVR already
     - Resolution should be set using RealVR and Aspect Ratio Auto should work
     - Advanced Graphics can be modified as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `UnchartedIni.zip`
+- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `UnchartedLegacyIni.zip`
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
     - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
@@ -337,7 +337,7 @@ ScreenSpaceReflection = false
 ### Start Uncharted
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - Annoyingly, the game doesn't seem to remember your `Monitor` setting, so you may need to change it every time
 - You will likely notice some dithering due to disabling TAA
-- Make the game window in focus for control to work
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
