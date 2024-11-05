@@ -3,6 +3,7 @@
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - 3DVision is compatible with older RE Engine games, but the drivers are too old for newer ones (Dragon's Dogma 2 and newer)
+- You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
 
 ### Quick Reference

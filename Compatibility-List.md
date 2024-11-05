@@ -1,9 +1,10 @@
 ### Here is a list of mods/games that have been tested and their current status with VRto3D.
-For VRto3D support, join the [3DVision discord](https://discord.gg/tXHYhNK) and ask on the vrto3d channel there
+- For VRto3D support, join the [3DVision discord](https://discord.gg/tXHYhNK) and ask on the vrto3d channel there
+- To find VR mods, join the [Flat2VR Discord](https://flat2vr.com) and use the `mod-access` and individual `mod-join` channels to add yourself to individual VR mod channels
 
-To find VR mods, join the [Flat2VR Discord](https://flat2vr.com) and use the `mod-access` and individual `mod-join` channels to add yourself to individual VR mod channels
+#### Depending on the game, you may get improved performance with `GPU Scheduling` ON or OFF - you may have to experiment [changing it](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
-The status is categorized from Compatible > Playable > Incompatible.
+#### The status is categorized from Compatible > Playable > Incompatible.
 - Compatible games play just like native 3D games
 - Playable games have some issues, likely with the game camera or controls
 - Incompatible games just don't work for one reason or another
@@ -51,7 +52,7 @@ The status is categorized from Compatible > Playable > Incompatible.
 | Omega Agent | Compatible | Set the `pitch_enable` flag to true |
 | Poly Runner VR | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. In-game switch to gamepad  |
 | Project CARS | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true |
-| Project CARS 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true | Debug |
+| Project CARS 2 | Compatible | Optionally set the `pitch_enable` and `yaw_enable` flags to true |
 | Psychonauts in the Rhombus of Ruin | Compatible | Set the `pitch_enable` and `yaw_enable` flags to true. Use `Ctrl + F9` to toggle height to lower value  |
 | Republique VR | Playable | Set the `pitch_enable` and `yaw_enable` flags to true. Install Driver4VR to emulate controllers |
 | Rez Infinite | Compatible | May want to tweak in-game settings (3D Depth to max) |
