@@ -28,7 +28,7 @@
 | [Kunitsu-Gami](#dragons-dogma-2-and-kunitsu-gami)     | No                        |
 | [Monster Hunter Rise](#monster-hunter-rise)           | Yes                       |
 | [Resident Evil 4](#resident-evil-4-remake)            | Yes                       |
-| [Resident Evil VIllage](#resident-evil-village)       | Yes                       |
+| [Resident Evil VIllage](#resident-evil-8-village)     | Yes                       |
 
 
 ## Dragon's Dogma 2 and Kunitsu-Gami
@@ -137,5 +137,48 @@
         - `Depth of Field` to `Off`
 - Close out of the game and SteamVR
 - Start RE4 again and SteamVR should load up
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
+
+
+## Resident Evil 8 Village
+
+- Features
+    - Dynamic crosshair depth in first person mode
+    - Dynamic UI depth
+    - Different depth/convergence setting while aiming
+- Remaining issues:
+    - If using mouse for controls in multi-display mode, the cursor can escape the game window when navigating menus in-game
+
+### VRto3D Settings for RE8
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A higher depth preset toggle when you press the guide button or Numpad 2
+    - A lower depth preset when you hold Left Trigger or Right Mouse Button
+    - Depth reset on Numpad 1
+
+### REFramework Installation for RE8
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil8.zip) to your `Resident Evil Village BIOHAZARD VILLAGE` folder
+- Choose between running the game in 1st person or 3rd person
+    - For 3rd person, copy the `reframework` folder from the `3rdPerson` folder to your `Resident Evil Village BIOHAZARD VILLAGE` folder and overwrite. Also copy the `re8.exe_config.json` to `Documents\My Games\vrto3d\` and overwrite
+- Run the game and REFramework should initialize and load up SteamVR
+- Change in-game settings:
+    - Camera:
+        - `View Mode` to 1st or 3rd person
+    - Graphics:
+        - `Display Mode` to `Window`
+        - `Screen Resolution` to your render resolution
+        - `Refresh Rate` to `59.95Hz` or whatever frequency per-eye your display can do
+        - `Frame Rate` to match Refresh Rate
+        - `FidelityFX Super Resolution` to `Off`
+        - `Rendering Mode` to `Normal`
+        - `Anti-aliasing` to `FXAA+TAA`
+        - `Ray Tracing` to `Off`
+        - `Film Noise` to `Off`
+        - `Depth of Field` to `Off`
+        - `Lens Distortion` to `Off`
+- Close out of the game and SteamVR
+- Start RE8 again and SteamVR should load up
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
