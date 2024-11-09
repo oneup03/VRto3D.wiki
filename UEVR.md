@@ -8,7 +8,7 @@
 - You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 - 3DVision Notes
     - 3DVision driver 452.06 seems to be compatible with all Unreal Engine games tested thus far, but some newer UE5 games may stop working at some point
-    - Review the [3DVision steps which ARE NECESSARY for any UEVR game](https://github.com/oneup03/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time)
+    - Review the [3DVision steps which ARE NECESSARY for any UEVR game](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time)
     - It is normal to get this warning, but the game will likely play just fine
     - ![image](https://github.com/user-attachments/assets/6c7c2ce0-095a-4915-baf9-c52caec554af)
 - Missing UI in-game is caused when the VRto3D `debug_enable` is set to `false` and the `Headset Window` is not proper fullscreen. (leave this setting to `true` unless you are using 3DVision)
@@ -24,7 +24,7 @@
 
 ### Initial Setup Step-by-Step Guide
 - This is the set of steps to run a game in 3D. Detailed instructions are linked to sections below
-- If using 3DVision, you will need to follow the steps outlined in the [README](https://github.com/oneup03/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
+- If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Update your [VRto3D profiles](#vrto3d-profiles) to see if one has been created for your game
 - Launch your game and modify the [in-game settings](#in-game-settings)
 - If UEVR isn't installed, [install UEVR](#uevr-initial-setup)
@@ -42,7 +42,7 @@
 
 
 ### Steps to Run a Configured Game
-- If using 3DVision, you will need to follow the steps outlined in the [README](https://github.com/oneup03/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
+- If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Launch your game
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
     - Select your game from the drop-down menu
@@ -55,7 +55,7 @@
 
 ### VRto3D Profiles
 - A limited number of profiles are available on the Github repo. If you would like to contribute one, reach out!
-- Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://github.com/oneup03/VRto3D#user-presets)
+- Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#user-presets)
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - Profiles load automatically when UEVR injects
 - A loud beep indicates a profile was successfully loaded
@@ -64,7 +64,7 @@
 ### In-Game Settings
 - These are general recommendations (sometimes requirements) for in-game settings
 - In-Game resolution affects UI resolution in VR, but not geometry resolution
-- Geometry resolution is set through the [VRto3D config](https://github.com/oneup03/VRto3D#configuration) `render_width` and `render_height`
+- Geometry resolution is set through the [VRto3D config](https://oneup03.github.io/VRto3D#configuration) `render_width` and `render_height`
     - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting these to match the half resolution
 - Windowed Mode (or borderless) to avoid issues with the 3D Headset Window and controls working
 - If using a multi-display setup for VRto3D, set the game to run on your 2D display in-game if it's available
@@ -133,4 +133,4 @@
     - Adjusting Convergence `Ctrl + F5/F6` only affects UI elements
     - If desired, once you have your default convergence set via OpenVR, you can create additional convergence presets in OpenXR for the UI
 - If the UI is squished or there's other render issues, try using the `Reinitialize Runtime` button in the UEVR GUI
-- Follow the User Presets and Profile Creation Steps in the [README](https://github.com/oneup03/VRto3D#user-presets) if you want to create a VRto3D profile for your depth and convergence settings
+- Follow the User Presets and Profile Creation Steps in the [README](https://oneup03.github.io/VRto3D#user-presets) if you want to create a VRto3D profile for your depth and convergence settings
