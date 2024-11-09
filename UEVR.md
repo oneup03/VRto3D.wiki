@@ -1,4 +1,4 @@
-# UEVR is a VR mod for Epics Unreal Engine 4 & 5
+# UEVR is a VR mod for Unreal Engine 4 & 5 games
 - The main GitHub is located [here](https://github.com/praydog/UEVR)
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
 
@@ -14,6 +14,7 @@
 - Missing UI in-game is caused when the VRto3D `debug_enable` is set to `false` and the `Headset Window` is not proper fullscreen. (leave this setting to `true` unless you are using 3DVision)
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
 - For any 3D display that isn't 3DVision, the order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
+- If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution
  
 
 ### UEVR Video Guide
@@ -45,7 +46,7 @@
 - Launch your game
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
     - Select your game from the drop-down menu
-    - Choose OpenVR (recommended) or OpenXR mode
+    - Choose OpenVR or OpenXR (recommended) mode
     - Inject into the game
 - SteamVR should start
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
@@ -56,13 +57,18 @@
 - A limited number of profiles are available on the Github repo. If you would like to contribute one, reach out!
 - Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://github.com/oneup03/VRto3D#user-presets)
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Profiles load automatically when UEVR injects
+- A loud beep indicates a profile was successfully loaded
 
 
 ### In-Game Settings
 - These are general recommendations (sometimes requirements) for in-game settings
 - In-Game resolution affects UI resolution in VR, but not geometry resolution
-- Actual render resolution is set through the [VRto3D config](https://github.com/oneup03/VRto3D#configuration) `render_width` and `render_height`
-- Windowed Mode (or borderless) to avoid issues with the 3D Headset Window
+- Geometry resolution is set through the [VRto3D config](https://github.com/oneup03/VRto3D#configuration) `render_width` and `render_height`
+    - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting these to match the half resolution
+- Windowed Mode (or borderless) to avoid issues with the 3D Headset Window and controls working
+- If using a multi-display setup for VRto3D, set the game to run on your 2D display in-game if it's available
+- TAA is recommended. It works with UEVR using the settings covered in [UEVR Per-Game Settings](#uevr-per-game-initial-setup)
 - Recommended to disable Motion Blur, Depth of Field, Chromatic Aberration/Lens Effect, Film Grain
 - Disable HDR as SteamVR is not compatible currently
 - Ray Tracing may work if you have the hardware to run it
@@ -80,6 +86,7 @@
 
 
 ### UEVR Per-Game Initial Setup
+- A few profiles are available for VRto3D users [here](https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr)
 - Profiles can be downloaded from the [website](https://uevr-profiles.com/)
     - These may have VR specific settings, so you may need to tweak them or just create your own (read on)
 - You can also search for recommended settings on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
@@ -97,6 +104,7 @@
 
 ### UEVR In-Game
 - UEVR menu can be toggled using `INSERT`
+    - If the UEVR menu is open, you probably will not be able to control the game, so close it when done tweaking settings
 - The `Reinitialize Runtime` button is here for when you are [adjusting convergence](#adjusting-depth-and-convergence)
 - The main settings you may want to modify are `UI Distance, UI Size` to push the in-game HUD to depth
 - If you don't want anything to render in your 2D game window, uncheck `Desktop Spectator View`
@@ -114,14 +122,15 @@
 - UEVR can inject using OpenVR or OpenXR. Both are compatible with VRto3D, but there's some different behaviors
 - In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and can be reduced for scenes where objects are closer to the camera (behaves similar to 3DVision convergence, but it's technically different)
 - Create as many different Depth (separation) presets as desired
-- It is recommended to use a SINGLE convergence value for every preset in a VRto3D profile to avoid issues and the performance hit of changing convergence
+- It is recommended to use a SINGLE convergence value for every preset in a VRto3D profile to avoid issues and the performance hit stutter of changing convergence
 - If you want to adjust Convergence in both modes and then play in OpenXR mode, you will have to restart the game in-between
 - OpenVR
     - Adjusting Convergence `Ctrl + F5/F6` works, but black bars will form on the edges of the screen
     - You will want to find a good default convergence setting using OpenVR to use for your profile
     - Some games may crash when run via OpenVR with VRto3D
+    - Once you have your desired VRto3D Convergence set, use the `Reinitialize Runtime` button in the UEVR GUI to apply it and get rid of black bars
 - OpenXR
     - Adjusting Convergence `Ctrl + F5/F6` only affects UI elements
     - If desired, once you have your default convergence set via OpenVR, you can create additional convergence presets in OpenXR for the UI
-- Once you have your desired VRto3D Convergence set, use the `Reinitialize Runtime` button in the UEVR GUI to apply it and get rid of black bars etc
+- If the UI is squished or there's other render issues, try using the `Reinitialize Runtime` button in the UEVR GUI
 - Follow the User Presets and Profile Creation Steps in the [README](https://github.com/oneup03/VRto3D#user-presets) if you want to create a VRto3D profile for your depth and convergence settings
