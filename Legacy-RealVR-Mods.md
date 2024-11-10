@@ -25,6 +25,7 @@
 - Connect your XInput controller to your PC
 - In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
 - Navigate to your Game's Library Page and click on the `Controller Layout` icon
+- Click `Enable Steam Input` if it is currently disabled for the game
 - In the window that opens, select the `Edit Layout` button
 - Disable Right Stick y-axis
     - Click on the `Joysticks` tab
@@ -140,9 +141,15 @@
 ### Steam Input Profile to fix camera controls
 - Connect your XInput controller
 - In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
-- Copy this link and paste it into your web browser. Let it open Steam
-- steam://controllerconfig/1174180/3339080842
-- Select `Enable Steam Input` and then `Apply Layout`
+- If you have the game on steam:
+    - Copy this link and paste it into your web browser. Let it open Steam
+    - steam://controllerconfig/1174180/3339080842
+    - Select `Enable Steam Input` and then `Apply Layout`
+- If you have the game elsewhere:
+    - In Steam->Games click `Add a Non-Steam Game to My Library`
+    - Select `Browse` and navigate to where the game is installed and select `RDR2.exe`
+    - Select `Open` and then `Add Selected Programs`
+    - Follow the instructions [above](#xinput-blocking-using-steam-input) and use the `L1/Left Bumper` as the button to Assign the Action Set
 - Modify the settings further as desired
 
 ### Install RealVR mod
