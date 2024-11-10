@@ -29,10 +29,10 @@
 - Launch your game and modify the [in-game settings](#in-game-settings)
 - If UEVR isn't installed, [install UEVR](#uevr-initial-setup)
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
-    - Select your game from the drop-down menu
-    - Choose OpenVR (recommended) or OpenXR mode
-    - Either [import a profile or modify the highlighted settings](#uevr-per-game-initial-setup)
-    - Inject into the game
+1. Select your game from the drop-down menu
+2. Choose OpenVR or OpenXR (recommended) mode
+3. Either import a profile with `Import Config` or [modify the highlighted settings](#uevr-per-game-initial-setup)
+4. Inject into the game
 - ![Screenshot 2024-11-01 153739](https://github.com/user-attachments/assets/e2622eb1-1489-4a48-9c1a-40665e90b135)
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
@@ -44,6 +44,7 @@
 ### Steps to Run a Configured Game
 - If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Launch your game
+- Wait for the game to reach it main menu
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
     - Select your game from the drop-down menu
     - Choose OpenVR or OpenXR (recommended) mode
@@ -51,6 +52,9 @@
 - SteamVR should start
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
+
+
+## Detailed Steps
 
 
 ### VRto3D Profiles
@@ -87,7 +91,7 @@
 
 ### UEVR Per-Game Initial Setup
 - A few profiles are available for VRto3D users [here](https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr)
-- Profiles can be downloaded from the [website](https://uevr-profiles.com/)
+- Profiles can also be downloaded from the UEVR [website](https://uevr-profiles.com/)
     - These may have VR specific settings, so you may need to tweak them or just create your own (read on)
 - You can also search for recommended settings on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
 - UEVR has a built-in function to manage profiles using `Export Config` and `Import Config` which will accept the zipped profiles you download
