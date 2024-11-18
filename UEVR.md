@@ -1,6 +1,7 @@
 # UEVR is a VR mod for Unreal Engine 4 & 5 games
 - The main GitHub is located [here](https://github.com/praydog/UEVR)
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
+- Join the [Flat2VR Discord](https://flat2vr.com) to stay up to date on UEVR and new games
 
 
 ## General Notes and References
@@ -19,6 +20,7 @@
 
 ### UEVR Video Guide
 - This [video guide](https://youtu.be/CW60zLLo2fw) is a great orientation to UEVR, but it is aimed at VR users
+- Here's a brief [video demonstration](https://www.youtube.com/watch?v=0caYbmcthkg&t=2926s) of running with VRto3D and Hogwarts Legacy
 - Specifics of using UEVR with VRto3D will be outlined on this wiki
 
 
@@ -90,6 +92,7 @@
 
 
 ### UEVR Per-Game Initial Setup
+- DO NOT RENAME THESE PROFILE ZIPS OR UEVR WILL NOT WORK
 - A few profiles are available for VRto3D users [here](https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr)
 - Profiles can also be downloaded from the UEVR [website](https://uevr-profiles.com/)
     - These may have VR specific settings, so you may need to tweak them or just create your own (read on)
@@ -109,12 +112,14 @@
 ### UEVR In-Game
 - UEVR menu can be toggled using `INSERT`
     - If the UEVR menu is open, you probably will not be able to control the game, so close it when done tweaking settings
+    - If you get a warning about `DLSS Frame Generation` just make sure you have it off in-game settings. UEVR can't tell the difference between DLSS and DLSS Frame Gen
 - The `Reinitialize Runtime` button is here for when you are [adjusting convergence](#adjusting-depth-and-convergence)
 - The main settings you may want to modify are `UI Distance, UI Size` to push the in-game HUD to depth
 - If you don't want anything to render in your 2D game window, uncheck `Desktop Spectator View`
+- This is what the main window looks like in OpenVR
 - ![image](https://github.com/user-attachments/assets/a0598e03-6106-41cf-b15e-3614fe9f5159)
+- This is what the main window looks like in OpenXR. The additional `Resolution Scale` can be used to dial in performance without breaking effects like in-game scaling options sometimes do
 - ![image](https://github.com/user-attachments/assets/0f146953-ee1e-42c7-b035-1d246eb014e5)
-
 - These are the rendering settings you can modify in-game
 - `World Scale` can affect the strength of the 3D effect, but you may want to use the VRto3D depth(separation) & convergence settings first
 - ![image](https://github.com/user-attachments/assets/83f802a6-8314-4081-bf13-4ad3e4c39485)
@@ -126,17 +131,22 @@
 ### Adjusting Depth and Convergence
 - UEVR has a built-in `World Scale` option that affects depth and convergence as well as the below VRto3D settings
 - UEVR can inject using OpenVR or OpenXR. Both are compatible with VRto3D, but there's some different behaviors
-- In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and can be reduced for scenes where objects are closer to the camera (behaves similar to 3DVision convergence, but it's technically different)
-- Create as many different Depth (separation) presets as desired
+- In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and you can reduce it for scenes where objects are closer to the camera (behaves similar to 3DVision convergence, but it's technically different)
+- Create as many different Depth (separation) presets as desired. Reference [VRto3D Profiles](#vrto3d-profiles)
 - It is recommended to use a SINGLE convergence value for every preset in a VRto3D profile to avoid issues and the performance hit stutter of changing convergence
 - If you want to adjust Convergence in both modes and then play in OpenXR mode, you will have to restart the game in-between
 - OpenVR
     - Adjusting Convergence `Ctrl + F5/F6` works, but black bars will form on the edges of the screen
-    - You will want to find a good default convergence setting using OpenVR to use for your profile
+    - You will want to find a good default convergence setting using OpenVR to use for your VRto3D profile
     - Some games may crash when run via OpenVR with VRto3D
     - Once you have your desired VRto3D Convergence set, use the `Reinitialize Runtime` button in the UEVR GUI to apply it and get rid of black bars
+    - Recommended to setup a user preset with your default depth and convergence to `Numpad 1` for example
+    - Save your settings with `Ctrl + F7`
 - OpenXR
     - Adjusting Convergence `Ctrl + F5/F6` only affects UI elements
-    - If desired, once you have your default convergence set via OpenVR, you can create additional convergence presets in OpenXR for the UI
+    - If you want multiple HUD/UI convergence settings, set your default convergence with OpenVR first
+    - You can then create additional convergence presets in OpenXR
+    - Restore your default depth and convergence using your user preset you created in OpenVR
+    - Save your settings with `Ctrl + F7`
 - If the UI is squished or there's other render issues, try using the `Reinitialize Runtime` button in the UEVR GUI
 - Follow the User Presets and Profile Creation Steps in the [README](https://oneup03.github.io/VRto3D#user-presets) if you want to create a VRto3D profile for your depth and convergence settings

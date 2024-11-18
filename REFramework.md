@@ -60,11 +60,7 @@
     - Depth reset on Numpad 1
 
 ### REFramework Installation for MHRise
-- Create a GitHub account if you don't have one and login
-- Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
-- Download the latest `MHRISE.zip` and extract it twice to your `MonsterHunterRise` folder (you should be placing several `.dll` files and the `reframework` folder next to `MonsterHunterRise.exe`)
-- Delete `openvr_api.dll` from your `MonsterHunterRise` folder
-- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRiseIni.zip) to your `MonsterHunterRise` folder
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRise.zip) to your `MonsterHunterRise` folder (you should be placing several `.dll` and `.txt` files and the `reframework` folder next to `MonsterHunterRise.exe`)
 - Optionally, additional MHRise mods that are compatible with REFramework can be added if desired - [SpiritBirds](https://www.nexusmods.com/monsterhunterrise/mods/886) and [Remove Monster Kill-Cam Plus Stylish SlowMo Finishers](https://www.nexusmods.com/monsterhunterrise/mods/93) work
 - Run the game and REFramework should initialize and load up SteamVR
 - Change in-game settings:
