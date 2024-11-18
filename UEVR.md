@@ -113,6 +113,8 @@
 - The main settings you may want to modify are `UI Distance, UI Size` to push the in-game HUD to depth
 - If you don't want anything to render in your 2D game window, uncheck `Desktop Spectator View`
 - ![image](https://github.com/user-attachments/assets/a0598e03-6106-41cf-b15e-3614fe9f5159)
+- ![image](https://github.com/user-attachments/assets/0f146953-ee1e-42c7-b035-1d246eb014e5)
+
 - These are the rendering settings you can modify in-game
 - `World Scale` can affect the strength of the 3D effect, but you may want to use the VRto3D depth(separation) & convergence settings first
 - ![image](https://github.com/user-attachments/assets/83f802a6-8314-4081-bf13-4ad3e4c39485)
