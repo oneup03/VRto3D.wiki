@@ -46,7 +46,7 @@
 ### Steps to Run a Configured Game
 - If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Launch your game
-- Wait for the game to reach it main menu
+- Wait for the game to reach its main menu
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
     - Select your game from the drop-down menu
     - Choose OpenVR or OpenXR (recommended) mode
