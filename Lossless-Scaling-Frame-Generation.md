@@ -1,5 +1,7 @@
 The [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) app is compatible with SteamVR VRto3D. It can be used to upscale resolution and framerate.
 
+WGC capture mode is necessary
+
 Here are some recommended settings courtesy of abwezi:
 ![Screenshot_20250209_093710_Chrome](https://github.com/user-attachments/assets/8b99fc35-b2bb-40b7-8915-4b66746272b1)
 
