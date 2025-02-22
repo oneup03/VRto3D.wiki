@@ -7,15 +7,11 @@
 ## General Notes and References
 - A list of compatible Unreal Engine games and profiles is available either on the [website](https://uevr-profiles.com/) or on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
 - You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- 3DVision Notes
-    - 3DVision driver 452.06 seems to be compatible with all Unreal Engine games tested thus far, but some newer UE5 games may stop working at some point
-    - Review the [3DVision steps which ARE NECESSARY for any UEVR game](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time)
-    - It is normal to get this warning, but the game will likely play just fine
-    - ![image](https://github.com/user-attachments/assets/6c7c2ce0-095a-4915-baf9-c52caec554af)
-- Missing UI in-game is caused when the VRto3D `debug_enable` is set to `false` and the `Headset Window` is not proper fullscreen. (leave this setting to `true` unless you are using 3DVision)
+- Missing UI in-game is caused when the VRto3D `debug_enable` is set to `false` and the `Headset Window` is not proper fullscreen. (leave this setting to `true` unless you are using Legacy 3DVision)
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
-- For any 3D display that isn't 3DVision, the order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
+- The order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
 - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution
+- New DLSS Transformer Model looks good and generally works with UEVR. Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
  
 
 ### UEVR Video Guide
@@ -26,7 +22,6 @@
 
 ### Initial Setup Step-by-Step Guide
 - This is the set of steps to run a game in 3D. Detailed instructions are linked to sections below
-- If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Update your [VRto3D profiles](#vrto3d-profiles) to see if one has been created for your game
 - Launch your game and modify the [in-game settings](#in-game-settings)
 - If UEVR isn't installed, [install UEVR](#uevr-initial-setup)
@@ -44,7 +39,6 @@
 
 
 ### Steps to Run a Configured Game
-- If using 3DVision, you will need to follow the steps outlined in the [README](https://oneup03.github.io/VRto3D#3dvision-steps-to-run-any-game-must-be-done-every-time) for all UEVR games
 - Launch your game
 - Wait for the game to reach its main menu
 - Launch your `UEVRInjector.exe` shortcut and grant it admin
@@ -74,16 +68,16 @@
     - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting these to match the half resolution
 - Windowed Mode (or borderless) to avoid issues with the 3D Headset Window and controls working
 - If using a multi-display setup for VRto3D, set the game to run on your 2D display in-game if it's available
-- TAA is recommended. It works with UEVR using the settings covered in [UEVR Per-Game Settings](#uevr-per-game-initial-setup)
+- DLSS Transformer Model is recommended all the way down to 50% or Performance render resolution. It works with UEVR using the settings covered in [UEVR Per-Game Settings](#uevr-per-game-initial-setup)
 - Recommended to disable Motion Blur, Depth of Field, Chromatic Aberration/Lens Effect, Film Grain
-- Disable HDR as SteamVR is not compatible currently
+- Disable HDR as SteamVR is not compatible currently. AutoHDR may or may not work
 - Ray Tracing may work if you have the hardware to run it
 - Frame Generation MUST BE `OFF`
 - You can experiment with the different upscaling technologies to see which works best for a given game. They are all compatible but maybe only one has no broken effects in a specific game. (XeSS, DLSS, FSR, TSR, etc)
 
 
 ### UEVR Initial Setup
-- Download either the latest [release](https://github.com/praydog/UEVR/releases/latest) or [nightly](https://github.com/praydog/UEVR-nightly/releases/latest) (nightly recommended)
+- Download either the latest [nightly](https://github.com/praydog/UEVR-nightly/releases/latest)
 - Extract the zip into a new folder of your choosing
 - Right Click `UEVRInjector.exe` and select `Properties`
     - Can also do this with a shortcut on your desktop
@@ -105,6 +99,8 @@
     - `VR_RenderingMethod` where
         - `Native Stereo` will give the best performance but may introduce artifacts or crash the game
         - `Synced Sequential` should fix artifacts and is more compatible in general
+    - `VR_NativeStereoFix` May get more games working in a native render mode
+    - `VR_NativeStereoFixSamePass` Should be used with the native fix
     - `VR_SyncedSequentialMethod` should generally just be set to `Skip Draw`
 - Additional Unreal Engine CVars can be set in a `user_script.txt` stored in your game's profile folder, but these settings can be very game-specific and won't be covered here
     
@@ -115,6 +111,7 @@
     - If you get a warning about `DLSS Frame Generation` just make sure you have it off in-game settings. UEVR can't tell the difference between DLSS and DLSS Frame Gen
 - The `Reinitialize Runtime` button is here for when you are [adjusting convergence](#adjusting-depth-and-convergence)
 - The main settings you may want to modify are `UI Distance, UI Size` to push the in-game HUD to depth
+    - You can hold `Ctrl` and click on sliders to type in values and then hit `Enter`
 - If you don't want anything to render in your 2D game window, uncheck `Desktop Spectator View`
 - This is what the main window looks like in OpenVR
 - ![image](https://github.com/user-attachments/assets/a0598e03-6106-41cf-b15e-3614fe9f5159)
@@ -131,7 +128,7 @@
 ### Adjusting Depth and Convergence
 - UEVR has a built-in `World Scale` option that affects depth and convergence as well as the below VRto3D settings
 - UEVR can inject using OpenVR or OpenXR. Both are compatible with VRto3D, but there's some different behaviors
-- In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and you can reduce it for scenes where objects are closer to the camera (behaves similar to 3DVision convergence, but it's technically different)
+- In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and you can reduce it for scenes where objects are closer to the camera
 - Create as many different Depth (separation) presets as desired. Reference [VRto3D Profiles](#vrto3d-profiles)
 - It is recommended to use a SINGLE convergence value for every preset in a VRto3D profile to avoid issues and the performance hit stutter of changing convergence
 - If you want to adjust Convergence in both modes and then play in OpenXR mode, you will have to restart the game in-between

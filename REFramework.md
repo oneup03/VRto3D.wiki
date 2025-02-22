@@ -2,7 +2,6 @@
 - The main GitHub is [here](https://github.com/praydog/REFramework) but there are newer versions available as [nightlies](https://github.com/praydog/REFramework-nightly/releases) and on the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
 - Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
-- 3DVision is compatible with older RE Engine games, but the drivers are too old for newer ones (Dragon's Dogma 2 and newer)
 - You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
 
@@ -21,14 +20,6 @@
 
 
 # Game Specific Configurations
-
-| Game                                                  | 3DVision Compatible       |
-|-------------------------------------------------------|---------------------------|
-| [Dragon's Dogma 2](#dragons-dogma-2-and-kunitsu-gami) | No                        |
-| [Kunitsu-Gami](#dragons-dogma-2-and-kunitsu-gami)     | No                        |
-| [Monster Hunter Rise](#monster-hunter-rise)           | Yes                       |
-| [Resident Evil 4](#resident-evil-4-remake)            | Yes                       |
-| [Resident Evil VIllage](#resident-evil-8-village)     | Yes                       |
 
 
 ## Dragon's Dogma 2 and Kunitsu-Gami
@@ -110,16 +101,7 @@
     - Depth reset on Numpad 1
 
 ### REFramework Installation for RE4
-- Nightly Version
-    - Go to the [latest nightly](https://github.com/praydog/REFramework-nightly/releases/latest)
-    - Download the latest `RE4.zip` and extract it to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
-- pd-upscaler Version
-    - Create a GitHub account if you don't have one and login
-    - Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
-    - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
-- Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
-- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
-- Run the game and REFramework should initialize and load up SteamVR
+- Run the game once
 - Change in-game settings:
     - Graphics:
         - `Screen Resolution` to your render resolution
@@ -131,8 +113,17 @@
         - `Contact Shadows` to `Off`
         - `Lens Distortion` to `Off`
         - `Depth of Field` to `Off`
-- Close out of the game and SteamVR
-- Start RE4 again and SteamVR should load up
+- Close out of the game
+- Nightly Version
+    - Go to the [latest nightly](https://github.com/praydog/REFramework-nightly/releases/latest)
+    - Download the latest `RE4.zip` and extract it to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
+- pd-upscaler Version (recommended)
+    - Create a GitHub account if you don't have one and login
+    - Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
+    - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
+- Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
+- Run the game and REFramework should initialize and load up SteamVR
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
 

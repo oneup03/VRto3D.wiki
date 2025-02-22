@@ -7,10 +7,10 @@
     - Having 3DVision enabled will crash DX12 games when you launch them
     - Make sure your game runs on old drivers with 3D disabled before attempting to get it working with VRto3D (some games will complain about your driver but still run fine)
     - If you get a black screen while trying to run SteamVR + 3DVision, you may have to hard reset
-    - You can use a single monitor, but only Multi-Display mode will work due to 3DVision needing to always be fullscreen to activate. See [Displays](#displays) for options
+    - You can use a single monitor, but only Multi-Display mode will work due to 3DVision needing to always be fullscreen to activate. See [Displays](https://oneup03.github.io/VRto3D#displays) for options
     - If you run into one-eye issues or other weirdness, try using DDU and reinstalling the driver
 #### 3DVision Initial Setup
-- Complete the [Base Installation](#base-installation) section and follow the multi-display setup
+- Complete the [Base Installation](https://oneup03.github.io/VRto3D#base-installation) section and follow the multi-display setup
 - If you want full resolution per eye, enable DSR 4x in Nvidia Control Panel -> Manage 3D Settings, and then set your desktop resolution to match
 - Edit the `Documents\My Games\vrto3d\default_config.json` config file
     - Set the `window_width` and `window_height` to match your fullscreen desktop resolution
@@ -36,7 +36,7 @@
     - It is normal for the SteamVR window to display `Warning: attempt to run Stereoscopic 3D in non-stereo display mode`
 - Launch your Game
 - Make Game display in Windowed mode in-game or via `Alt + Enter`
-- Move Game window to your second display - reference [Multi-Display Setup](#multi-display-setup) section for methods to do this
+- Move Game window to your second display - reference [Multi-Display Setup](https://oneup03.github.io/VRto3D#multi-display-setup) section for methods to do this
 - If needed, inject VR mod
 - Verify that SteamVR Headset window is displaying the game alongside the 2D Game window
 - Enable 3D from Nvidia Control Panel (if you disabled it)
@@ -44,3 +44,8 @@
     - SteamVR Status will notify you if your headset window isn't fullscreen. Click on the `Enable Fullscreen Mode` notice or the headset window again to fix it
 - Click back on the 2D game window on your second display and hopefully input works and 3D is still displaying
     - `Alt + Tab` will break 3DVision, so don't use it and just move the mouse to your second display instead
+### UEVR Notes
+- 3DVision driver 452.06 seems to be compatible with all Unreal Engine games tested thus far, but some newer UE5 games may stop working at some point
+- Review the [3DVision steps which ARE NECESSARY for any UEVR game](#3dvision-steps-to-run-any-game-must-be-done-every-time)
+- It is normal to get this warning, but the game will likely play just fine
+- ![image](https://github.com/user-attachments/assets/6c7c2ce0-095a-4915-baf9-c52caec554af)

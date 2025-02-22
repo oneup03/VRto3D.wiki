@@ -8,9 +8,10 @@
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
-- These instructions are only for RealVR `v14.1.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
+- These instructions are only for RealVR `v17.0.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
 - You may get improved performance with `GPU Scheduling` ON - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
 
 
 ### RealVR Installation
@@ -42,18 +43,10 @@
 
 # Game Specific Configurations
 
-| Game                                        | 3DVision Compatible       |
-|---------------------------------------------|---------------------------|
-| [Cyberpunk 2077](#cyberpunk-2077)           | No                        |
-| [Elden Ring](#elden-ring)                   | Yes                       |
-| [Ghost of Tsushima](#ghost-of-tsushima)     | No                        |
-| [Horizon Zero Dawn](#horizon-zero-dawn)     | Yes                       |
-| Horizon Forbidden West                      | No                        |
-| [Spider-Man](#spider-man)                   | No                        |
-| [Uncharted](#uncharted-legacy-of-thieves)   | Yes                       |
-
 
 ## Cyberpunk 2077
+
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
@@ -64,19 +57,6 @@
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Cyberpunk
-- Disable TAA
-    - Create `Cyberpunk 2077\engine\config\platform\pc\user.ini` and put this text inside it
-```
-[Developer/FeatureToggles]
-Antialiasing = false
-ScreenSpaceReflection = false
-```
-- Download the latest [ReShade](https://reshade.me/#download) to install SMAA/FXAA
-    - Run the ReShade installer
-    - Browse to to your `Cyberpunk 2077\bin\x64\Cyberpunk2077.exe` then click Next
-    - Select DirectX 12 and click Next
-    - Make sure `SweetFX` is checked and click Next, Next, Finish
-- Delete `dxgi.dll` from your `Cyberpunk 2077\bin\x64` directory
 - Extract the contents of RealVR into your `Cyberpunk 2077\bin\x64` directory (overwrite if asked)
 - Run `RealConfig.bat`
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/Cyberpunk2077Ini.zip) to your `Cyberpunk 2077\bin\x64` directory and overwrite
@@ -86,18 +66,13 @@ ScreenSpaceReflection = false
     - Video: `Windowed` mode
     - Video: Set your `Resolution` to your desired render resolution
     - Video: `Monitor` to be your second monitor if using multiple displays
+    - Graphics: Resolution Scaling `DLSS Super Resolution`
+    - Graphics: DLSS Super Resolution Preset `Transformer Model`
+    - Graphics: DLSS Super Resolution `Performance` or higher
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `Cyberpunk2077Ini.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
-    - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
-
-![Screenshot 2024-10-05 145055](https://github.com/user-attachments/assets/269d0313-a81a-40b8-ae31-cf45f1047ef3)
-
-![Screenshot 2024-10-04 223308](https://github.com/user-attachments/assets/b85be290-909c-445b-9393-bc214e76d8b9)
-
-![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
-
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game
 
@@ -112,6 +87,7 @@ ScreenSpaceReflection = false
 ## Elden Ring
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
@@ -121,7 +97,19 @@ ScreenSpaceReflection = false
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Elden Ring
-- Extract the files into your `ELDEN RING\Game` directory next to `eldenring.exe`
+- Download the [DLSS mod](https://www.nexusmods.com/eldenring/mods/6794) and extract it to your `ELDEN RING\Game` directory
+- Edit Elden Ring launch parameters in Steam to this: `cmd /c start eldenring.exe & rem %command%`
+- Run Elden Ring once
+- Press `Home` to pull up the ERSS-FG menu
+    - Set `Nvidia DLSS` Super Sampling
+    - Set `Performance` or higher Quality Level
+    - Set `J` Render Preset
+    - Sharpening is optional
+    - HDR shouldn't be used
+- Press `Home` to close the menu
+- Exit the game
+- Delete Steam Elden Ring launch parameters
+- Extract the contents of RealVR into your `ELDEN RING\Game` directory 
 - Run `RealConfig.bat` and choose a preset - maybe try Medium
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/EldenRingIni.zip) to your `ELDEN RING\Game` directory and overwrite
 - Run the game from Steam
@@ -130,23 +118,16 @@ ScreenSpaceReflection = false
     - Screen Mode to `Windowed`
     - Resolution - can only choose 1:1 aspect ratio resolutions, so experiment with what gives you best visuals/performance
     - May want to disable Ray Tracing for performance
-    - Antialiasing to `low` (avoids TAA halo)
+    - Antialiasing to `High` (uses above DLSS mod)
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `EldenRingIni.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-
-![Screenshot 2024-09-28 151237](https://github.com/user-attachments/assets/0546b7f7-8356-4788-92d2-59a35bd2e1de)
-
-![Screenshot 2024-10-05 143645](https://github.com/user-attachments/assets/7b2036b3-185d-44dd-a079-83221ea9a076)
-
-![Screenshot 2024-09-28 151314](https://github.com/user-attachments/assets/f617a150-b85c-4bf7-9ab6-b3262e3b71dc)
-
 - Exit the game
 
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
-- Extract the files into your game directory next to `eldenring.exe`
+- Extract the files into your `ELDEN RING\Game` directory
 - Modify `SeamlessCoop/ersc_settings.ini` as desired
     - Set a `cooppassword` or the game won't launch!
 - Use `ersc_launcher.exe` to run the game
@@ -157,13 +138,16 @@ ScreenSpaceReflection = false
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
+- The ERSS-FG mod will still launch with the game, but you can't use the GUI while RealVR is also loaded
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Ghost of Tsushima
 
-- Steam overlay will conflict with RealVR and crash this game
+- Steam overlay may conflict with RealVR and crash this game
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
@@ -179,19 +163,19 @@ ScreenSpaceReflection = false
 - Launch the game once
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
-    - Display: Select `windowed` mode (This may take a few restarts to stick)
+    - Display: Select Window Mode `windowed` (This may take a few restarts to stick)
+    - Display: Select Aspect Ratio `16:9`
+    - Display: Select Upscale Method `DLSS`
+    - Display: Select Upscale Quality `Performance` or higher
+    - Display: Select Dynamic Resolution Scaling `Off`
+    - Display: Select Frame Generation `Off`
     - Display: Optionally change monitor for multi-display use
     - Graphics: `Motion Blur Strength` to `0`
     - Graphics: `Depth of Field` to `Off`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `GhostTsushimaIni.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-
-![Screenshot 2024-10-05 144806](https://github.com/user-attachments/assets/c610a2f2-7686-4a3a-ba54-69d1e1b1e299)
-
-![Screenshot 2024-09-28 184250](https://github.com/user-attachments/assets/e39d4df5-648f-46c9-8eea-804bbb24db3c)
-
 - Exit the game
 
 ### Start Ghost of Tsushima
@@ -203,6 +187,8 @@ ScreenSpaceReflection = false
 
 
 ## Horizon Zero Dawn
+
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
@@ -229,13 +215,8 @@ ScreenSpaceReflection = false
     - Optionally change Monitor for multi-display
     - Graphics: Disable `Motion Blur`
     - Adjust others as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `HorizonZeroDawnIni.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-
-![Screenshot 2024-10-05 145738](https://github.com/user-attachments/assets/bb593404-a430-48b1-8017-9a8ccb6e7343)
-
-![Screenshot 2024-09-28 173512](https://github.com/user-attachments/assets/33b13d7a-e36e-4999-97bd-14edc759884a)
-
 - Exit the game
 
 ### Start Horizon Zero Dawn
@@ -249,8 +230,10 @@ ScreenSpaceReflection = false
 
 ## Spider-Man
 
-- Steam overlay will conflict with RealVR and crash this game
+- Steam overlay may conflict with RealVR and crash this game
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
@@ -264,23 +247,21 @@ ScreenSpaceReflection = false
 - Run `RealConfig.bat`
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/SpiderManIni.zip) to your `Marvel's Spider-Man Remastered` directory and overwrite
 - Launch the game once
+- Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
     - Display: DO NOT TOUCH RESOLUTION OR ASPECT RATIO
     - Display: Select `windowed` mode
     - Display: Optionally change monitor for multi-display use
-    - Display: Set Upscale Method to `OFF`
-    - Display: Set Anti-Aliasing to `SMAA`
+    - Display: Set Frame Generation to `Off`
+    - Display: Set Upscale Method to `DLSS`
+    - Display: Set Upscale Quality to `Performance` or higher
+    - Display: Set Dynamic Resolution Scaling to `Off`
     - Graphics: `Motion Blur Strength and Film Grain Strength` to `0`
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
     - Adjust others as desired
-- Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `SpiderManIni.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-    - Nothing interesting on the `Spidey` tab
-
-![Screenshot 2024-10-05 150507](https://github.com/user-attachments/assets/7894b1b5-1928-4cd1-aa4f-34b91230bc5b)
-
 - Exit the game
 
 ### Start Spider-Man
@@ -292,6 +273,9 @@ ScreenSpaceReflection = false
 
 ## Uncharted Legacy of Thieves
 
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
@@ -301,13 +285,6 @@ ScreenSpaceReflection = false
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Uncharted
-- Download the latest [ReShade](https://reshade.me/#download) to install SMAA/FXAA
-    - Run the ReShade installer
-    - Browse to to your `Uncharted Legacy of Thieves Collection\u4.exe` then click Next
-    - Select DirectX 12 and click Next
-    - Make sure `SweetFX` is checked and click Next, Next, Finish
-- Delete `dxgi.dll` from your `Uncharted Legacy of Thieves Collection` directory
-- Disable TAA: Download the latest [Windows Game Patches](https://github.com/illusion0001/Windows-Game-Patches/releases/latest) (NOT the pdb one), extract `x64\Uncharted4TLL.NoTAA\Uncharted4TLL.NoTAA.asi` and `x64\!ASI_Loader_x64\dinput8.dll` to your `Uncharted Legacy of Thieves Collection` directory, and rename `dinput8.dll` to `winmm.dll`
 - Extract the contents of RealVR into your `Uncharted Legacy of Thieves Collection` directory (overwrite if asked)
 - Run `RealConfig.bat`
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/UnchartedLegacyIni.zip) to your `Uncharted Legacy of Thieves Collection` directory and overwrite
@@ -316,29 +293,19 @@ ScreenSpaceReflection = false
 - Change in-game settings:
     - Display: `Windowed` mode
     - Display: `Monitor` to be your second monitor if using multiple displays
+    - Display: DLSS to `Performance` or higher
     - Display: `Render Scale` should be adjusted as desired
     - Display: Other settings should have been disabled by RealVR already
     - Resolution should be set using RealVR and Aspect Ratio Auto should work
     - Advanced Graphics can be modified as desired
-- Open the RealVR menu using `PAUSE` and adjust the settings as shown in the pictures if you didn't use the provided `UnchartedLegacyIni.zip`
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-    - The `ReShade` tab can be used to inject SMAA+FXAA as a replacement for TAA. Make sure SMAA is above FXAA and use the settings given here. Click the `Performance Mode` checkbox at the bottom when finished
-
-![Screenshot 2024-10-12 144941](https://github.com/user-attachments/assets/8693ccbe-0609-479d-8d0e-8ebaf48c5ae4)
-
-![Screenshot 2024-10-12 145000](https://github.com/user-attachments/assets/158d558d-5d99-4d61-a563-ca5edc3ea6d4)
-
-![Screenshot 2024-10-12 145040](https://github.com/user-attachments/assets/bed471b4-1257-41fc-80b2-d282fa39d5cb)
-
-![Screenshot 2024-09-28 204805](https://github.com/user-attachments/assets/76cc82c1-9381-45f4-912b-4d3174c6919f)
-
 - Exit the game
 
 ### Start Uncharted
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Annoyingly, the game doesn't seem to remember your `Monitor` setting, so you may need to change it every time
-- You will likely notice some dithering due to disabling TAA
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
