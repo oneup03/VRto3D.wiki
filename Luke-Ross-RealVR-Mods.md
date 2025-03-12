@@ -11,7 +11,7 @@
 - These instructions are only for RealVR `v17.0.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
 - You may get improved performance with `GPU Scheduling` ON - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
+- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
 
 
 ### RealVR Installation
@@ -147,7 +147,7 @@
 
 - Steam overlay may conflict with RealVR and crash this game
 - TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
@@ -233,7 +233,7 @@
 - Steam overlay may conflict with RealVR and crash this game
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
 - TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
@@ -274,7 +274,7 @@
 ## Uncharted Legacy of Thieves
 
 - TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://old.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running
