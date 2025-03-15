@@ -31,8 +31,8 @@
 3. Either import a profile with `Import Config` or [modify the highlighted settings](#uevr-per-game-initial-setup)
 4. Inject into the game
 - ![Screenshot 2024-11-01 153739](https://github.com/user-attachments/assets/e2622eb1-1489-4a48-9c1a-40665e90b135)
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 - Modify [UEVR in-game settings](#uevr-in-game)
 - Adjust [Depth and Convergence](#adjusting-depth-and-convergence)
 - Exit the game
@@ -46,8 +46,8 @@
     - Choose OpenVR or OpenXR (recommended) mode
     - Inject into the game
 - SteamVR should start
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls. Mouse control is not possible
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls. Mouse control is supported
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Detailed Steps
