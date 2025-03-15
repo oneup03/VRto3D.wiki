@@ -80,7 +80,7 @@
 
 ### VRto3D Settings
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17267125/mafiadefinitiveedition.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/19264783/mafiadefinitiveedition.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Pitch emulation with a radius
     - Pitch emulation is disabled while holding left bumper
@@ -129,7 +129,7 @@
 
 ### VRto3D Settings
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/17267129/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/19264789/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Pitch emulation with a radius
     - Pitch emulation is disabled while holding left bumper
