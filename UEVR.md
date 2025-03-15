@@ -7,7 +7,6 @@
 ## General Notes and References
 - A list of compatible Unreal Engine games and profiles is available either on the [website](https://uevr-profiles.com/) or on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
 - You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Missing UI in-game is caused when the VRto3D `debug_enable` is set to `false` and the `Headset Window` is not proper fullscreen. (leave this setting to `true` unless you are using Legacy 3DVision)
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
 - The order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
 - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution

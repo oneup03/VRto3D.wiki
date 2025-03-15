@@ -1,6 +1,7 @@
 ## 3DVision Installation (only if you need this output format)
 
 - These instructions are only kept here to be complete. You should be using Frame Sequential through WibbleWobble instead of this
+- VRto3D 3.0.1 is still compatible with this output method, but newer versions are not
 - This will be the worst experience due to the finicky nature of 3DVision drivers. It is highly recommended to get a different 3D Display to use moving forward.
 - Only Driver v425.31 or 452.06 may work, so only RTX20 series or older
     - Some DX12 games are not compatible with these old drivers (crashes), but the majority will still work and all UEVR games are compatible thus far
@@ -15,7 +16,7 @@
 - Edit the `Documents\My Games\vrto3d\default_config.json` config file
     - Set the `window_width` and `window_height` to match your fullscreen desktop resolution
     - Set the `render_width` and `render_height` to be the resolution you want per eye, can be lower or higher than the window setting, 1920x1080 recommended for 2080ti
-    - Set the `debug_enable` flag to `false` to enable fullscreen mode ***3D will not work if you miss this setting***
+    - Set the `debug_enable` flag to `false` to enable fullscreen mode ***3D will not work if you miss this setting*** This has been removed as of VRto3D v3.1
 - Download Bo3b's [SbS to 3DVision](https://bo3b.s3.amazonaws.com/SD3D_eng.7z) tool and extract the contents to your `Steam\steamapps\common\SteamVR\bin\win64` folder
 - Enable 3D and Global hack. [3D Fix Manager](https://helixmod.blogspot.com/2017/05/3d-fix-manager.html) can do this
 - Run SteamVR from Steam

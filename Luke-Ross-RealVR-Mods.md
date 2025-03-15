@@ -6,7 +6,6 @@
 - RealVR usually forces a 1:1 aspect ratio in the 2D game window. In some games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D regardless of the game window's aspect ratio
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
-- Single Display users will need to set `debug_enable` to `true` for RealVR mods to work (already the default)
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
 - These instructions are only for RealVR `v17.0.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
