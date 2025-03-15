@@ -72,7 +72,7 @@
 - Open Nvidia Control Panel 
     - Under the `Change Resolution` tab, set `Refresh Rate` to `100Hz` or `120Hz` and click `Apply`
     - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
-- WibbleWobbleVR SteamVR Settings
+- WibbleWobbleVR Settings
     - Press `Shift + END` again to bring up the WibbleWobble menu
     - Press `Shift + /` to (un)focus WibbleWobble (necessary to see anything else on desktop)
     - Select `Client Config`
@@ -132,5 +132,5 @@
 - If your 3D Emitter doesn't trigger or you are getting too much wobbling, try this in the Nvidia Control Panel:
     - Toggling GSync On/Off
     - Toggling 3DVision On/Off
-- - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
+- If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
 - **To uninstall the driver completely, navigate to the WibbleWobbleVR folder and Run Uninstall.bat; you may need to run as administrator.**
