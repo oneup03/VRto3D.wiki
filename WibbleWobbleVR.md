@@ -1,4 +1,4 @@
-# WibbleWobble Setup and Configuration
+﻿# WibbleWobble Setup and Configuration
 - Using WibbleWobble is at your own risk to your monitor/emitter/glasses. It works well but is unofficial
 - WibbleWobble works with 3DVision, Open3DOLED, and several DIY hardware solutions
 - These instructions cover 3DVision Hardware setup, but will hopefully be useful for others as well
@@ -111,7 +111,7 @@
    - **SHIFT + /** again will re-focus the WibbleWobble window once you have confirmed entering VR mode.
    - Sometimes it's enough to just focus the game window with **ALT + TAB** and hit enter to confirm the option.
 3. **Configure or Play:**  
-   - Once launched, you can adjust WibbleWobble�s settings or begin playing.
+   - Once launched, you can adjust WibbleWobble’s settings or begin playing.
    - VR specific settings such as resolution, fov, etc.. can be changed inside VR Config.
        - FoV & Focal Length may not update properly when a game is running and require you to restart the game or mod
    - Changes to Resolution require a SteamVR restart; this is an OpenVR limitation.
