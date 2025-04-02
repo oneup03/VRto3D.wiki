@@ -76,7 +76,7 @@
 
 
 ### UEVR Initial Setup
-- Download either the latest [nightly](https://github.com/praydog/UEVR-nightly/releases/latest)
+- Download the latest [nightly](https://github.com/praydog/UEVR-nightly/releases/latest)
 - Extract the zip into a new folder of your choosing
 - Right Click `UEVRInjector.exe` and select `Properties`
     - Can also do this with a shortcut on your desktop

@@ -68,6 +68,7 @@
     - Graphics: Resolution Scaling `DLSS Super Resolution`
     - Graphics: DLSS Super Resolution Preset `Transformer Model`
     - Graphics: DLSS Super Resolution `Performance` or higher
+    - Graphics: DLSS Ray Reconstruction `Off` (causes ghosting)
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
@@ -144,6 +145,7 @@
 
 ## Ghost of Tsushima
 
+- Turn OFF HDR in Windows
 - Steam overlay may conflict with RealVR and crash this game
 - TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
 - Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
