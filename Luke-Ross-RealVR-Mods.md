@@ -272,6 +272,56 @@
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
+## Star Wars Outlaws
+
+- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- Game Window doesn't do a good job of capturing the mouse, so mouse controls may prove finnicky
+
+### VRto3D Settings for Star Wars Outlaws
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A static medium depth preset that is good for most gameplay
+    - A lower depth preset toggle when you press the guide button or Numpad 2 for some cutscenes and computer hacking
+    - Depth reset on Numpad 1
+
+### Install RealVR mod for Star Wars Outlaws
+- Extract the contents of RealVR into your `Star Wars Outlaws` directory
+- Run `RealConfig.bat`
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/SWOutlawsIni.zip) to your `Star Wars Outlaws` directory and overwrite
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Change in-game settings:
+    - Video
+        - Vertical Sync `Off`
+        - Display Mode `Window`
+        - Nvidia Reflex Low Latency `Off`
+        - Upscaler Type `Nvidia DLSS`
+        - Legacy Mode `Off`
+        - Frame Generation `Off`
+        - Ray Reconsturction `Off`
+        - Upscaler Mode `Fixed`
+        - Upscaler Quality as desired to hit 60fps per-eye performance
+    - Graphics
+        - Overall Quality and Advanced Graphics can be set as desired ***Changing presets will reset some of the above settings***
+        - Cinematic Lens `Off`
+        - Film Grain `Off`
+        - Depth of Field `Low`
+        - Motion blur intensity/Camera/Per-object `0`
+        - Nvidia RTX Direct Lighting `Off`
+- Optionally open the RealVR menu using `PAUSE` and adjust other settings
+    - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
+- Exit the game
+
+### Start Star Wars Outlaws
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Click the `You are using an old graphics driver with known issues, please update now` warning to dismiss it if you encounter it. This warning is not really accurate, as currently Nvidia driver 566.36 is more stable for this game than newer drivers
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+
 ## Uncharted Legacy of Thieves
 
 - TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
