@@ -24,13 +24,16 @@
 
 3. Go to `Documents\My Games\vrto3d` and edit the config:
 
-    - Adjust the `render_width` and `render_height` to your desired rendering resolution
-    - Set the `window_height` to match `render_height`
-    - To display the full resolution per-eye, set `window_width` to be 2x `render_width`
+    - Set the `window_height` and `window_width` to the desired resolution of your virtual 3D display
+        - A 16:9 resolution is recommended as that is what VRto3D profiles target
+    - Adjust the `render_height` and `render_width` to your desired rendering resolution
+        - `render_width` can be `window_width / 2` for more performance in some mods/games
 
-4. (Optional but recommended) Set SteamVR as your ***OpenXR runtime***:
+4. Set SteamVR as your ***OpenXR runtime***:
 
-    - Open SteamVR → Hamburger menu → Settings → OpenXR → Set SteamVR as OpenXR Runtime
+    - Open SteamVR → Hamburger menu → Settings → OpenXR → Set SteamVR as OpenXR Runtime and then close it
+    - Force SteamVR to use the VRto3D driver by editing `Steam\config\steamvr.vrsettings` and under the `steamvr : {` section, add this line: `"forcedDriver" : "vrto3d",`
+    - You will have to reverse/remove these settings if you want to play normal VR again
 
 5. Launch Virtual Desktop Streamer, crank all options to max (e.g., 120 MBit bitrate), but ***leave all VR streaming options alone***—they don’t matter for this setup. We're only using Virtual Desktop Mode, not actual VR.
 
@@ -74,8 +77,6 @@
     - OpenVR: Resolution can't be changed in UEVR.
     - OpenXR: Resolution can be changed.
     - No need to go beyond 3840x1080 (1920x1080 per eye), since Quest 3’s native resolution is ~2064x2208 per eye and you’re only using part of the display (it's a floating window, not full FOV).
-
-***⚠️ Important: Never click "Reinitialize Runtime"! That will break everything and launch actual VR, bypassing the virtual HMD setup.***
 
 ## 📈 Using Lossless Scaling (Frame Generation & Upscaling)
 - Works great for both frame generation and upscaling.

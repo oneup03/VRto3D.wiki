@@ -300,7 +300,7 @@
         - Upscaler Type `Nvidia DLSS`
         - Legacy Mode `Off`
         - Frame Generation `Off`
-        - Ray Reconsturction `Off`
+        - Ray Reconstruction `Off`
         - Upscaler Mode `Fixed`
         - Upscaler Quality as desired to hit 60fps per-eye performance
     - Graphics
