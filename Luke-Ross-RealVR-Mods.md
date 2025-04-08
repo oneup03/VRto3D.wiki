@@ -7,14 +7,14 @@
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - It is recommended to set games to run in windowed mode to facilitate moving the 2D view to another display. However, some games will need to run in borderless mode to have the correct resolution
-- These instructions are only for RealVR `v17.0.0` or newer. For older RealVR mods, [check here](https://github.com/oneup03/VRto3D/wiki/Legacy-RealVR-Mods)
+- These instructions are only for RealVR `v17.0.0` or newer. For older RealVR mods, [check here](https://oneup03.github.io/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
-- You may get improved performance with `GPU Scheduling` ON - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
+- You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable it for games
 
 
 ### RealVR Installation
-- Sign up for Luke Ross' [Patreon](https://www.patreon.com/realvr/posts)
+- Sign up for Luke Ross' <a href="https://www.patreon.com/realvr/posts" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Download the latest RealVR release
 - If you previously installed RealVR to a game, it's a good idea to completely remove it by deleting `RealRepo` `cudart64_110.dll` `dxgi.dll` `openvr_api.dll` `RealConfig.bat` `RealVR.ini` `RealVR64.log` from the game's exe folder
 - Extract the files next to your game's exe
@@ -45,7 +45,7 @@
 
 ## Cyberpunk 2077
 
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
@@ -87,7 +87,7 @@
 ## Elden Ring
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
@@ -147,8 +147,8 @@
 
 - Turn OFF HDR in Windows
 - Steam overlay may conflict with RealVR and crash this game
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
@@ -189,7 +189,7 @@
 
 ## Horizon Zero Dawn
 
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
@@ -233,8 +233,8 @@
 
 - Steam overlay may conflict with RealVR and crash this game
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
@@ -274,8 +274,8 @@
 
 ## Star Wars Outlaws
 
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
 - Game Window doesn't do a good job of capturing the mouse, so mouse controls may prove finnicky
 
 ### VRto3D Settings for Star Wars Outlaws
@@ -324,8 +324,8 @@
 
 ## Uncharted Legacy of Thieves
 
-- TURN ON `Hardware Accelerated GPU Scheduling` [here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
-- Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable DLSS Transformer model
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running

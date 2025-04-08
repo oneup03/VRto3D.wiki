@@ -3,8 +3,8 @@
 ## Prerequisites
 - This will work on any Nvidia GPU/Driver, but AMD/Intel will not work
 - If you already have a 3DVision or 3D Interlaced or 3DTVPlay compatible device, use that instead of this more complex and multi-layered setup
-- Use [3D Fix Manager](https://helixmod.blogspot.com/2017/05/3d-fix-manager.html) to install 3DVision drivers
-- [VRto3D Setup](https://github.com/oneup03/VRto3D#base-installation) is completed and working for your display
+- Use <a href="https://helixmod.blogspot.com/2017/05/3d-fix-manager.html" target="_blank" rel="noopener noreferrer">3D Fix Manager</a> to install 3DVision drivers
+- [VRto3D Setup](https://oneup03.github.io/VRto3D#base-installation) is completed and working for your display
 
 ## VRto3D Setup
 - Set the `disable_hotkeys` VRto3D setting to `true` (be sure to set it back to `false` when not running a DX9 game!)
@@ -34,7 +34,7 @@
 ## Game Setup
 - Helixmod installation
     - Run the game at least once to configure graphics settings according to any requirements from the 3DVision driver or Helixmod
-    - Install the 3D fix - can be done manually by downloading it from [HelixMod](https://helixmod.blogspot.com/2013/10/game-list-automatically-updated.html) or through 3D Fix Manager
+    - Install the 3D fix - can be done manually by downloading it from <a href="https://helixmod.blogspot.com/2013/10/game-list-automatically-updated.html" target="_blank" rel="noopener noreferrer">HelixMod</a> or through 3D Fix Manager
     - Run the game again and make sure you are seeing Anaglyph 3D
     - Exit the game
 - Game Launch Shortcut (Can use HelixVision instead of this process, but it doesn't include all possible DX9 games)

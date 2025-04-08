@@ -1,5 +1,5 @@
 ## vorpX is a paid software that injects into a wide variety of games and either provides a DirectVR mode or a Cinematic/Immersive 3D mode
-- Available for purchase and download [here](https://www.vorpx.com/)
+- Available for purchase and download <a href="https://www.vorpx.com/" target="_blank" rel="noopener noreferrer">here</a>
 - It has a built-in SbS display mode that you may want to try first, but if you need support for a different type of 3D display, you can use VRto3D to help with that
 - Make sure you already have VRto3D setup for your display first
 - vorpX is 3DVision compatible
@@ -53,8 +53,8 @@
 
 These are a few lists of games that support Geometry Reconstruction mode, but none of them are likely complete
 
-- Detailed [Spreadsheet](https://docs.google.com/spreadsheets/d/17I07-RpOsVpc1XzswJ4zobAisT0ouoONXeNwGDjqDI0/edit?usp=sharing)
-- Steam [curator](https://store.steampowered.com/curator/38688993/)
-- vorpX [forum](https://www.vorpx.com/forums/topic/geometry-vr-game-list/)
-- List of [full-VR games](https://www.vorpx.com/forums/topic/good-full-vr-games-for-beginners/) - this includes some that are Z3D only though
-- Uncategorized list of [all vorpX games](https://www.vorpx.com/supported-games/)
+- Detailed <a href="https://docs.google.com/spreadsheets/d/17I07-RpOsVpc1XzswJ4zobAisT0ouoONXeNwGDjqDI0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Spreadsheet</a>
+- Steam <a href="https://store.steampowered.com/curator/38688993/" target="_blank" rel="noopener noreferrer">curator</a>
+- vorpX <a href="https://www.vorpx.com/forums/topic/geometry-vr-game-list/" target="_blank" rel="noopener noreferrer">forum</a>
+- List of <a href="https://www.vorpx.com/forums/topic/good-full-vr-games-for-beginners/" target="_blank" rel="noopener noreferrer">full-VR games</a> - this includes some that are Z3D only though
+- Uncategorized list of <a href="https://www.vorpx.com/supported-games/" target="_blank" rel="noopener noreferrer">all vorpX games</a>

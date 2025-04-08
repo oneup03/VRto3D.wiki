@@ -1,4 +1,4 @@
-﻿Thanks to 2_young_2_die's [reddit post](https://www.reddit.com/r/Stereo3Dgaming/comments/1jjnleo/uevr_vrto3d_on_quest_3_using_virtual_desktop_guide/), there are now instructions for getting VRto3D running on Virtual Desktop! Head over to the reddit post if you need more support.
+﻿Thanks to 2_young_2_die's <a href="https://www.reddit.com/r/Stereo3Dgaming/comments/1jjnleo/uevr_vrto3d_on_quest_3_using_virtual_desktop_guide/" target="_blank" rel="noopener noreferrer">reddit post</a>, there are now instructions for getting VRto3D running on Virtual Desktop! Head over to the reddit post if you need more support.
 
 ## 🧰 Tools Used
 - UEVR – For injecting Unreal games into a VR-compatible view

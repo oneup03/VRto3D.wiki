@@ -11,7 +11,7 @@
 
 ### VRto3D settings
 - `pitch_enable` should be set to `true` for any Legacy RealVR mod. This pitches the virtual HMD up/down, restoring pitch control in-game.
-- `ctrl_toggle_key` This toggles on/off HMD pitch control. If a game has a radial menu that uses the right stick, you want to set this to the XInput button that pulls up the radial menu. If you only occasionally need to toggle off pitch control, set this to Start/Select/Guide. [Button Options here](https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h)
+- `ctrl_toggle_key` This toggles on/off HMD pitch control. If a game has a radial menu that uses the right stick, you want to set this to the XInput button that pulls up the radial menu. If you only occasionally need to toggle off pitch control, set this to Start/Select/Guide. <a href="https://github.com/oneup03/VRto3D/blob/main/vrto3d/src/key_mappings.h" target="_blank" rel="noopener noreferrer">Button Options here</a>
 - `ctrl_toggle_type` if a game has a radial menu that uses the right stick, set this to `"hold"` If pitch control only needs to be disabled occasionally, set this to `"toggle"`
 - `pitch_radius` this is useful for 3rd person games. It additionally makes the virtual HMD orbit (moving up/down & forward/back) when pitching up/down. `4.0` seems like a good value to start testing with. This can be adjusted in-game using the `Ctrl [` and `Ctrl ]` hotkeys
 - `ctrl_deadzone` this can be increased if you want to avoid accidentally pitching. There is some judder when the HMD moves, so you may want to increase this if you don't need to aim up/down much in-game. `0.15` seems like a good value
@@ -50,7 +50,7 @@
 - Back out until the window closes
 
 ### XInput blocking using XInput Plus (Only try this as a last resort)
-- Download [XInput Plus](https://0dd14lab.net/bin/xinputplus/) and extract it to a folder
+- Download <a href="https://0dd14lab.net/bin/xinputplus/" target="_blank" rel="noopener noreferrer">XInput Plus</a> and extract it to a folder
 - This tool will allow you to disable the y-axis output of your XInput controller. This will cause issues in games that use the right joystick for a weapon wheel, map zoom, etc
 - Download the tool and run it
 - Set the Target Program to the main exe of your game

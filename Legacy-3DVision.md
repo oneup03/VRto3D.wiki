@@ -17,8 +17,8 @@
     - Set the `window_width` and `window_height` to match your fullscreen desktop resolution
     - Set the `render_width` and `render_height` to be the resolution you want per eye, can be lower or higher than the window setting, 1920x1080 recommended for 2080ti
     - Set the `debug_enable` flag to `false` to enable fullscreen mode ***3D will not work if you miss this setting*** This has been removed as of VRto3D v3.1
-- Download Bo3b's [SbS to 3DVision](https://bo3b.s3.amazonaws.com/SD3D_eng.7z) tool and extract the contents to your `Steam\steamapps\common\SteamVR\bin\win64` folder
-- Enable 3D and Global hack. [3D Fix Manager](https://helixmod.blogspot.com/2017/05/3d-fix-manager.html) can do this
+- Download Bo3b's <a href="https://bo3b.s3.amazonaws.com/SD3D_eng.7z" target="_blank" rel="noopener noreferrer">SbS to 3DVision</a> tool and extract the contents to your `Steam\steamapps\common\SteamVR\bin\win64` folder
+- Enable 3D and Global hack. <a href="https://helixmod.blogspot.com/2017/05/3d-fix-manager.html" target="_blank" rel="noopener noreferrer">3D Fix Manager</a> can do this
 - Run SteamVR from Steam
 - Press `Home` to bring up the ReShade menu and select the SBS `SBS_to_Double.fx` shader and click `Reload`
 - Enable ReShade's `Performance Mode` checkbox

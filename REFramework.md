@@ -1,8 +1,8 @@
 # REFramework is a VR mod for Capcom's RE Engine
-- The main GitHub is [here](https://github.com/praydog/REFramework) but there are newer versions available as [nightlies](https://github.com/praydog/REFramework-nightly/releases) and on the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
-- Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
+- The main GitHub is <a href="https://github.com/praydog/REFramework" target="_blank" rel="noopener noreferrer">here</a> but there are newer versions available as <a href="https://github.com/praydog/REFramework-nightly/releases" target="_blank" rel="noopener noreferrer">nightlies</a> and on the <a href="https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler" target="_blank" rel="noopener noreferrer">pd_upscaler branch</a>
+- Support praydog's efforts on <a href="https://www.patreon.com/praydog/" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
-- You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 
 ### Quick Reference
@@ -26,7 +26,7 @@
 - no VRto3D profile created for either yet - create one and share it!
 - REFramework support is WIP but the games are relatively playable in their current states
 - Both use the `DD2.zip` 
-- Can try either the REFramework [nightly](https://github.com/praydog/REFramework-nightly/releases) or the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler)
+- Can try either the REFramework <a href="https://github.com/praydog/REFramework-nightly/releases" target="_blank" rel="noopener noreferrer">nightly</a> or the <a href="https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler" target="_blank" rel="noopener noreferrer">pd_upscaler branch</a>
 - May need to try these settings in `re2_fw_config.txt`
     - `VR_AllowEngineOverlays= false`
     - `VR_AlternateFrameRendering=true`
@@ -52,7 +52,7 @@
 
 ### REFramework Installation for MHRise
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/MonsterHunterRise.zip) to your `MonsterHunterRise` folder (you should be placing several `.dll` and `.txt` files and the `reframework` folder next to `MonsterHunterRise.exe`)
-- Optionally, additional MHRise mods that are compatible with REFramework can be added if desired - [SpiritBirds](https://www.nexusmods.com/monsterhunterrise/mods/886) and [Remove Monster Kill-Cam Plus Stylish SlowMo Finishers](https://www.nexusmods.com/monsterhunterrise/mods/93) work
+- Optionally, additional MHRise mods that are compatible with REFramework can be added if desired - <a href="https://www.nexusmods.com/monsterhunterrise/mods/886" target="_blank" rel="noopener noreferrer">SpiritBirds</a> and <a href="https://www.nexusmods.com/monsterhunterrise/mods/93" target="_blank" rel="noopener noreferrer">Remove Monster Kill-Cam Plus Stylish SlowMo Finishers</a> work
 - Run the game and REFramework should initialize and load up SteamVR
 - Change in-game settings:
     - Display:
@@ -115,11 +115,11 @@
         - `Depth of Field` to `Off`
 - Close out of the game
 - Nightly Version
-    - Go to the [latest nightly](https://github.com/praydog/REFramework-nightly/releases/latest)
+    - Go to the <a href="https://github.com/praydog/REFramework-nightly/releases/latest" target="_blank" rel="noopener noreferrer">latest nightly</a>
     - Download the latest `RE4.zip` and extract it to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
 - pd-upscaler Version (recommended)
     - Create a GitHub account if you don't have one and login
-    - Go to the [pd_upscaler branch](https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler) and click the newest/topmost workflow run link that has a `Green Checkmark` 
+    - Go to the <a href="https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler" target="_blank" rel="noopener noreferrer">pd_upscaler branch</a> and click the newest/topmost workflow run link that has a `Green Checkmark`
     - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
 - Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder

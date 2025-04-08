@@ -17,7 +17,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest release:**
-	[Releases Here](https://github.com/PHARTGAMES/WibbleWobbleCore/releases)
+    <a href="https://github.com/PHARTGAMES/WibbleWobbleCore/releases" target="_blank" rel="noopener noreferrer">Releases Here</a>
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Disable Desktop Scaling:**
@@ -56,11 +56,11 @@
     - On the OpenXR tab
         - Make sure Current OpenXR Runtime is `SteamVR`
         - Disable OpenXR API Layers if you have any
-- Download the latest [CRU Release](https://customresolutionutility.net/) and save it to your WibbleWobble folder
+- Download the latest <a href="https://customresolutionutility.net/" target="_blank" rel="noopener noreferrer">CRU Release</a> and save it to your WibbleWobble folder
 - Run `CRU.exe` and grant it admin
     - Take note of your monitor's EDID (first 7 characters in the dropdown list)
     - Exit CRU
-- Download the latest [NvTimingsEd Release](https://github.com/rajkosto/NvTimingsEd/releases) and save it to your WibbleWobble folder
+- Download the latest <a href="https://github.com/rajkosto/NvTimingsEd/releases" target="_blank" rel="noopener noreferrer">NvTimingsEd Release</a> and save it to your WibbleWobble folder
 - Run `NvTimingsEd.exe` and grant it admin
     - From the drop down list, select your monitor's EDID (AUS_27B1 for Asus PG278QR for example)
     - Select the framerate you want to run 3D at

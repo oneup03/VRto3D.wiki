@@ -1,21 +1,21 @@
 # UEVR is a VR mod for Unreal Engine 4 & 5 games
-- The main GitHub is located [here](https://github.com/praydog/UEVR)
-- Support praydog's efforts on [Patreon](https://www.patreon.com/praydog/)
-- Join the [Flat2VR Discord](https://flat2vr.com) to stay up to date on UEVR and new games
+- The main GitHub is located <a href="https://github.com/praydog/UEVR" target="_blank" rel="noopener noreferrer">here</a>
+- Support praydog's efforts on <a href="https://www.patreon.com/praydog/" target="_blank" rel="noopener noreferrer">Patreon</a>
+- Join the <a href="https://flat2vr.com" target="_blank" rel="noopener noreferrer">Flat2VR Discord</a> to stay up to date on UEVR and new games
 
 
 ## General Notes and References
-- A list of compatible Unreal Engine games and profiles is available either on the [website](https://uevr-profiles.com/) or on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
-- You may get improved performance with `GPU Scheduling` OFF - you can [change it here](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- A list of compatible Unreal Engine games and profiles is available either on the <a href="https://uevr-profiles.com/" target="_blank" rel="noopener noreferrer">website</a> or on <a href="https://discord.com/channels/747967102895390741/1062167556129030164" target="_blank" rel="noopener noreferrer">Discord</a>
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
 - The order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
 - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution
-- New DLSS Transformer Model looks good and generally works with UEVR. Use [these steps](https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/) to enable it for games
+- New DLSS Transformer Model looks good and generally works with UEVR. Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable it for games
  
 
 ### UEVR Video Guide
-- This [video guide](https://youtu.be/CW60zLLo2fw) is a great orientation to UEVR, but it is aimed at VR users
-- Here's a brief [video demonstration](https://www.youtube.com/watch?v=0caYbmcthkg&t=2926s) of running with VRto3D and Hogwarts Legacy
+- This <a href="https://youtu.be/CW60zLLo2fw" target="_blank" rel="noopener noreferrer">video guide</a> is a great orientation to UEVR, but it is aimed at VR users
+- Here's a brief <a href="https://www.youtube.com/watch?v=0caYbmcthkg&t=2926s" target="_blank" rel="noopener noreferrer">video demonstration</a> of running with VRto3D and Hogwarts Legacy
 - Specifics of using UEVR with VRto3D will be outlined on this wiki
 
 
@@ -76,20 +76,20 @@
 
 
 ### UEVR Initial Setup
-- Download the latest [nightly](https://github.com/praydog/UEVR-nightly/releases/latest)
+- Download the latest <a href="https://github.com/praydog/UEVR-nightly/releases/latest" target="_blank" rel="noopener noreferrer">nightly</a>
 - Extract the zip into a new folder of your choosing
 - Right Click `UEVRInjector.exe` and select `Properties`
     - Can also do this with a shortcut on your desktop
 - Under the `Compatibility` tab, select `Run this program as an administrator` and click `OK`
-- [Turn OFF GPU Scheduling](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/)
+- <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">Turn OFF GPU Scheduling</a>
 
 
 ### UEVR Per-Game Initial Setup
 - DO NOT RENAME THESE PROFILE ZIPS OR UEVR WILL NOT WORK
-- A few profiles are available for VRto3D users [here](https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr)
-- Profiles can also be downloaded from the UEVR [website](https://uevr-profiles.com/)
+- A few profiles are available for VRto3D users <a href="https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr" target="_blank" rel="noopener noreferrer">here</a>
+- Profiles can also be downloaded from the UEVR <a href="https://uevr-profiles.com/" target="_blank" rel="noopener noreferrer">website</a>
     - These may have VR specific settings, so you may need to tweak them or just create your own (read on)
-- You can also search for recommended settings on [Discord](https://discord.com/channels/747967102895390741/1062167556129030164)
+- You can also search for recommended settings on <a href="https://discord.com/channels/747967102895390741/1062167556129030164" target="_blank" rel="noopener noreferrer">Discord</a>
 - UEVR has a built-in function to manage profiles using `Export Config` and `Import Config` which will accept the zipped profiles you download
 - The `Open Global Dir` opens your `C:\Users\<user>\AppData\Roaming\UnrealVRMod` folder where all UEVR profiles are stored
     - If you run into some issue with a game crashing, you can try deleting its folder from here
