@@ -2,6 +2,7 @@
 - Using WibbleWobble is at your own risk to your monitor/emitter/glasses. It works well but is unofficial
 - WibbleWobble works with 3DVision, Open3DOLED, and several DIY hardware solutions
 - These instructions cover 3DVision Hardware setup, but will hopefully be useful for others as well
+- Visit the <a href="https://discord.gg/gGUufTdpgG" target="_blank" rel="noopener noreferrer">WibbleWobble Discord</a> for help and support
 
 
 ## Switching From VRto3D (+WibbleWobbleReshade) to WibbleWobbleVR
@@ -74,6 +75,7 @@
     - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
 - WibbleWobbleVR Settings
     - Press `Shift + END` again to bring up the WibbleWobble menu
+    - ***You have to press `Enter` key to apply any WibbleWobble setting***
     - Press `Shift + /` to (un)focus WibbleWobble (necessary to see anything else on desktop)
     - Select `Client Config`
         - Set `Window Size X/Y` for your Fullscreen Resolution
@@ -132,5 +134,6 @@
 - If your 3D Emitter doesn't trigger or you are getting too much wobbling, try this in the Nvidia Control Panel:
     - Toggling GSync On/Off
     - Toggling 3DVision On/Off
+    - Or try rebooting and make sure no other programs are running in the background
 - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
 - **To uninstall the driver completely, navigate to the WibbleWobbleVR folder and Run Uninstall.bat; you may need to run as administrator.**
