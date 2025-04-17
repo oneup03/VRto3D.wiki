@@ -26,16 +26,15 @@
 - ![steamdesktop1](https://github.com/user-attachments/assets/911fb995-3146-4cbd-8a17-ac3e68dca407)
 - On the Desktop Layout, Disable Steam Input:
 - ![steamdesktop2](https://github.com/user-attachments/assets/895faa89-452a-4716-af23-6c576d8e088a)
-- In your Steam Library go to the SteamVR page and click on the Controller Settings icon
+- In your Steam Library go to the SteamVR page and click on the Controller Settings icon:
 - ![steamvr1](https://github.com/user-attachments/assets/4a16d5f2-9e36-4a12-be04-fb79312cc90a)
 - Also Disable Steam Input for SteamVR:
 - ![steamvr2](https://github.com/user-attachments/assets/cd0b4656-fbce-491a-9999-694d8e6c7784)
 - In your Steam Library go to the game you want to play and Right Click->Properties
 - On the Shortcut or General tab, Set this setting:
-- 
-
-![prop2](https://github.com/user-attachments/assets/2e42957e-d7db-48a1-826f-7f6261a2f320)
-![prop1](https://github.com/user-attachments/assets/a5dedab5-a1b8-409f-a138-188ecd354e73)
+- ![prop1](https://github.com/user-attachments/assets/a5dedab5-a1b8-409f-a138-188ecd354e73)
+- On the Controller tab, Set these settings:
+- ![prop2](https://github.com/user-attachments/assets/2e42957e-d7db-48a1-826f-7f6261a2f320)
 
 
 ### XInput blocking using Steam Input
@@ -140,53 +139,54 @@
 
 
 ## Western Simulator 2
+- ***ONLY XINPUT CONTROLLERS ARE SUPPORTED***
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
+    - This should be the right version to download from [steam depot](https://www.makeuseof.com/how-to-downgrade-steam-games/): `download_depot 1174180 1174184 5805888981794472260`
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
 
 ![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
 
 ### VRto3D Settings
 - Close SteamVR if it is running
-- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
-[RDR2.exe_config.json](https://github.com/user-attachments/files/19801717/RDR2.exe_config.json)
-
+- Save [this profile](https://github.com/user-attachments/files/19801717/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Pitch emulation with a radius
-    - Pitch emulation is disabled while holding left bumper
-    - A lower depth preset is active when holding the left trigger
-    - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Pitch emulation is disabled while holding `LB`
+    - A lower depth preset is active when holding the `LT`
+    - Clicking the `Guide` button will toggle between a lower and higher depth preset
 - Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
 ### Steam Input Profile to fix camera controls
+- If you own the game on a different storefront, add the main exe to Steam as a non-Steam game
 - Connect your XInput controller
-- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
-- If you have the game on steam:
+- Follow the [Steam Input Settings](#steam-input-settings) in the General Notes section
+- You can either try using these links below to import the Steam Input profile or manually search for it
     - Copy this link and paste it into your web browser. Let it open Steam
-    - Steam: steam://controllerconfig/1174180/3465711331
-    - Other: steam://controllerconfig/3779798957/3465708662
+    - Steam game: `steam://controllerconfig/1174180/3465711331`
+    - Other store: `steam://controllerconfig/3779798957/3465708662`
     - Select `Enable Steam Input` and then `Apply Layout`
-
-
-
-![controller2](https://github.com/user-attachments/assets/b9d889ad-2b54-478d-8059-def0b7e5ef96)
-![controller1](https://github.com/user-attachments/assets/320dbfbb-cc02-4112-ac39-496146b178ec)
-![ws2 2](https://github.com/user-attachments/assets/05302bfe-c8a1-4971-beee-3cf9727507ca)
-![ws2 1](https://github.com/user-attachments/assets/c6add328-61ec-435c-94a8-9f796e5fda2e)
-![controller3](https://github.com/user-attachments/assets/f26bda69-2bff-42cd-b7a4-03ce2aed38a2)
-
-
-
-
+- Manual Search:
+    - In your Steam Library go to the game's page and click on the Controller Settings icon
+    - Select the profile browser:
+    - ![controller1](https://github.com/user-attachments/assets/320dbfbb-cc02-4112-ac39-496146b178ec)
+    - Search for and click the `RealVR2` profile:
+    - ![controller2](https://github.com/user-attachments/assets/b9d889ad-2b54-478d-8059-def0b7e5ef96)
+    - Apply the profile:
+    - ![controller3](https://github.com/user-attachments/assets/f26bda69-2bff-42cd-b7a4-03ce2aed38a2)
+    - If the Controller settings app closes before you can apply the profile, try restarting steam and repeating the steps
+- In your Steam Library go to the game's page and click on the Controller Settings icon and verify you see the `RealVR2` profile is selected
+- When the profile is working, the camera will work similar to playing the game in 2D - you shouldn't see unsynchronized pitching
+- The Right Stick Click / `R3` button will reset the camera position
+- The in-game right stick click action has been moved to holding `RB`
+- This assumes you are using the game's `Standard` control scheme
 
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
-- Download [this zip]() and extract it into your game's directory, overwriting the existing files 
-[WesternSim2Ini.zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip)
-
+- Download [this zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip) and extract it into your game's directory, overwriting the existing files 
 - Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
 - Change Settings
@@ -204,11 +204,10 @@
         - 1st&3rd Mouse Look Sensitivity `Min`
         - 1st&3rd Mouse Aim Sensitivity `Min`
     - Controls -> Controller
-        - 1st&3rd Lock-On Mode `Wide`
-        - 1st&3rd Aim Assist Strength `Max`
-        - 1st&3rd Person Controls `Standard` (Steam Input profile assumes this, but you can edit the profile if you want to chang this)
+        - 1st&3rd Lock-On Mode `Wide` - may want to experiment with this setting
+        - 1st&3rd Aim Assist Strength `Max` - may want to experiment with this setting
+        - 1st&3rd Person Controls `Standard`
     - Edit any other settings you want now, as you can't open settings while VR is active
-
 - Exit the game
 - Rename back to `RealVR64.dll`
 
