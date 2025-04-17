@@ -146,7 +146,7 @@
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
-    - This should be the right version to download from [steam depot](https://www.makeuseof.com/how-to-downgrade-steam-games/): `download_depot 1174180 1174184 5805888981794472260`
+    - This should be the right version to download from <a href="https://www.makeuseof.com/how-to-downgrade-steam-games/" target="_blank" rel="noopener noreferrer">steam depot</a>: `download_depot 1174180 1174184 5805888981794472260`
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
 
 ![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
@@ -218,5 +218,6 @@
 - Start SteamVR first, otherwise the Steam Input profile won't work
 - Start the game from Steam
 - If you do not hear a beep, VRto3D failed to load the settings profile
+- If you added it as a non-Steam game, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection) for better performance
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - The camera may still automatically move when it hits obstructions, so use Right Stick Click to reset it
