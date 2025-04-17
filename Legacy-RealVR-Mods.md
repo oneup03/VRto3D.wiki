@@ -17,6 +17,18 @@
 - `ctrl_deadzone` this can be increased if you want to avoid accidentally pitching. There is some judder when the HMD moves, so you may want to increase this if you don't need to aim up/down much in-game. `0.15` seems like a good value
 - `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys. Making it less sensitive moves the HMD slower and results in less judder
 
+
+
+
+![steamvr2](https://github.com/user-attachments/assets/cd0b4656-fbce-491a-9999-694d8e6c7784)
+![steamvr1](https://github.com/user-attachments/assets/4a16d5f2-9e36-4a12-be04-fb79312cc90a)
+![steamdesktop1](https://github.com/user-attachments/assets/911fb995-3146-4cbd-8a17-ac3e68dca407)
+![steamingame](https://github.com/user-attachments/assets/3b7d55d3-0723-4822-bf54-04d945a10fae)
+![steamdesktop2](https://github.com/user-attachments/assets/895faa89-452a-4716-af23-6c576d8e088a)
+
+
+
+
 ### XInput blocking using Steam Input
 - This is the recommended way to disable the y-axis output of your XInput controller.
 - This should only be needed for games that are primarily third-person perspective
@@ -129,6 +141,8 @@
 ### VRto3D Settings
 - Close SteamVR if it is running
 - Save [this profile]() into your `Documents\My Games\vrto3d\` folder
+[RDR2.exe_config.json](https://github.com/user-attachments/files/19801717/RDR2.exe_config.json)
+
 - This profile sets:
     - Pitch emulation with a radius
     - Pitch emulation is disabled while holding left bumper
@@ -147,10 +161,23 @@
     - Select `Enable Steam Input` and then `Apply Layout`
 
 
+
+![controller2](https://github.com/user-attachments/assets/b9d889ad-2b54-478d-8059-def0b7e5ef96)
+![controller1](https://github.com/user-attachments/assets/320dbfbb-cc02-4112-ac39-496146b178ec)
+![ws2 2](https://github.com/user-attachments/assets/05302bfe-c8a1-4971-beee-3cf9727507ca)
+![ws2 1](https://github.com/user-attachments/assets/c6add328-61ec-435c-94a8-9f796e5fda2e)
+![controller3](https://github.com/user-attachments/assets/f26bda69-2bff-42cd-b7a4-03ce2aed38a2)
+
+
+
+
+
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Download [this zip]() and extract it into your game's directory, overwriting the existing files 
+[WesternSim2Ini.zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip)
+
 - Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
 - Change Settings
