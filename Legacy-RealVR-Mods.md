@@ -34,6 +34,8 @@
 - On the Shortcut or General tab, Set this setting:
 - 
 
+![prop2](https://github.com/user-attachments/assets/2e42957e-d7db-48a1-826f-7f6261a2f320)
+![prop1](https://github.com/user-attachments/assets/a5dedab5-a1b8-409f-a138-188ecd354e73)
 
 
 ### XInput blocking using Steam Input
