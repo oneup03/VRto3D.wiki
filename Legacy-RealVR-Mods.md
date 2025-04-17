@@ -128,7 +128,7 @@
 
 ### VRto3D Settings
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/19264793/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- Save [this profile]() into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Pitch emulation with a radius
     - Pitch emulation is disabled while holding left bumper
@@ -142,47 +142,43 @@
 - In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
 - If you have the game on steam:
     - Copy this link and paste it into your web browser. Let it open Steam
-    - steam://controllerconfig/1174180/3339080842
+    - Steam: steam://controllerconfig/1174180/3465711331
+    - Other: steam://controllerconfig/3779798957/3465708662
     - Select `Enable Steam Input` and then `Apply Layout`
-- If you have the game elsewhere:
-    - In Steam->Games click `Add a Non-Steam Game to My Library`
-    - Select `Browse` and navigate to where the game is installed and select `RDR2.exe`
-    - Select `Open` and then `Add Selected Programs`
-    - Follow the instructions [above](#xinput-blocking-using-steam-input) and use the `L1/Left Bumper` as the button to Assign the Action Set
-- Modify the settings further as desired
+
 
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
-- Launch the game once
-- Press `PAUSE` to dismiss RealVR
-- Open the RealVR menu using `PAUSE` and adjust these settings
-
-![Screenshot 2024-09-28 001236](https://github.com/user-attachments/assets/d0b50e38-22e2-48e5-b1a4-189f2fab265c)
-
-![Screenshot 2024-09-28 001356](https://github.com/user-attachments/assets/e8d9deb5-6cfa-4ec2-86c2-9c3327850ae3)
-
-- Press `PAUSE` to close the RealVR window and then quit the game
-- Edit `commandline.txt` and add these lines with your desired render resolution:
-```
--width 1920
--height 1080
-```
-- Edit `RealVR.ini` and change these settings. `BaseWindowSize` should be your `(desired render resolution) / 1.25`
-```
-BaseWindowSize=1536,864
-ResScaleOverride=11
-```
-- Temporarily rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
+- Download [this zip]() and extract it into your game's directory, overwriting the existing files 
+- Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
-- Change Graphics options to display in `Windowed` mode at a 16:9 resolution
-- Edit any other settings you want now, as you can't open settings while VR is active
-- If using multi-monitor, change the display monitor
+- Change Settings
+    - Graphics 
+      - Resolution `1920x1080`
+      - Screen Type `Windowed`
+      - If using multi-display, change the Output Monitor
+    - Camera
+        - Camera Follow Level - may want to experiment with this setting
+        - First Person Auto Level Camera `OFF`
+    - Controls -> Keyboard & Mouse
+        - Mouse Mode `Raw Input`
+        - Invert Mouse Look `OFF`
+        - Mouse Smoothing `Min`
+        - 1st&3rd Mouse Look Sensitivity `Min`
+        - 1st&3rd Mouse Aim Sensitivity `Min`
+    - Controls -> Controller
+        - 1st&3rd Lock-On Mode `Wide`
+        - 1st&3rd Aim Assist Strength `Max`
+        - 1st&3rd Person Controls `Standard` (Steam Input profile assumes this, but you can edit the profile if you want to chang this)
+    - Edit any other settings you want now, as you can't open settings while VR is active
+
 - Exit the game
 - Rename back to `RealVR64.dll`
 
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Running the Game
+- Start SteamVR first, otherwise the Steam Input profile won't work
+- Start the game from Steam
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
-- The camera may still automatically move when it hits obstructions, so you may need to use your mouse to recenter it
+- The camera may still automatically move when it hits obstructions, so use Right Stick Click to reset it
