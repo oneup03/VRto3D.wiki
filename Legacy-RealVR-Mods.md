@@ -18,14 +18,21 @@
 - `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys. Making it less sensitive moves the HMD slower and results in less judder
 
 
-
-
-![steamvr2](https://github.com/user-attachments/assets/cd0b4656-fbce-491a-9999-694d8e6c7784)
-![steamvr1](https://github.com/user-attachments/assets/4a16d5f2-9e36-4a12-be04-fb79312cc90a)
-![steamdesktop1](https://github.com/user-attachments/assets/911fb995-3146-4cbd-8a17-ac3e68dca407)
-![steamingame](https://github.com/user-attachments/assets/3b7d55d3-0723-4822-bf54-04d945a10fae)
-![steamdesktop2](https://github.com/user-attachments/assets/895faa89-452a-4716-af23-6c576d8e088a)
-
+### Steam Input Settings
+- Connect your XInput controller to your PC
+- In Steam->Settings->In Game, Set these settings:
+- ![steamingame](https://github.com/user-attachments/assets/3b7d55d3-0723-4822-bf54-04d945a10fae)
+- Under the Controller tab, Set these settings:
+- ![steamdesktop1](https://github.com/user-attachments/assets/911fb995-3146-4cbd-8a17-ac3e68dca407)
+- On the Desktop Layout, Disable Steam Input:
+- ![steamdesktop2](https://github.com/user-attachments/assets/895faa89-452a-4716-af23-6c576d8e088a)
+- In your Steam Library go to the SteamVR page and click on the Controller Settings icon
+- ![steamvr1](https://github.com/user-attachments/assets/4a16d5f2-9e36-4a12-be04-fb79312cc90a)
+- Also Disable Steam Input for SteamVR:
+- ![steamvr2](https://github.com/user-attachments/assets/cd0b4656-fbce-491a-9999-694d8e6c7784)
+- In your Steam Library go to the game you want to play and Right Click->Properties
+- On the Shortcut or General tab, Set this setting:
+- 
 
 
 
