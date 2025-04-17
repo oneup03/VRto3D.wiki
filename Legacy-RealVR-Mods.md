@@ -20,6 +20,8 @@
 
 ### Steam Input Settings
 - Connect your XInput controller to your PC
+- Open Windows Settings and navigate to Gaming->Game Bar and turn this setting off:
+- ![gamebar](https://github.com/user-attachments/assets/aa771e27-cab7-4017-9c4a-bc623ccbbfde)
 - In Steam->Settings->In Game, Set these settings:
 - ![steamingame](https://github.com/user-attachments/assets/3b7d55d3-0723-4822-bf54-04d945a10fae)
 - Under the Controller tab, Set these settings:
