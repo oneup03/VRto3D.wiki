@@ -142,6 +142,7 @@
 
 ## Western Simulator 2
 - ***ONLY XINPUT CONTROLLERS ARE SUPPORTED***
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
     - Opening settings with VR enabled probably will crash the game
