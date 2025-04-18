@@ -85,6 +85,7 @@
     - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
 - Launch SteamVR
 - WibbleWobbleVR Settings
+    - Press `Shift + END` to start WibbleWobble
     - Press `Shift + END` again to bring up the WibbleWobble menu
     - ***You have to press `Enter` key to apply any WibbleWobble setting***
     - Press `Shift + /` to (un)focus WibbleWobble (necessary to see anything else on desktop)
@@ -143,7 +144,7 @@
 
 
 ## Troubleshooting
-- If you experience ghosting, try turning on your monitor's `Ultra Low Motion Blur` or `ULMB` feature. You may have to enable 3DVision in Nvidia Control Panel for this setting to be available
+- If you experience ghosting, try turning on your monitor's `Ultra Low Motion Blur` or `ULMB` or `Lightboost` feature. You may have to enable 3DVision in Nvidia Control Panel for this setting to be available
 - If your 3D Emitter doesn't trigger or you are getting too much wobbling, try this in the Nvidia Control Panel:
     - Toggling GSync On/Off
     - Toggling 3DVision On/Off
