@@ -57,6 +57,7 @@
     - On the OpenXR tab
         - Make sure Current OpenXR Runtime is `SteamVR`
         - Disable OpenXR API Layers if you have any
+    - Close the `SteamVR Status` window to completely exit out of things
 - Download the latest <a href="https://customresolutionutility.net/" target="_blank" rel="noopener noreferrer">CRU Release</a> and save it to your WibbleWobble folder
 - Run `CRU.exe` and grant it admin
     - Take note of your monitor's EDID (first 7 characters in the dropdown list)
@@ -82,6 +83,7 @@
     - Increase the `Vertical Total Pixels` value by `+5` and click `Test`
     - If the Test is successful (Your monitor should switch to LightBoost mode), click `Yes` and then `OK`
     - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
+- Launch SteamVR
 - WibbleWobbleVR Settings
     - Press `Shift + END` again to bring up the WibbleWobble menu
     - ***You have to press `Enter` key to apply any WibbleWobble setting***
@@ -113,7 +115,7 @@
         - Click `Save` and `X` to close the window
     - Press `Shift + END` to close the WibbleWobble menu
     - Use `Shift + /` to focus/unfocus WibbleWobble when starting VR games/mods
-    - Close the `SteamVR Status` window to completely exit out of things
+- Close the `SteamVR Status` window to completely exit out of things
 
 
 ## Playing a Game
