@@ -159,7 +159,9 @@
     - Pitch emulation is disabled while holding `LB`
     - A lower depth preset is active when holding the `LT`
     - Clicking the `Guide` button will toggle between a lower and higher depth preset
+    - Camera Reset on the `Start/Menu` button
 - Pitch sensitivity can be adjusted in-game with `Ctrl -` and `Ctrl +` and the radius with `Ctrl [` and `Ctrl ]`
+    - Radius is optomized for the close 3rd person setting. You can decrease it for 1st person or increase it for the far 3rd person settings. Point the camera down and increase/decrease until the character is centered on screen
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
 ### Steam Input Profile to fix camera controls
@@ -168,8 +170,8 @@
 - Follow the [Steam Input Settings](#steam-input-settings) in the General Notes section
 - You can either try using these links below to import the Steam Input profile or manually search for it
     - Copy this link and paste it into your web browser. Let it open Steam
-    - Steam game: `steam://controllerconfig/1174180/3465711331`
-    - Other store: `steam://controllerconfig/3779798957/3465708662`
+    - Steam game: `steam://controllerconfig/1174180/3466753538`
+    - Other store: `steam://controllerconfig/3779798957/3466751508`
     - Select `Enable Steam Input` and then `Apply Layout`
 - Manual Search:
     - In your Steam Library go to the game's page and click on the Controller Settings icon
@@ -182,8 +184,8 @@
     - If the Controller settings app closes before you can apply the profile, try restarting steam and repeating the steps
 - In your Steam Library go to the game's page and click on the Controller Settings icon and verify you see the `RealVR2` profile is selected
 - When the profile is working, the camera will work similar to playing the game in 2D - you shouldn't see unsynchronized pitching
-- The Right Stick Click / `R3` button will reset the camera position
-- The in-game right stick click action has been moved to holding `RB`
+- The `Start/Menu` button will reset the camera position (sometimes have to press it several times if the camera doesn't reset to the right location)
+- The in-game Start/Menu can be accessed by Holding the `Back/Select` button
 - This assumes you are using the game's `Standard` control scheme
 
 ### Install RealVR mod
