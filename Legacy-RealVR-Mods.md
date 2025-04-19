@@ -1,5 +1,11 @@
 # These are configuration settings necessary to get Legacy RealVR mods working
 
+[RDR2.exe_config.json](https://github.com/user-attachments/files/19821828/RDR2.exe_config.json)
+![controller2](https://github.com/user-attachments/assets/a2f6fc18-6e6a-49b6-8d9c-c195b9535b55)
+![controller1](https://github.com/user-attachments/assets/99e03ecb-60ca-4758-913e-94931ff4ca7f)
+![controller3](https://github.com/user-attachments/assets/9a5bdb0f-f115-4a54-9503-50d7d91bfbec)
+
+
 ## General Notes/Settings
 - This section has general guidelines for how to get Legacy RealVR mods working from scratch
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
