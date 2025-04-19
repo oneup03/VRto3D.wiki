@@ -1,10 +1,5 @@
 # These are configuration settings necessary to get Legacy RealVR mods working
 
-[RDR2.exe_config.json](https://github.com/user-attachments/files/19821828/RDR2.exe_config.json)
-![controller2](https://github.com/user-attachments/assets/a2f6fc18-6e6a-49b6-8d9c-c195b9535b55)
-![controller1](https://github.com/user-attachments/assets/99e03ecb-60ca-4758-913e-94931ff4ca7f)
-![controller3](https://github.com/user-attachments/assets/9a5bdb0f-f115-4a54-9503-50d7d91bfbec)
-
 
 ## General Notes/Settings
 - This section has general guidelines for how to get Legacy RealVR mods working from scratch
@@ -22,7 +17,6 @@
 - `pitch_radius` this is useful for 3rd person games. It additionally makes the virtual HMD orbit (moving up/down & forward/back) when pitching up/down. `4.0` seems like a good value to start testing with. This can be adjusted in-game using the `Ctrl [` and `Ctrl ]` hotkeys
 - `ctrl_deadzone` this can be increased if you want to avoid accidentally pitching. There is some judder when the HMD moves, so you may want to increase this if you don't need to aim up/down much in-game. `0.15` seems like a good value
 - `ctrl_sensitivity` this can be adjusted as desired or in-game using the `Ctrl -` and `Ctrl +` hotkeys. Making it less sensitive moves the HMD slower and results in less judder
-
 
 ### Steam Input Settings
 - Connect your XInput controller to your PC
@@ -44,8 +38,7 @@
 - On the Controller tab, Set these settings:
 - ![prop2](https://github.com/user-attachments/assets/2e42957e-d7db-48a1-826f-7f6261a2f320)
 
-
-### XInput blocking using Steam Input
+### XInput blocking using Steam Input (Only needed if not using a provided profile)
 - This is the recommended way to disable the y-axis output of your XInput controller.
 - This should only be needed for games that are primarily third-person perspective
 - You can create a configuration that temporarily enables the y-axis for things like weapon wheels or maps.
@@ -159,7 +152,7 @@
 
 ### VRto3D Settings
 - Close SteamVR if it is running
-- Save [this profile](https://github.com/user-attachments/files/19801717/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
+- Save [this profile](https://github.com/user-attachments/files/19821828/RDR2.exe_config.json) into your `Documents\My Games\vrto3d\` folder
 - This profile sets:
     - Pitch emulation with a radius
     - Pitch emulation is disabled while holding `LB`
@@ -182,13 +175,13 @@
 - Manual Search:
     - In your Steam Library go to the game's page and click on the Controller Settings icon
     - Select the profile browser:
-    - ![controller1](https://github.com/user-attachments/assets/320dbfbb-cc02-4112-ac39-496146b178ec)
-    - Search for and click the `RealVR2` profile:
-    - ![controller2](https://github.com/user-attachments/assets/b9d889ad-2b54-478d-8059-def0b7e5ef96)
+    - ![controller1](https://github.com/user-attachments/assets/99e03ecb-60ca-4758-913e-94931ff4ca7f)
+    - Search for and click the `RealVR3` profile:
+    - ![controller2](https://github.com/user-attachments/assets/a2f6fc18-6e6a-49b6-8d9c-c195b9535b55)
     - Apply the profile:
-    - ![controller3](https://github.com/user-attachments/assets/f26bda69-2bff-42cd-b7a4-03ce2aed38a2)
+    - ![controller3](https://github.com/user-attachments/assets/9a5bdb0f-f115-4a54-9503-50d7d91bfbec)
     - If the Controller settings app closes before you can apply the profile, try restarting steam and repeating the steps
-- In your Steam Library go to the game's page and click on the Controller Settings icon and verify you see the `RealVR2` profile is selected
+- In your Steam Library go to the game's page and click on the Controller Settings icon and verify you see the `RealVR3` profile is selected
 - When the profile is working, the camera will work similar to playing the game in 2D - you shouldn't see unsynchronized pitching
 - The `Start/Menu` button will reset the camera position (sometimes have to press it several times if the camera doesn't reset to the right location)
 - The in-game Start/Menu can be accessed by Holding the `Back/Select` button
