@@ -74,15 +74,19 @@
 - Open Nvidia Control Panel 
     - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
     - Under `Set up stereoscopic 3D` tab, uncheck `Enable stereoscopic 3D` and click `Apply`
-    - Open the `Change Resolution` tab
-    - Select `Customize`
-    - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
-    - The Horizontal Pixels and Vertical Lines should be the same as your monitor's native resolution
-    - Set the `Refresh Rate (Hz)` to the same `Refresh Rate` as NvTimingsEd
-    - Change Timing `Standard` to `Manual`
-    - Increase the `Vertical Total Pixels` value by `+5` and click `Test`
-    - If the Test is successful (Your monitor should switch to LightBoost mode), click `Yes` and then `OK`
-    - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
+    - If your display has an OSD LightBoost option:
+        - Activate LightBoost in the monitor OSD
+        - Under the `Change Resolution` tab, set Refresh Rate to 100Hz or 120Hz and click `Apply`
+    - Else if your display requires NVidia to activate LightBoost, follow these steps:
+        - Open the `Change Resolution` tab
+        - Select `Customize`
+        - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
+        - The Horizontal Pixels and Vertical Lines should be the same as your monitor's native resolution
+        - Set the `Refresh Rate (Hz)` to the same `Refresh Rate` as NvTimingsEd (nearest integer)
+        - Change Timing `Standard` to `Manual`
+        - Increase the `Vertical Total Pixels` value by `+5` and click `Test`
+        - If the Test is successful (Your monitor should switch to LightBoost mode), click `Yes` and then `OK`
+        - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
 - Launch SteamVR
 - WibbleWobbleVR Settings
     - Press `Shift + END` to start WibbleWobble
@@ -93,6 +97,7 @@
         - Set `Window Size X/Y` for your Fullscreen Resolution
         - Set `Source Format` to `Side By Side Half`
         - Set `Reprojection` to `Disabled`
+        - Set `DWM` to `Enabled`
         - Set `Elevate Process Priority` to `Enabled`
         - DO NOT MODIFY Other Settings unless you are using something other than 3DVision
         - Click `Save` and `X` to close the window
@@ -107,6 +112,7 @@
         - Click `Save` and `X` to close the window
     - Select `Emitter Config`
         - Set `Sync Rate HZ` to match your exact refresh rate from NvTimingsEd
+            - If you experience eye flips, try setting this to the nearest integer value instead
         - Click `Nvidia Config`
             - Select `Enabled`
             - Set `Open Delay Microseconds` to the NvTimingsEd `X` value
@@ -116,12 +122,13 @@
         - Click `Save` and `X` to close the window
     - Press `Shift + END` to close the WibbleWobble menu
     - Use `Shift + /` to focus/unfocus WibbleWobble when starting VR games/mods
+    - Use `Shift + ,` to flip eye output
 - Close the `SteamVR Status` window to completely exit out of things
 
 
 ## Playing a Game
 1. **Start the Game:**  
-   Launch the game in VR mode;
+   Launch the game in VR mode
 2. **Confirm entering VR** (NOT ALL GAMES) If you see a black screen chances are the game is waiting for you to confirm that it should enter VR.
    - **SHIFT + /** will unfocus the WibbleWobble window allowing you to **ALT + TAB** to find the window for the game and click the required buttons.
    - **SHIFT + /** again will re-focus the WibbleWobble window once you have confirmed entering VR mode.
@@ -146,13 +153,9 @@
 ## Troubleshooting
 - If you experience ghosting, try turning on your monitor's `Ultra Low Motion Blur` or `ULMB` or `Lightboost` feature. You may have to enable 3DVision in Nvidia Control Panel for this setting to be available
 - If your 3D Emitter doesn't trigger or you are getting too much wobbling, try this in the Nvidia Control Panel:
+    - Close all other applications
     - Toggling GSync On/Off
     - Toggling 3DVision On/Off
-    - Under `Manage 3D Settings`
-        - Set `Low Latency Mode` to `Ultra`
-        - Set `Max Frame Rate` to match the `Refresh Rate` from NvTimingsEd
-        - Set `Power Management Mode` to `Prefer Maximum Performance`
-        - Set `Texture Filtering - Quality` to `High Performance``
     - Or try rebooting and make sure no other programs are running in the background
 - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
 - **To uninstall the driver completely, navigate to the WibbleWobbleVR folder and Run Uninstall.bat; you may need to run as administrator.**
