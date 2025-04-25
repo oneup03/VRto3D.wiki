@@ -65,28 +65,37 @@
 - Download the latest <a href="https://github.com/rajkosto/NvTimingsEd/releases" target="_blank" rel="noopener noreferrer">NvTimingsEd Release</a> and save it to your WibbleWobble folder
 - Run `NvTimingsEd.exe` and grant it admin
     - From the drop down list, select your monitor's EDID (AUS_27B1 for Asus PG278QR for example)
-    - Select the refresh rate / framerate you want to run 3D at
+    - Choose your target refresh rate / framerate you want to run 3D at
     - Click `Edit` but don't change anything
-    - Copy the exact refresh rate for WibbleWobble's `Sync Rate HZ`
+    - Copy the nearest integer refresh rate for WibbleWobble's `Sync Rate HZ`
     - Copy the `X` value for WibbleWobble's `Open Delay Microseconds`
     - Copy the `Y` value for WibbleWobble's `Open Duration Microseconds`
     - Copy the `W` value for WibbleWobble's `W`
 - Open Nvidia Control Panel 
+    - Under `Manage 3D Settings` tab:
+      - Set `Low Latency Mode` to `Ultra`
+      - Set `Max Frame Rate` to match your target refresh rate
+      - Set `Power Management Mode` to `Prefer Maximum Performance`
+      - Set `Vertical Sync` to `Use the 3D application setting`
     - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
     - Under `Set up stereoscopic 3D` tab, uncheck `Enable stereoscopic 3D` and click `Apply`
-    - If your display has an OSD LightBoost option:
-        - Activate LightBoost in the monitor OSD
-        - Under the `Change Resolution` tab, set Refresh Rate to 100Hz or 120Hz and click `Apply`
-    - Else if your display requires NVidia to activate LightBoost, follow these steps:
-        - Open the `Change Resolution` tab
-        - Select `Customize`
-        - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
-        - The Horizontal Pixels and Vertical Lines should be the same as your monitor's native resolution
-        - Set the `Refresh Rate (Hz)` to the same `Refresh Rate` as NvTimingsEd (nearest integer)
-        - Change Timing `Standard` to `Manual`
-        - Increase the `Vertical Total Pixels` value by `+5` and click `Test`
-        - If the Test is successful (Your monitor should switch to LightBoost mode), click `Yes` and then `OK`
-        - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
+    - Activate LightBoost using one of these 3 options:
+        - Monitor OSD has LightBoost option:
+            - Under the `Change Resolution` tab, set your target `Refresh Rate` and click `Apply`
+            - Activate LightBoost in the monitor OSD
+        - NVidia Custom Resolution:
+            - Open the `Change Resolution` tab
+            - Select `Customize`
+            - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
+            - The Horizontal Pixels and Vertical Lines should be the same as your monitor's native resolution
+            - Set the `Refresh Rate (Hz)` to the same `Refresh Rate` as NvTimingsEd (nearest integer)
+            - Change Timing `Standard` to `Manual`
+            - Increase the `Vertical Total Pixels` value by `+5` and click `Test`
+            - If the Test is successful (Your monitor should switch to LightBoost mode), click `Yes` and then `OK`
+            - Select your new `Custom` Resolution and corresponding `Refresh Rate` and click `Apply` and `Yes`
+        - ToastyX Strobelight:
+            - May cause monitor `Out of Range` errors: can try to fix using its hotkeys, but may need a second monitor or perhaps safe mode to fix
+            - Try following the instructions on the <a href="https://www.monitortests.com/forum/Thread-Strobelight-LightBoost-Utility-for-AMD-ATI-and-NVIDIA" target="_blank" rel="noopener noreferrer">release page</a>
 - Launch SteamVR
 - WibbleWobbleVR Settings
     - Press `Shift + END` to start WibbleWobble
@@ -111,8 +120,8 @@
         - Set `Focal Length` to `4.0` (This is Convergence; Lower=Stronger)
         - Click `Save` and `X` to close the window
     - Select `Emitter Config`
-        - Set `Sync Rate HZ` to match your exact refresh rate from NvTimingsEd
-            - If you experience eye flips, try setting this to the nearest integer value instead
+        - Set `Sync Rate HZ` to match your nearest integer refresh rate from NvTimingsEd
+            - If you experience eye flips, try setting this to the exact decimal value instead
         - Click `Nvidia Config`
             - Select `Enabled`
             - Set `Open Delay Microseconds` to the NvTimingsEd `X` value
@@ -151,11 +160,16 @@
 
 
 ## Troubleshooting
-- If you experience ghosting, try turning on your monitor's `Ultra Low Motion Blur` or `ULMB` or `Lightboost` feature. You may have to enable 3DVision in Nvidia Control Panel for this setting to be available
-- If your 3D Emitter doesn't trigger or you are getting too much wobbling, try this in the Nvidia Control Panel:
+- If you experience ghosting, try turning on your monitor's `Lightboost` or `Ultra Low Motion Blur` or `ULMB` feature. You may have to enable 3DVision in Nvidia Control Panel for this setting to be available
+- If your 3D Emitter doesn't activate, try the following:
+    - Unplug/replug the emitter
+    - Toggle 3DVision On/Off
+    - Restart SteamVR
+- If you are getting too much wobbling, try the following:
+    - Toggle VSync off or on in-game
     - Close all other applications
     - Toggling GSync On/Off
     - Toggling 3DVision On/Off
-    - Or try rebooting and make sure no other programs are running in the background
+    - Or try rebooting
 - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
 - **To uninstall the driver completely, navigate to the WibbleWobbleVR folder and Run Uninstall.bat; you may need to run as administrator.**
