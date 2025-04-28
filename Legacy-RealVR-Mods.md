@@ -191,11 +191,13 @@
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Download [this zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip) and extract it into your game's directory, overwriting the existing files 
+    - You can edit your desired render resolution in `commandline.txt` if you want something other than 1920x1080
 - Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
+- If you get a message to `Check for Script Hook Updates` say `No`
 - Change Settings
     - Graphics 
-      - Resolution `1920x1080`
+      - Resolution `1920x1080` (or other)
       - Screen Type `Windowed`
       - If using multi-display, change the Output Monitor
     - Camera
@@ -214,10 +216,12 @@
     - Edit any other settings you want now, as you can't open settings while VR is active
 - Exit the game
 - Rename back to `RealVR64.dll`
+- If you experience moving shadows or broken Ambient Occlusion, try editing your `Documents\R# Games\WesternSim2\Settings\system.xml` and set `<ssdoTAABlendEnabled value="false" />`
 
 ### Running the Game
 - Start SteamVR first, otherwise the Steam Input profile won't work
 - Start the game from Steam
+- If you get a message to `Check for Script Hook Updates` say `No`
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - If you added it as a non-Steam game, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection) for better performance
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
