@@ -229,6 +229,60 @@
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
+## Indiana Jones and the Great Circle
+
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+
+### VRto3D Settings for Indiana
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - Depth/Convergence/FoV
+    - Depth reset on Numpad 1
+
+### Install RealVR mod for Indiana
+- Launch the game
+- Change in-game settings:
+    - Video -> Screen Setup:
+        - Set `Display Mode` to `Windowed`
+        - Set `Aspect Ratio` to `16:9`
+        - Set `Window Size` to `1920x1080` or your desired resolution
+    - Video -> Graphics Settings:
+        - Set `Picture Framing` to `FullScreen`
+        - Set `Field of View` to `90`
+        - Set `Vertical Sync` to `Off`
+        - Set `FPS Limit` to `1000`
+        - Set `Edit Brightness & HDR > Enable HDR` to `Off`
+        - Set `Motion Blur` to `Off`
+        - Set `Chromatic Aberration` to `Off`
+        - Set `Depth of Field` to `Off`
+        - Set `Depth of Field Anti-Aliasing` to `Off`
+    - Video -> Advanced Video Settings
+        - Set `Upscaling` to `DLSS`
+        - Set `DLSS Frame Generation` to `Off`
+    - Accessibility -> Camera
+        - Set `Camera Stabilization` to `On`
+        - Set `Screen Shake` to `Off`
+    - Adjust others as desired, but check your `Texture Pool Size` under Video -> Graphics Quality as if you run out of VRAM, performance will tank
+        - Ray tracing can be used if GPU can handle it
+- Exit the game
+- Extract the contents of RealVR alongside your `TheGreatCircle.exe` (overwrite if asked)
+- Run `RealConfig.bat`
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/IndyIni.zip) alongside your `TheGreatCircle.exe` and overwrite
+- Launch the game
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
+    - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
+    - Recommended `1/2 Rate` Rendering
+- Exit the game
+
+### Start Indiana
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Lower depths were used due to how close things get to the camera
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+
 ## Spider-Man
 
 - Steam overlay may conflict with RealVR and crash this game
