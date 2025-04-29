@@ -38,6 +38,7 @@
     - Film Grain `Off`
     - Lens Distortion `Off`
     - All others as desired
+- While the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
 - Exit the game
 
 ### Start Alan Wake 2
