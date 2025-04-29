@@ -22,7 +22,7 @@
 
 ### Install NoMoreFlat mod for Alan Wake 2
 - Disable the Epic Overlay by following <a href="https://steamcommunity.com/app/2291060/discussions/0/4509876644762255824/" target="_blank" rel="noopener noreferrer">these instructions</a>
-- Download the latest `aw2vr-openxr-v{version}.zip` from Mutar's <a href="https://www.patreon.com/NoMoreFlat" target="_blank" rel="noopener noreferrer">Patreon</a>
+- Download the latest `aw2vr-openxr-v{version}.zip` from Mutar's <a href="https://www.patreon.com/posts/vr-mod-for-alan-125033620" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Extract the contents of `aw2vr-openxr-v{version}.zip` into your `AlanWake2` directory (overwrite if asked)
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/AW2Ini.zip) to your `AlanWake2` directory and overwrite
 - Launch the game once
