@@ -39,7 +39,7 @@
     - Lens Distortion `Off`
     - All others as desired
 - While the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Alan Wake 2
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -66,7 +66,7 @@
 ### Install NoMoreFlat mod for Starfield
 - Download the latest `starfield2vr-vX.X.X.zip` for Steam version or `starfield2vr-xbox-vX.X.X.zip` for Microsoft version from Mutar's <a href="https://www.patreon.com/posts/latest-1-14-74-122734533" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Extract the contents of the zip file to where your `Starfield.exe` game directory is located
-- Delete the `openvr_api.dll` from the game folder
+- Delete the `openvr_api.dll` from the game directory
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/StarfieldIni.zip) to your game directory and overwrite
 - Launch the game once
 - If you are left eye dominant, press `F11` to open the No More Flat menu, and under the `CreationEngine` tab set `Dominant Eye` to `Left`. Press `F11` again to exit the menu
@@ -84,7 +84,7 @@
     - All others as desired
 - You may want to remap the ship's right click/left trigger bindings to avoid the depth preset change
 - For the Microsft version: while the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Starfield
 - It should also start up your VRto3D driver and display in 3D on your screen

@@ -74,7 +74,7 @@
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
 - Adjust Graphics settings and try the Benchmark as desired
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Cyberpunk
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -124,7 +124,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Have to click the top button on the Quick Menu to get to main settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
 - Extract the files into your `ELDEN RING\Game` directory
@@ -177,7 +177,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Select `16:9` for the `Target Aspect Ratio` and adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -218,7 +218,7 @@
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Horizon Zero Dawn
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -273,7 +273,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `1/2 Rate` Rendering
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Indiana
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -317,7 +317,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Spider-Man
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -366,7 +366,7 @@
         - Nvidia RTX Direct Lighting `Off`
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Star Wars Outlaws
 - It should also start up your VRto3D driver and display in 3D on your screen
@@ -406,7 +406,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
-- Exit the game
+- Exit the game and SteamVR
 
 ### Start Uncharted
 - It should also start up your VRto3D driver and display in 3D on your screen

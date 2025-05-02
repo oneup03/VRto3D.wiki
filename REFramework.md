@@ -22,8 +22,8 @@
 # Game Specific Configurations
 
 
-## Dragon's Dogma 2 and Kunitsu-Gami
-- no VRto3D profile created for either yet - create one and share it!
+## Dragon's Dogma 2
+- no VRto3D profile created yet - create one and share it!
 - REFramework support is WIP but the games are relatively playable in their current states
 - Both use the `DD2.zip` 
 - Can try either the REFramework <a href="https://github.com/praydog/REFramework-nightly/releases" target="_blank" rel="noopener noreferrer">nightly</a> or the <a href="https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler" target="_blank" rel="noopener noreferrer">pd_upscaler branch</a>
@@ -31,6 +31,51 @@
     - `VR_AllowEngineOverlays= false`
     - `VR_AlternateFrameRendering=true`
     - `VR_AsyncRendering_V2=false`
+
+
+## Kunitsu-Gami
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Depth of Field in cutscenes can't be disabled and is overblown
+- The puddle underneath certain enemeies doesn't look quite right in 3D
+
+### VRto3D Settings for Kunitsu-Gami
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A depth/convergence setting for menus/cutscenes
+    - Clicking the Guide button or Numpad 2 will toggle to/from a higher depth/convergence preset for gameplay
+    - Numpad 3 will toggle to/from an extremely low depth/convergence setting if needed
+    - Depth/Convergence reset to menus/cutscene setting on Numpad 1
+
+### Install REFramework mod for Kunitsu-Gami
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/KunitsuGami.zip) to where your `KunitsuGami.exe` game directory is located
+- Launch the game once
+- Change in-game settings:
+    - Display
+        - HDR Mode to `Off`
+        - Depth of Field to `Weak`
+        - Motion Blur to `Off`
+    - Graphics
+        - Screen Resolution to your render resolution
+        - Display Mode to `Window`
+        - V-Sync to `Off`
+        - Ray Tracing to `Off`
+        - FidelityFX Super Resolution to `Off`
+        - DLSS Super Resolution to `Off`
+        - DLSS Frame Generation to `Off`
+        - Image Quality to `100%` or higher
+        - Anti-Aliasing to `SMAA`
+        - Ambient Occlusion to `Low`
+        - Lens Flare to `Off`
+    - All others as desired
+- For non-Steam version: while the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
+- Exit the game and SteamVR
+
+### Start Kunitsu-Gami
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Monster Hunter Rise
