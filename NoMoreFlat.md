@@ -53,6 +53,7 @@
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
 - Aiming cursor is aligned to your dominant eye, but the other eye will be off
+- Some scopes may be misaligned
 - Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
 
 ### VRto3D Settings for Starfield
