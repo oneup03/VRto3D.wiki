@@ -38,7 +38,7 @@
     - Film Grain `Off`
     - Lens Distortion `Off`
     - All others as desired
-- While the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
+- While the game is running, <a href="https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection" target="_blank" rel="noopener noreferrer">Disable Async Reprojection</a>
 - Exit the game and SteamVR
 
 ### Start Alan Wake 2
@@ -84,7 +84,7 @@
     - Enable Depth of Field `Off`
     - All others as desired
 - You may want to remap the ship's right click/left trigger bindings to avoid the depth preset change
-- For the Microsft version: while the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
+- For the Microsft version: while the game is running, <a href="https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection" target="_blank" rel="noopener noreferrer">Disable Async Reprojection</a>
 - Exit the game and SteamVR
 
 ### Start Starfield
