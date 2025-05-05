@@ -118,7 +118,7 @@
 - ![image](https://github.com/user-attachments/assets/0f146953-ee1e-42c7-b035-1d246eb014e5)
 - These are the rendering settings you can modify in-game
 - `World Scale` can affect the strength of the 3D effect, but you may want to use the VRto3D depth(separation) & convergence settings first
-- ![image](https://github.com/user-attachments/assets/83f802a6-8314-4081-bf13-4ad3e4c39485)
+- ![image](https://github.com/user-attachments/assets/e94c2be4-a642-4286-8eb0-d8675ab1b82b)
 - May want to check the `Remember Menu Open/Closed State` so that the UEVR menu stays closed on future game launches
 - You may want to uncheck the `L3 + R3` options to avoid accidentally opening this menu with a controller
 - ![image](https://github.com/user-attachments/assets/71310fed-450d-4dc1-832a-a9115993320b)
