@@ -17,7 +17,7 @@
 - Extract the contents of `vrto3d_profiles.zip` into your `Documents\My Games\vrto3d\` folder
 
 ## UEVR Profile Installation (once per game or as needed for updates)
-- Download the UEVR profile either from the blog post that contains these instructions or the one that matches your game's exe name from [here](https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr)
+- Download the UEVR profile either from the blog post that contains these instructions or the one that matches your game's exe name from <a href="https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr" target="_blank" rel="noopener noreferrer">here</a>
 - ***DO NOT RENAME THE UEVR PROFILE ZIP YOU DOWNLOAD*** or the settings will not import properly
 - Run `UEVRInjector.exe` and grant it admin privileges
 - The UEVR GUI will pop up as seen below
