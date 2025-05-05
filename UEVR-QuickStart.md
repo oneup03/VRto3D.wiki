@@ -26,6 +26,7 @@
 1. If you previously used UEVR on your game (either for VR or with an old 3D profile): Click the `Open Global Dir` button and Windows Explorer will open to where UEVR stores profiles. Delete the folder that matches your game's executable name
 2. Click the `Import Config` button and select the UEVR profile zip file you downloaded. If you get a DLL Warning, select `Yes`
 - Close Windows Explorer windows
+- Exit UEVR
 
 ## Game Configuration
 - Disable HDR in Windows settings 
@@ -56,7 +57,7 @@
 3. Select `Inject`
 - SteamVR should start and you should hear an audible beep to indicate the VRto3D profile was loaded
 - If you are playing a non-Steam version, once per game [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
-- If using a single display, press `Ctrl + F8` to bring the 3D view to the top
+- If using a single display, press `Ctrl + F8` to bring the 3D view to the foreground
 - `Alt + Tab` to the game for controls and audio to work
 
 ## Creating your own profiles (optional)
