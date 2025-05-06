@@ -227,4 +227,4 @@
 - Enable VRto3D foregrounding with `Ctrl + F8` if needed
 - When on the Main Menu, use your controller to start the game, otherwise you may be locked to keyboard input
 - If the VR view crashes but the game is still running, unfocus VRto3D with `Ctrl + F8`, Alt + Tab to the game window, press `Pause` to open RealVR and click `Start VR`, press Pause again to close the menu, and then refocus VRto3D
-- The camera may still automatically move when it hits obstructions, so use Right Stick Click to reset it
+- The camera may still automatically move when it hits obstructions, so use Start/Menu button to reset it
