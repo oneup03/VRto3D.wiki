@@ -1,8 +1,8 @@
 Asynchronous Reprojection causes high latency and makes games look like they are running in slow motion.
 
-VRto3D forcible disables it for any Steam Game, but does not handle non-Steam games.
+VRto3D forcible disables it for any game launched through it. WibbleWobbleVR does not disable it.
 
-This is the manual way to disable it. It has to be done for any non-Steam game - it's not global unfortunately.
+This is the manual way to disable it. It has to be done per-game - it's not global unfortunately.
 
 - Open SteamVR Settings from the `SteamVR Status Window`
 

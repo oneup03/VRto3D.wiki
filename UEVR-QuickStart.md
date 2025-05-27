@@ -56,8 +56,8 @@
 2. Select `OpenVR` or `OpenXR` for the game (refer to blog post for which to use; OpenXR generally preferred)
 3. Select `Inject`
 - SteamVR should start and you should hear an audible beep to indicate the VRto3D profile was loaded
-- If you are playing a non-Steam version or using WibbleWobbleVR, once per game [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
-- If using a single display, press `Ctrl + F8` to bring the 3D `SteamVR Headset Window` to the foreground
+- If you are using WibbleWobbleVR, once per game [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
+- (WibbleWobble skip this step) If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D `SteamVR Headset Window` to the foreground
 - `Alt + Tab` to the 2D game window for controls and audio to work
 
 ## Creating your own profiles (optional)

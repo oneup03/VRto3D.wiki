@@ -200,6 +200,7 @@
       - Resolution `1920x1080` (or other)
       - Screen Type `Windowed`
       - If using multi-display, change the Output Monitor
+      - NVidia DLSS set somewhere from `Auto` to `Performance`
     - Camera
         - Camera Follow Level - may want to experiment with this setting
         - First Person Auto Level Camera `OFF`
@@ -215,7 +216,9 @@
         - 1st&3rd Person Controls `Standard`
     - Edit any other settings you want now, as you can't open settings while VR is active
 - Exit the game
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model. May need to manually add the game's install location to DLSS Swapper
 - Rename back to `RealVR64.dll`
+- If the RealVR mod doesn't load after some of the above changes, you may need to re-run the `RealConfig.bat` file and redo the in-game settings
 - If you experience moving shadows or broken Ambient Occlusion, try editing your `Documents\R# Games\WesternSim2\Settings\system.xml` and set `<ssdoTAABlendEnabled value="false" />`
 
 ### Running the Game
@@ -223,8 +226,7 @@
 - Start the game from Steam
 - If you get a message to `Check for Script Hook Updates` say `No`
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- If you added it as a non-Steam game, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection) for better performance
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
+- (WibbleWobble skip this step) Enable VRto3D foregrounding with `Ctrl + F8` if not using `auto_focus` setting
 - When on the Main Menu, use your controller to start the game, otherwise you may be locked to keyboard input
 - If the VR view crashes but the game is still running, unfocus VRto3D with `Ctrl + F8`, Alt + Tab to the game window, press `Pause` to open RealVR and click `Start VR`, press Pause again to close the menu, and then refocus VRto3D
 - The camera may still automatically move when it hits obstructions, so use Start/Menu button to reset it

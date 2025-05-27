@@ -38,7 +38,6 @@
     - Film Grain `Off`
     - Lens Distortion `Off`
     - All others as desired
-- While the game is running, <a href="https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection" target="_blank" rel="noopener noreferrer">Disable Async Reprojection</a>
 - Exit the game and SteamVR
 
 ### Start Alan Wake 2
@@ -50,6 +49,7 @@
 
 
 ## Starfield
+- CURRENTLY BROKEN WITH LATEST GAME UPDATE - WAIT FOR FIX FROM MUTAR
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
 - Aiming cursor is aligned to your dominant eye, but the other eye will be off
@@ -84,7 +84,6 @@
     - Enable Depth of Field `Off`
     - All others as desired
 - You may want to remap the ship's right click/left trigger bindings to avoid the depth preset change
-- For the Microsft version: while the game is running, <a href="https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection" target="_blank" rel="noopener noreferrer">Disable Async Reprojection</a>
 - Exit the game and SteamVR
 
 ### Start Starfield

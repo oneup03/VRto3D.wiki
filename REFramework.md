@@ -68,7 +68,6 @@
         - Ambient Occlusion to `Low`
         - Lens Flare to `Off`
     - All others as desired
-- For non-Steam version: while the game is running, [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
 - Exit the game and SteamVR
 
 ### Start Kunitsu-Gami
