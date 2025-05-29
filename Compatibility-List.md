@@ -23,7 +23,7 @@
 
 
 ### Compatible Games
-- The Game list is now tracked on <a href="https://airtable.com/appByPZJsOQSVGDID/shr5lpzqsSKUyW0nf" target="_blank" rel="noopener noreferrer">3DJ's Database</a>
+- The Game list is now tracked on <a href="https://airtable.com/appByPZJsOQSVGDID/shrAfMuGs1IOIEpRT?gtyDn=b%3AWzAsWyI3T05lYiIsNixbInNlbEJNS1VkQkVVV0tnNE9yIl0sImdGWUgwIl1d&uMgeK" target="_blank" rel="noopener noreferrer">3DJ's Database</a>
 - The `Output` column indicates which 3D Display types should be compatible
 - The `Rating` column indicates how well the game works
     - `3D Vision Ready` plays just like a native 3D game
