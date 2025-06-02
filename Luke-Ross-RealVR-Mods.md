@@ -97,7 +97,7 @@
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Elden Ring
-- Download the [DLSS mod](https://www.nexusmods.com/eldenring/mods/6794) and extract it to your `ELDEN RING\Game` directory
+- Download the [DLSS mod](https://www.reddit.com/r/EldenRingMods/comments/1jv1wu2/elden_ring_and_sekiro_dlssfsr_with_frame/) and extract it to your `ELDEN RING\Game` directory
 - Edit Elden Ring launch parameters in Steam to this: `cmd /c start eldenring.exe & rem %command%`
 - Run Elden Ring once
 - Press `Home` to pull up the ERSS-FG menu
