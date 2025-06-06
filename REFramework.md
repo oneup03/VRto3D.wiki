@@ -45,7 +45,7 @@
     - Clicking Right Stick will disable/enable pitch&yaw emulation and reset the camera
     - Depth/Convergence reset on Numpad 1
 
-### Install REFramework mod for Kunitsu-Gami
+### Install REFramework mod for Ghosts 'n Goblins
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/GhostsNGoblins.zip) to your `Makaimura_GG_RE` game directory
 - Launch the game once
 - Change in-game settings:
