@@ -33,6 +33,36 @@
     - `VR_AsyncRendering_V2=false`
 
 
+## Ghosts 'n Goblins
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- May run into an issue with the camera getting stuck and will need to restart the game. Added pitch&yaw emulation as a temporary workaround
+
+### VRto3D Settings for Ghosts 'n Goblins
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A default depth/convergence setting
+    - Clicking Right Stick will disable/enable pitch&yaw emulation and reset the camera
+    - Depth/Convergence reset on Numpad 1
+
+### Install REFramework mod for Kunitsu-Gami
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/GhostsNGoblins.zip) to your `Makaimura_GG_RE` game directory
+- Launch the game once
+- Change in-game settings:
+    - Graphics
+        - Screen Resolution to your render resolution
+        - Display Mode to `Window`
+        - V-Sync to `Off`
+    - All others as desired
+- Exit the game and SteamVR
+
+### Start Ghosts 'n Goblins
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+
 ## Kunitsu-Gami
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Depth of Field in cutscenes can't be disabled and is overblown
