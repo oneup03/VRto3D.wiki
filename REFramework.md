@@ -23,14 +23,49 @@
 
 
 ## Dragon's Dogma 2
-- no VRto3D profile created yet - create one and share it!
-- REFramework support is WIP but the games are relatively playable in their current states
-- Both use the `DD2.zip` 
-- Can try either the REFramework <a href="https://github.com/praydog/REFramework-nightly/releases" target="_blank" rel="noopener noreferrer">nightly</a> or the <a href="https://github.com/praydog/REFramework/actions/workflows/dev-release.yml?query=branch:pd-upscaler" target="_blank" rel="noopener noreferrer">pd_upscaler branch</a>
-- May need to try these settings in `re2_fw_config.txt`
-    - `VR_AllowEngineOverlays= false`
-    - `VR_AlternateFrameRendering=true`
-    - `VR_AsyncRendering_V2=false`
+- REFramework can only run this game in AER mode where left and right eyes aren't synced
+- No AA can be used, so foliage shimmers
+- Performance is around 40 FPS per eye on 2080ti + i7-8086k with low settings
+
+### VRto3D Settings for Dragon's Dogma 2
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A default depth/convergence setting
+    - Depth/Convergence reset on Numpad 1
+
+### Install REFramework mod for Dragon's Dogma 2
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/DD2.zip) to your `Dragons Dogma 2` game directory
+- Launch the game once
+- Change in-game settings:
+    - Interface
+        - Pawn HUD to `Off`
+        - Enemy Hud to `Off`
+        - Pawn Dialogue to `Off`
+        - Location Names to `Off`
+    - Display
+        - HDR Mode to `Off`
+    - Graphics
+        - Display Mode to `Window`
+        - Screen Resolution to your render resolution
+        - Frame Rate to 'Max 120 FPS'
+        - FSR 3 to `Off`
+        - DLSS to `Off`
+        - Rendering Mode to `Progressive`
+        - Ray Tracing to `Off`
+        - Ambient Occlusion to `SSAO`
+        - Motion Blur to `Off`
+        - Depth of Field to `Off`
+        - Lens Flare to `Off`
+        - Lens Distortion to `Off`
+    - All others as desired
+- Exit the game and SteamVR
+
+### Start Dragon's Dogma 2
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
 
 ## Ghosts 'n Goblins
