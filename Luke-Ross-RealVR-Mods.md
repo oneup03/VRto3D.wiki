@@ -27,8 +27,9 @@
     - Values can be typed in by selecting them with `Arrow Keys` and pressing `Enter` and `Space`
     - Set the VR Renderer to OpenXR
     - Check render resolution (if available in the particular game mod) and ensure it isn't super high, as it will affect performance
-    - `Legacy AER` render mode has the least amount of artifacts but is less smooth
+    - `Legacy AER` render mode has the least amount of artifacts but is less smooth unless you are playing on a 120hz display
     - `1/2 Rate` render mode will feel smoother, but may result in blocky tearing artifacts when viewing fast moving objects
+    - `AER2` render mode will be the smoothest and least artifacts, but requires the most GPU power
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
 
@@ -80,6 +81,45 @@
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
+- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
+- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+
+## Death Stranding Directors Cut
+
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
+
+### VRto3D Settings for Death Stranding Directors Cut
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A Regular depth & convergence
+    - A lower depth preset toggle when you press the guide button or Numpad 2
+    - An ultra low depth preset toggle when you press Numpad 3
+    - Depth reset on Numpad 1
+
+### Install RealVR mod for Death Stranding Directors Cut
+- Extract the contents of RealVR into your `DEATH STRANDING DIRECTORS CUT` directory
+- Run `RealConfig.bat`
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/DeathStrandingIni.zip) to your `DEATH STRANDING DIRECTORS CUT` directory and overwrite
+- Launch the game once
+- Press `PAUSE` to dismiss RealVR
+- Change in-game Graphics settings:
+    - Screen Mode to `Windowed`
+    - Aspect ratio `16:9`
+    - Choose your render resolution
+    - Vsync to `Off`
+    - Maximum Frame Rate to `120`
+    - DLSS to `Performance` or `Quality`
+    - Depth of Field to `Off`
+    - Motion Blur to `Off`
+    - Adjust others as desired
+- Exit the game and SteamVR
+
+### Start Death Stranding Directors Cut
+- It should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
@@ -207,14 +247,17 @@
 - Press `PAUSE` to dismiss RealVR
 - Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can `Alt+Tab` to the Headset Window for visuals (press `Ctrl+F8` to foreground it) and use the Game Window for controls
 - Change in-game settings:
-    - Aspect ratio `1:1` is necessary or cutscenes will render with chonky characters
     - Choose your render resolution
+    - Upscale Method to `Off`
+    - Field of View to `70`
     - Adaptive performance FPS `120fps`
     - FPS limit `Unlimited`
+    - Aspect ratio `1:1` is necessary or cutscenes will render with chonky characters
     - Display mode `Borderless`
     - VSync `Off`
-    - Optionally change Monitor for multi-display
+    - HDR `Off`
     - Graphics: Disable `Motion Blur`
+    - Graphics: Anti-Aliasing to `Camera Based`
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Choose between `Legacy AER` and `1/2 Rate` Rendering depending on your preferences
