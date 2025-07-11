@@ -120,6 +120,7 @@
 ### Start Death Stranding Directors Cut
 - It should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
+- Some occlusion culling may cause objects in background to flicker
 - For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
 - For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
 
