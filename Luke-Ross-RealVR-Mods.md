@@ -137,28 +137,22 @@
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Elden Ring
-- Download the [DLSS mod](https://www.reddit.com/r/EldenRingMods/comments/1jv1wu2/elden_ring_and_sekiro_dlssfsr_with_frame/) and extract it to your `ELDEN RING\Game` directory
-- Edit Elden Ring launch parameters in Steam to this: `cmd /c start eldenring.exe & rem %command%`
-- Run Elden Ring once
-- Press `Home` to pull up the ERSS-FG menu
-    - Set `Nvidia DLSS` Super Sampling
-    - Set `Performance` or higher Quality Level
-    - Set `J` Render Preset
-    - Sharpening is optional
-    - HDR shouldn't be used
-- Press `Home` to close the menu
-- Exit the game
-- Delete Steam Elden Ring launch parameters
 - Extract the contents of RealVR into your `ELDEN RING\Game` directory 
 - Run `RealConfig.bat` and choose a preset - maybe try Medium
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/EldenRingIni.zip) to your `ELDEN RING\Game` directory and overwrite
+- Adjust the DLSS preset as needed in the `ELDEN RING\Game\ERSS2\ERSS-FG.toml` file by adjusting `DLSSMode` where 
+    - Ultra Performance = 3
+    - Performance = 0
+    - Balanced = 1
+    - Quality = 2
+    - DLAA = 5
 - Run the game from Steam
 - Press `PAUSE` to dismiss RealVR
 - Change in-game settings:
     - Screen Mode to `Windowed`
     - Resolution - can only choose 1:1 aspect ratio resolutions, so experiment with what gives you best visuals/performance
     - May want to disable Ray Tracing for performance
-    - Antialiasing to `High` (uses above DLSS mod)
+    - Antialiasing to `High` (for DLSS)
     - Motion Blur and Depth of Field to `OFF`
 - Load your save game
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
