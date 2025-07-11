@@ -49,7 +49,6 @@
 
 
 ## Starfield
-- CURRENTLY BROKEN WITH LATEST GAME UPDATE - WAIT FOR FIX FROM MUTAR
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
 - Aiming cursor is aligned to your dominant eye, but the other eye will be off
@@ -65,9 +64,8 @@
     - Depth/Convergence reset on Numpad 1
 
 ### Install NoMoreFlat mod for Starfield
-- Download the latest `starfield2vr-vX.X.X.zip` for Steam version or `starfield2vr-xbox-vX.X.X.zip` for Microsoft version from Mutar's <a href="https://www.patreon.com/posts/latest-1-14-74-122734533" target="_blank" rel="noopener noreferrer">Patreon</a>
+- Download `starfield-vr-openxr-v.1.3.2.zip` or newer from Mutar's <a href="https://www.patreon.com/posts/latest-1-14-74-122734533" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Extract the contents of the zip file to where your `Starfield.exe` game directory is located
-- Delete the `openvr_api.dll` from the game directory
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/StarfieldIni.zip) to your game directory and overwrite
 - Launch the game once
 - If you are left eye dominant, press `F11` to open the No More Flat menu, and under the `CreationEngine` tab set `Dominant Eye` to `Left`. Press `F11` again to exit the menu
