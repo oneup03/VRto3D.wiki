@@ -3,20 +3,14 @@
 ## Prerequisites
 - This will work on any Nvidia GPU/Driver, but AMD/Intel will not work
 - If you already have a 3DVision or 3D Interlaced or 3DTVPlay compatible device, use that instead of this more complex and multi-layered setup
-- Use <a href="https://helixmod.blogspot.com/2017/05/3d-fix-manager.html" target="_blank" rel="noopener noreferrer">3D Fix Manager</a> to install 3DVision drivers
+- Download <a href="https://bo3b.s3.us-east-1.amazonaws.com/fix_manager_1.87_katanga.7z" target="_blank" rel="noopener noreferrer">3D Fix Manager</a> for Katanga and to install 3DVision drivers
 - [VRto3D Setup](https://oneup03.github.io/VRto3D#base-installation) is completed and working for your display
 
 ## VRto3D Setup
 - Set the `disable_hotkeys` VRto3D setting to `true` (be sure to set it back to `false` when not running a DX9 game!)
 
-## HelixVision Setup
-- Install HelixVision from Steam
-    - Sadly, it is no longer available for purchase
-    - Launch HelixVision and navigate to `Settings -> Display Profile`
-    - Check the Game Resolution box and ensure the Game resolution and refresh rate match your configured VRto3D render resolution and refresh rate
-    - Check the Framerate Limit box and set it to `Full Display Frequency`
-    - Close HelixVision and SteamVR
-- Nvidia Control Panel (or run HelixVision and let it enable 3D)
+## Katanga Setup
+- Nvidia Control Panel (or run 3DFM and let it enable 3D)
     - Select the `Set up stereoscopic 3D` menu item
     - Select `3D Vision Discover`
     - Set Depth to `100%`
@@ -25,7 +19,7 @@
     - `Apply`
     - Close Nvidia Control Panel
 - Katanga
-    - Run `katanga.exe` from your `Steam\steamapps\common\HelixVision\Tools\Katanga` folder
+    - Run `katanga.exe` from your `3DFM\Tools\Katanga` folder
     - SteamVR should start on your configured VRto3D display and you should see a slideshow on a curved virtual monitor at the bottom of your screen
     - Hold the `Home` key until the display becomes flat
     - Use the `Arrow Keys` to move and resize the slideshow until it covers your field of view in SteamVR
@@ -48,7 +42,7 @@
     - Click `OK` to close the Shortcut Properties
 
 ## Running the Game
-- It may be easier to get everything running on a multi-display setup, but single-display should work with gamepads
+- It is easier to get everything running on a multi-display setup, but single-display may work (DX9 games tend to run in exclusive fullscreen which can cause issues with VRto3D)
 - Launch the shortcut on your desktop you created or launch a game from HelixVision
 - Wait until the game reaches its main menu in Anaglyph 3D
 - `Alt + Tab` to the `Headset Window` and you should see a 3D image

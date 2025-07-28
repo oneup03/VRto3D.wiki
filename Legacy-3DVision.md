@@ -2,7 +2,7 @@
 
 - These instructions are only kept here to be complete. You should be using Frame Sequential through WibbleWobble instead of this
 - VRto3D 3.0.1 is still compatible with this output method, but newer versions are not
-- This will be the worst experience due to the finicky nature of 3DVision drivers. It is highly recommended to get a different 3D Display to use moving forward.
+- This will be the worst experience due to the finicky nature of 3DVision drivers
 - Only Driver v425.31 or 452.06 may work, so only RTX20 series or older
     - Some DX12 games are not compatible with these old drivers (crashes), but the majority will still work and all UEVR games are compatible thus far
     - Having 3DVision enabled will crash DX12 games when you launch them
@@ -46,7 +46,7 @@
 - Click back on the 2D game window on your second display and hopefully input works and 3D is still displaying
     - `Alt + Tab` will break 3DVision, so don't use it and just move the mouse to your second display instead
 ### UEVR Notes
-- 3DVision driver 452.06 seems to be compatible with all Unreal Engine games tested thus far, but some newer UE5 games may stop working at some point
+- 3DVision driver 452.06 seems to be compatible with many Unreal Engine games, but some newer UE5 games don't work
 - Review the [3DVision steps which ARE NECESSARY for any UEVR game](#3dvision-steps-to-run-any-game-must-be-done-every-time)
 - It is normal to get this warning, but the game will likely play just fine
 - ![image](https://github.com/user-attachments/assets/6c7c2ce0-095a-4915-baf9-c52caec554af)

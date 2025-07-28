@@ -27,7 +27,7 @@
 
 ## SteamVR Setup
 - Open Steam and install SteamVR if not already installed.
-- Navigate to the WibbleWobbleVR folder and Run Install.bat to register the path of WibbleWobbleVR with SteamVR; you probably don't need to run as administrator.
+- Navigate to where you extracted WibbleWobble, open the WibbleWobbleVR folder, and copy this 2nd `WibbleWobbleVR` folder to your `Steam\steamapps\common\SteamVR\drivers` folder.
 - Launch Steam VR
 - Press **SHIFT + /** to toggle the focus on the overlay and then **ALT + TAB** to the SteamVR widget.
 - Room Setup

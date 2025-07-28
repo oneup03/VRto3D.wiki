@@ -109,8 +109,7 @@
 - Adjust the `ctrl_deadzone` in the profile for your controller if desired
 
 ### Steam Input Profile to fix camera controls
-- Connect your XInput controller
-- In Steam->Settings->Controller make sure `Enable Steam Input for Xbox Controllers` is selected
+- Follow the [Steam Input Settings](#steam-input-settings) in the General Notes section
 - Copy this link and paste it into your web browser. Let it open Steam
 - steam://controllerconfig/1030840/3340722570
 - Select `Enable Steam Input` and then `Apply Layout`
@@ -133,10 +132,13 @@
 
 - Exit the game
 
-### Start the game and it should also start up your VRto3D driver and display in 3D on your screen.
+### Running the Game
+- Start SteamVR first, otherwise the Steam Input profile won't work
+- If using WibbleWobble, start it before following these steps
+- Start the game from Steam
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- Enable VRto3D foregrounding with `Ctrl + F8` if needed
-- Make the game window in focus for control to work
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Western Simulator 2
@@ -144,8 +146,7 @@
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - The RealVR version for this is no longer available officially. You will need to find `v5.0.2`
 - Recent updates seem to have broken stability with RealVR, so you may find an old version like `1436.28` works better
-    - Opening settings with VR enabled probably will crash the game
-    - This should be the right version to download from <a href="https://www.makeuseof.com/how-to-downgrade-steam-games/" target="_blank" rel="noopener noreferrer">steam depot</a>: `download_depot 1174180 1174184 5805888981794472260`
+- Opening settings with VR enabled may crash the game
 - If using the latest version, you will always get this pop-up error on a black screen when starting the game in VR. Alt-Tab to it and press OK
 
 ![Screenshot 2024-09-28 002923](https://github.com/user-attachments/assets/85839c76-146b-465d-af6d-c6ddd96dc5b6)
@@ -192,6 +193,7 @@
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
 - Download [this zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip) and extract it into your game's directory, overwriting the existing files 
     - You can edit your desired render resolution in `commandline.txt` if you want something other than 1920x1080
+    - If using WibbleWobble, move the RealVR.ini file from inside the WW folder to the game's directory and overwrite
 - Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
 - Start the game
 - If you get a message to `Check for Script Hook Updates` say `No`
@@ -216,17 +218,19 @@
         - 1st&3rd Person Controls `Standard`
     - Edit any other settings you want now, as you can't open settings while VR is active
 - Exit the game
-- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model. May need to manually add the game's install location to DLSS Swapper
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`. May need to manually add the game's install location to DLSS Swapper
 - Rename back to `RealVR64.dll`
 - If the RealVR mod doesn't load after some of the above changes, you may need to re-run the `RealConfig.bat` file and redo the in-game settings
 - If you experience moving shadows or broken Ambient Occlusion, try editing your `Documents\R# Games\WesternSim2\Settings\system.xml` and set `<ssdoTAABlendEnabled value="false" />`
 
 ### Running the Game
 - Start SteamVR first, otherwise the Steam Input profile won't work
+- If using WibbleWobble, start it before following these steps
 - Start the game from Steam
 - If you get a message to `Check for Script Hook Updates` say `No`
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- (WibbleWobble skip this step) Enable VRto3D foregrounding with `Ctrl + F8` if not using `auto_focus` setting
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 - When on the Main Menu, use your controller to start the game, otherwise you may be locked to keyboard input
 - If the VR view crashes but the game is still running, unfocus VRto3D with `Ctrl + F8`, Alt + Tab to the game window, press `Pause` to open RealVR and click `Start VR`, press Pause again to close the menu, and then refocus VRto3D
 - The camera may still automatically move when it hits obstructions, so use Start/Menu button to reset it

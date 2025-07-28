@@ -24,16 +24,15 @@
 
 3. Go to `Documents\My Games\vrto3d` and edit the config:
 
-    - Set the `window_height` and `window_width` to the desired resolution of your virtual 3D display
+    - Adjust the `render_height` and `render_width` to your desired render resolution
+    - Set `window_height` and `window_width` to 2x your render resolution
         - A 16:9 resolution is recommended as that is what VRto3D profiles target
-    - Adjust the `render_height` and `render_width` to your desired rendering resolution
-        - `render_width` can be `window_width / 2` for more performance in some mods/games
+    - Set `vd_fsbs_hack` to `true` to make Full-SbS work with Virtual Desktop
 
 4. Set SteamVR as your ***OpenXR runtime***:
 
     - Open SteamVR → Hamburger menu → Settings → OpenXR → Set SteamVR as OpenXR Runtime and then close it
-    - Force SteamVR to use the VRto3D driver by editing `Steam\config\steamvr.vrsettings` and under the `steamvr : {` section, add this line: `"forcedDriver" : "vrto3d",`
-    - You will have to reverse/remove these settings if you want to play normal VR again
+    - You will have to change the default OpenXR runtime if you want to play regular VR again
 
 5. Launch Virtual Desktop Streamer, crank all options to max (e.g., 120 MBit bitrate), but ***leave all VR streaming options alone***—they don’t matter for this setup. We're only using Virtual Desktop Mode, not actual VR.
 

@@ -41,11 +41,12 @@
 - Exit the game and SteamVR
 
 ### Start Alan Wake 2
-- It should also start up your VRto3D driver and display in 3D on your screen
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Press `F11` to dismiss the NoMoreFlat menu
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Starfield
@@ -53,7 +54,7 @@
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
 - Aiming cursor is aligned to your dominant eye, but the other eye will be off
 - Some scopes may be misaligned
-- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable DLSS Transformer model
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 ### VRto3D Settings for Starfield
 - Close SteamVR if it is running
@@ -85,7 +86,8 @@
 - Exit the game and SteamVR
 
 ### Start Starfield
-- It should also start up your VRto3D driver and display in 3D on your screen
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
