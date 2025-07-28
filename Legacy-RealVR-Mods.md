@@ -191,7 +191,7 @@
 ### Install RealVR mod
 - Extract the contents of RealVR v5.0.2 into your game's directory
 - Run `RealConfig.bat` and choose a preset. Recommend choosing the Optimized preset
-- Download [this zip](https://github.com/user-attachments/files/19801722/WesternSim2Ini.zip) and extract it into your game's directory, overwriting the existing files 
+- Download [this zip](https://github.com/user-attachments/files/21477991/WesternSim2Ini.zip) and extract it into your game's directory, overwriting the existing files
     - You can edit your desired render resolution in `commandline.txt` if you want something other than 1920x1080
     - If using WibbleWobble, move the RealVR.ini file from inside the WW folder to the game's directory and overwrite
 - Rename `RealVR64.dll` to `RealVR64.dllbak` to temporarily disable VR
