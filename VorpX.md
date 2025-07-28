@@ -2,11 +2,8 @@
 - Available for purchase and download <a href="https://www.vorpx.com/" target="_blank" rel="noopener noreferrer">here</a>
 - It has a built-in SbS display mode that you may want to try first, but if you need support for a different type of 3D display, you can use VRto3D to help with that
 - Make sure you already have VRto3D setup for your display first
-- vorpX is 3DVision compatible
-- Can run in single-display mode using `Ctrl + F8` with a gamepad
-- Can run in multi-display mode with a gamepad or mouse & keyoard
+- Can run in single-display mode using `Ctrl + F8`
 - For multi-display mode, it may be necessary to set your primary display to your secondary 2D display, and use `Win + Shift + Arrow Keys` to move the SteamVR Headset Window to your 3D display
-
 
  
 ### Quick Reference Guide

@@ -32,7 +32,7 @@
 - Disable HDR in Windows settings 
 - Disable EA/Epic/Ubisoft overlays or they will cause issues
 - <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">Turn OFF Hardware Accelerated GPU Scheduling</a> (requires reboot)
-- Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to upgrade to DLSS4 Transformer model if the game doesn't have it
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade a game to DLSS4 Transformer model `v310.x` and set Profile `J or K`
 - Start your Unreal Engine game and let it get to the Main Menu
 - Adjust all in-game settings according to the blog post or similar to these examples:
     - ***Windowed Mode*** (needed for all VR mods)
