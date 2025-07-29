@@ -37,6 +37,7 @@
 - Start your Unreal Engine game and let it get to the Main Menu
 - Adjust all in-game settings according to the blog post or similar to these examples:
     - ***Windowed Mode*** (needed for all VR mods)
+    - VSync Off
     - DLSS can be set between Performance up to DLAA
     - Frame Generation Off
     - Motion Blur Off
