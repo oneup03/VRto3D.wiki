@@ -201,6 +201,7 @@
     - Graphics 
       - Resolution `1920x1080` (or other)
       - Screen Type `Windowed`
+      - VSync `OFF`
       - If using multi-display, change the Output Monitor
       - NVidia DLSS set somewhere from `Auto` to `Performance`
     - Camera
@@ -228,6 +229,7 @@
 - If using WibbleWobble, start it before following these steps
 - Start the game from Steam
 - If you get a message to `Check for Script Hook Updates` say `No`
+- If RealVR doesn't load, try running `RealConfig.bat` again, choosing the `K` keep settings option, and redoing the in-game settings
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
