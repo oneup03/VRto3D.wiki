@@ -407,6 +407,7 @@
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/SWOutlawsIni.zip) to your `Star Wars Outlaws` directory and overwrite
 - Launch the game once
 - Change in-game settings:
+    - Gameplay: Visual: Both View Angles to `75`
     - Video
         - Vertical Sync `Off`
         - Display Mode `Window`
@@ -414,7 +415,7 @@
         - Upscaler Type `Nvidia DLSS`
         - Legacy Mode `Off`
         - Frame Generation `Off`
-        - Ray Reconstruction `Off`
+        - Ray Reconstruction - May need game restart to apply changes
         - Upscaler Mode `Fixed`
         - Upscaler Quality as desired to hit 60fps per-eye performance
     - Graphics
