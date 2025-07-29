@@ -26,6 +26,7 @@
 - REFramework can only run this game in AER mode where left and right eyes aren't synced
 - No AA can be used, so foliage shimmers
 - Performance is around 40 FPS per eye on 2080ti + i7-8086k with low settings
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Dragon's Dogma 2
 - Close SteamVR if it is running
@@ -62,10 +63,11 @@
 - Exit the game and SteamVR
 
 ### Start Dragon's Dogma 2
-- It should also start up your VRto3D driver and display in 3D on your screen
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Ghosts 'n Goblins
@@ -92,10 +94,11 @@
 - Exit the game and SteamVR
 
 ### Start Ghosts 'n Goblins
-- It should also start up your VRto3D driver and display in 3D on your screen
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Kunitsu-Gami
@@ -136,14 +139,15 @@
 - Exit the game and SteamVR
 
 ### Start Kunitsu-Gami
-- It should also start up your VRto3D driver and display in 3D on your screen
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Monster Hunter Rise
-
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Features
     - Dynamic UI depth
     - Multiplayer compatible
@@ -177,19 +181,24 @@
     - After loading a character: `Game Settings - HUD Settings - Open Settings Menu` and adjust as desired. Recommendations:
     - ![Screenshot 2024-10-20 001141](https://github.com/user-attachments/assets/304ca494-a998-42cc-9b41-8093191f7c25)
 - Close out of the game and SteamVR
-- Start MHRise again and SteamVR should load up
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+### Start Monster Hunter Rise
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Resident Evil 4 REmake
-
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Full game and chainsaw demo both work
 - Features
     - Dynamic crosshair depth
     - Dynamic UI depth
     - Different depth/convergence setting while aiming
 - Remaining issues:
+    - Binoculars can't zoom
     - There's two versions of REFramework to choose between, each with pros/cons
     - Nightly Version:
         - TAA is broken, but it's disabled by the mod
@@ -232,13 +241,17 @@
     - Download the latest `RE4.zip` and extract it twice to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder (you should be placing several `.dll` files and the `reframework` folder next to `re4.exe`)
 - Delete `openvr_api.dll` from your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
-- Run the game and REFramework should initialize and load up SteamVR
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+### Start RE4
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Resident Evil 8 Village
-
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Features
     - Dynamic crosshair depth in first person mode
     - Dynamic UI depth
@@ -275,6 +288,10 @@
         - `Depth of Field` to `Off`
         - `Lens Distortion` to `Off`
 - Close out of the game and SteamVR
-- Start RE8 again and SteamVR should load up
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+
+### Start RE8
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work

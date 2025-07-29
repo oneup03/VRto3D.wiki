@@ -10,7 +10,7 @@
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
 - The order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
 - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution
-- New DLSS Transformer Model looks good and generally works with UEVR. Use <a href="https://www.reddit.com/r/nvidia/comments/1i82rp6/dlss_4_dlls_from_cyberpunk_patch_221/" target="_blank" rel="noopener noreferrer">these steps</a> to enable it for games
+- New DLSS Transformer Model looks good and generally works with UEVR. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
  
 
 ### UEVR Video Guide
@@ -30,8 +30,8 @@
 3. Either import a profile with `Import Config` or [modify the highlighted settings](#uevr-per-game-initial-setup)
 4. Inject into the game
 - ![Screenshot 2024-11-01 153739](https://github.com/user-attachments/assets/e2622eb1-1489-4a48-9c1a-40665e90b135)
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting (or a VRto3D profile doesn't exit), press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 - Modify [UEVR in-game settings](#uevr-in-game)
 - Adjust [Depth and Convergence](#adjusting-depth-and-convergence)
 - Exit the game
@@ -45,8 +45,8 @@
     - Choose OpenVR or OpenXR (recommended) mode
     - Inject into the game
 - SteamVR should start
-- For single-display setups, enable VRto3D foregrounding with `Ctrl + F8` and `Alt + Tab` to the 2D game window for controls
-- For multi-display setups, ensure that the 3D Headset Window is fullscreen by clicking on it and then click on the 2D game window for controls
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Detailed Steps
@@ -68,6 +68,7 @@
 - Windowed Mode (or borderless) to avoid issues with the 3D Headset Window and controls working
 - If using a multi-display setup for VRto3D, set the game to run on your 2D display in-game if it's available
 - DLSS Transformer Model is recommended all the way down to 50% or Performance render resolution. It works with UEVR using the settings covered in [UEVR Per-Game Settings](#uevr-per-game-initial-setup)
+    - In some games, you may need to add `r.screenpercentage 0.X` in the user_script.txt where `0.X` is the percentage you want to use, such as `0.5` for 50% resolution
 - Recommended to disable Motion Blur, Depth of Field, Chromatic Aberration/Lens Effect, Film Grain
 - Disable HDR as SteamVR is not compatible currently. AutoHDR may or may not work
 - Ray Tracing may work if you have the hardware to run it
@@ -88,7 +89,7 @@
 - DO NOT RENAME THESE PROFILE ZIPS OR UEVR WILL NOT WORK
 - A few profiles are available for VRto3D users <a href="https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr" target="_blank" rel="noopener noreferrer">here</a>
 - Profiles can also be downloaded from the UEVR <a href="https://uevr-profiles.com/" target="_blank" rel="noopener noreferrer">website</a>
-    - These may have VR specific settings, so you may need to tweak them or just create your own (read on)
+    - These usually have VR specific settings, so you may need to tweak them or just create your own (read on)
 - You can also search for recommended settings on <a href="https://discord.com/channels/747967102895390741/1062167556129030164" target="_blank" rel="noopener noreferrer">Discord</a>
 - UEVR has a built-in function to manage profiles using `Export Config` and `Import Config` which will accept the zipped profiles you download
 - The `Open Global Dir` opens your `C:\Users\<user>\AppData\Roaming\UnrealVRMod` folder where all UEVR profiles are stored
