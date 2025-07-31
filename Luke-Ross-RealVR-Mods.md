@@ -9,7 +9,7 @@
 - It is recommended to set games to run in windowed mode. However, some games will need to run in borderless mode to have the correct resolution
 - These instructions are only for RealVR `v22.0.0` or newer. For older RealVR mods, [check here](https://oneup03.github.io/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
-- You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- You may get improved performance with `GPU Scheduling` OFF when running AERv2 mode or ON when running 1/2 Rate - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 
@@ -48,7 +48,7 @@
 
 ## Cyberpunk 2077
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
@@ -71,13 +71,13 @@
     - Graphics: Resolution Scaling `DLSS Super Resolution`
     - Graphics: DLSS Super Resolution Preset `Transformer Model`
     - Graphics: DLSS Super Resolution `Performance` or higher
-    - Graphics: DLSS Ray Reconstruction `Off` (may work on some computers, or may crash)
+    - Graphics: DLSS Ray Reconstruction `Off`
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game and SteamVR
 
@@ -92,7 +92,7 @@
 
 ## Death Stranding Directors Cut
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 ### VRto3D Settings for Death Stranding Directors Cut
@@ -123,7 +123,7 @@
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Death Stranding Directors Cut
@@ -138,7 +138,7 @@
 ## Elden Ring
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
@@ -169,7 +169,7 @@
     - Have to click the top button on the Quick Menu to get to main settings
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### For multiplayer, use [Seamless Co-Op](https://www.nexusmods.com/eldenring/mods/510?tab=files)
@@ -194,7 +194,7 @@
 
 - Turn OFF HDR in Windows
 - Steam overlay may conflict with RealVR and crash this game
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 ### VRto3D Settings for Ghost of Tsushima
@@ -224,7 +224,7 @@
     - Adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
@@ -238,7 +238,7 @@
 
 ## Horizon Zero Dawn
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
@@ -270,7 +270,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Horizon Zero Dawn
@@ -286,7 +286,7 @@
 
 ## Indiana Jones and the Great Circle
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Indiana
 - Close SteamVR if it is running
@@ -329,7 +329,7 @@
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Indiana
@@ -345,7 +345,7 @@
 
 - Steam overlay may crash this game if you open the RealVR menu with it enabled
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 ### VRto3D Settings for Spider-Man
@@ -389,7 +389,7 @@
 
 ## Star Wars Outlaws
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 - Game Window doesn't do a good job of capturing the mouse, so mouse controls may prove finnicky
 
@@ -428,7 +428,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Star Wars Outlaws
@@ -442,7 +442,7 @@
 
 ## Uncharted Legacy of Thieves
 
-- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
 
 ### VRto3D Settings for Uncharted
@@ -470,7 +470,7 @@
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
         - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Uncharted
