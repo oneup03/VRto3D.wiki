@@ -55,7 +55,6 @@
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset is active when holding the left trigger or right mouse button
-    - A higher depth preset toggle when you press the guide button or Numpad 2
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Cyberpunk
@@ -76,7 +75,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game and SteamVR
@@ -122,7 +121,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
@@ -168,7 +167,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Have to click the top button on the Quick Menu to get to main settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
@@ -201,7 +200,7 @@
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Clicking the Guide button or Numpad 2 will toggle between a lower and higher depth preset
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Ghost of Tsushima
@@ -210,21 +209,25 @@
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/GhostTsushimaIni.zip) to your `Ghost of Tsushima DIRECTOR'S CUT` directory and overwrite
 - Launch the game once
 - Change in-game settings:
-    - Display: Select Window Mode `windowed` (This may take a few restarts to stick)
+    - Display: Window Mode `windowed` (This may take a few restarts to stick)
     - Display: Select Aspect Ratio `16:9`
-    - Display: Select Upscale Method `DLSS`
-    - Display: Select Upscale Quality `Performance` or higher
-    - Display: Select Dynamic Resolution Scaling `Off`
-    - Display: Select Frame Generation `Off`
+    - Display: VSync `Off`
+    - Display: HDR `Off`
+    - Display: Upscale Method `DLSS`
+    - Display: Upscale Quality `Performance` or higher
+    - Display: Dynamic Resolution Scaling `Off`
+    - Display: Frame Generation `Off`
     - Display: Optionally change monitor for multi-display use
-    - Graphics: `Motion Blur Strength` to `0`
-    - Graphics: `Depth of Field` to `Off`
+    - Graphics: Motion Blur Strength `0`
+    - Graphics: Depth of Field `Off`
     - Adjust others as desired
-- Optionally open the RealVR menu using `PAUSE` and adjust settings
+- Optionally open the RealVR menu using `PAUSE` and adjust settings. If game crashes, you may need to make changes in the `RealVR.ini` file instead
     - Adjust the `Target Pixels Per Degree` until it is close to your render resolution, then select `Adapt Resolution`
+        - `ForcedRes` in ini
+        - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
-        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
+        - `RenderMode2` in ini
+        - Change to `Legacy AER = 6` for WibbleWobble or SR displays for a lower frame rate cap
 - Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
@@ -269,7 +272,7 @@
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
@@ -328,7 +331,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
@@ -374,9 +377,10 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings. If game crashes, you may need to make changes in the `RealVR.ini` file instead
     - Adjust `Target Pixels Per Degree` to be close to your desired render resolution and click `Adapt Resolution`
         - `ForcedRes` in ini, must be a 1:1 aspect ratio resolution
+        - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
-        - Change to `Legacy AER = 6` for WibbleWobble or SR displays
+        - Change to `Legacy AER = 6` for WibbleWobble or SR displays for a lower frame rate cap
 - Exit the game and SteamVR
 
 ### Start Spider-Man
@@ -427,7 +431,7 @@
         - Nvidia RTX Direct Lighting `Off`
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
@@ -461,15 +465,16 @@
 - Change in-game settings:
     - Display: `Windowed` mode
     - Display: `Monitor` to be your second monitor if using multiple displays
+    - Display: Resolution to your desired render resolution
+    - Display: Aspect Ratio to `16:9`
     - Display: DLSS to `Performance` or higher
-    - Display: `Render Scale` should be adjusted as desired
     - Display: Other settings should have been disabled by RealVR already
     - Resolution should be set using RealVR and Aspect Ratio Auto should work
     - Advanced Graphics can be modified as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
