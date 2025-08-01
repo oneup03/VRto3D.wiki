@@ -143,7 +143,7 @@
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - Clicking the Guide button will toggle between a lower and higher depth preset
+    - Clicking the Guide button or Numpad 2 will toggle between a lower and higher depth preset
     - Depth reset on Numpad 1
 
 ### Install RealVR mod for Elden Ring
