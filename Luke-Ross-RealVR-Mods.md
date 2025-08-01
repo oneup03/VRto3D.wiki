@@ -465,11 +465,10 @@
 - Change in-game settings:
     - Display: `Windowed` mode
     - Display: `Monitor` to be your second monitor if using multiple displays
-    - Display: Resolution to your desired render resolution
+    - Display: Resolution to your desired render resolution. May need to adjust the PPD in RealVR menu as well
     - Display: Aspect Ratio to `16:9`
     - Display: DLSS to `Performance` or higher
     - Display: Other settings should have been disabled by RealVR already
-    - Resolution should be set using RealVR and Aspect Ratio Auto should work
     - Advanced Graphics can be modified as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
