@@ -228,6 +228,7 @@
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
         - Change to `Legacy AER = 6` for WibbleWobble or SR displays for a lower frame rate cap
+        - Try `1/2 rate = 1` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
 - Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
@@ -440,6 +441,55 @@
 - Start the game and it should also start up your VRto3D driver and display in 3D on your screen
 - If you do not hear a beep, VRto3D failed to load the settings profile
 - Click the `You are using an old graphics driver with known issues, please update now` warning to dismiss it if you encounter it. This warning is not really accurate, as currently Nvidia driver 566.36 is more stable for this game than newer drivers
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+
+
+## The Last of Us Part I
+
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Game has stability issues. May need to lower settings to avoid crashes
+
+### VRto3D Settings for The Last of Us Part I
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A static medium depth preset that is good for most gameplay
+    - A lower depth preset toggle when you press the guide button or Numpad 2
+    - Depth reset on Numpad 1
+
+### Install RealVR mod for The Last of Us Part I
+- Extract the contents of RealVR into your `The Last of Us Part I` directory
+- Run `RealConfig.bat`
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/TLOU1Ini.zip) to your `The Last of Us Part I` directory and overwrite
+- Launch the game once
+- You may need to open the RealVR menu with `PAUSE`, select the `TLOU1` tab, and make the `HUD Offset Y` negative in order to see the main menu settings. You will need to reset this to `0.35` for gameplay
+- Change in-game settings:
+    - Display
+        - `Display` can be changed to another monitor if using multiple displays
+        - Display Mode `Windowed`
+        - Aspect Ratio `Auto`
+        - Ultrawide Pillarboxes `Minimal`
+        - V-Sync `Off`
+        - Framerate Cap `Unlocked`
+        - Frame Generation `Off`
+        - Scaling Mode `Nvidia DLSS`
+        - `Quality` as desired to hit 120fps
+        - Field of View, Motion Blur, Chromatic Aberration, Film Grain, Lens Dirt `0`
+    - Graphics
+        - Image Based Lighting, Depth of Field, Motion Blur `Off`
+- Optionally open the RealVR menu using `PAUSE` and adjust other settings
+    - Ensure `HUD Offset Y` is set to `0.35` in the TLOU1 tab
+    - Recommended `AER v2` Rendering (Default)
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
+- Exit the game and SteamVR
+
+### Start The Last of Us Part I
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
