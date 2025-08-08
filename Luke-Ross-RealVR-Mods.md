@@ -449,7 +449,8 @@
 
 - TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
-- Game has stability issues. May need to lower settings to avoid crashes
+- Game has stability issues. May need to lower settings to avoid crashes. You can select `No` if it asks about safe mode
+- Main menu UI will be cutoff on the bottom, but in-game is correct
 
 ### VRto3D Settings for The Last of Us Part I
 - Close SteamVR if it is running
@@ -518,6 +519,7 @@
     - Display: Resolution to your desired render resolution. May need to adjust the PPD in RealVR menu as well
     - Display: Aspect Ratio to `16:9`
     - Display: DLSS to `Performance` or higher
+    - Display: Motion Blur Intensity to `0`
     - Display: Other settings should have been disabled by RealVR already
     - Advanced Graphics can be modified as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
