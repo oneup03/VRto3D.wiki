@@ -314,6 +314,7 @@
         - Set `Edit Brightness & HDR > Enable HDR` to `Off`
         - Set `Motion Blur` to `Off`
         - Set `Chromatic Aberration` to `Off`
+        - Set `Film Grain` to `0`
         - Set `Depth of Field` to `Off`
         - Set `Depth of Field Anti-Aliasing` to `Off`
     - Video -> Advanced Video Settings
