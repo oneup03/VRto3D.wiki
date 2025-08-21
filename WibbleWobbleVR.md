@@ -58,6 +58,8 @@
         - Make sure Current OpenXR Runtime is `SteamVR`
         - Disable OpenXR API Layers if you have any
     - Close the `SteamVR Status` window to completely exit out of things
+- Check if there is a WibbleWobble.zip folder you can download from [here](https://github.com/oneup03/VRto3D/tree/main/wibblewobble_profiles) and extract to `%APPDATA%\..\LocalLow\PHARTGAMES\`
+    - If one is available for your monitor, you can skip CRU, NVTimingsEd, and Emitter Config steps
 - Download the latest <a href="https://customresolutionutility.net/" target="_blank" rel="noopener noreferrer">CRU Release</a> and save it to your WibbleWobble folder
 - Run `CRU.exe` and grant it admin
     - Take note of your monitor's EDID (first 7 characters in the dropdown list)
