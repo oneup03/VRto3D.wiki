@@ -86,6 +86,7 @@
             - Under the `Change Resolution` tab, set your target `Refresh Rate` and click `Apply`
             - Activate LightBoost in the monitor OSD
         - NVidia Custom Resolution:
+            - If your monitor has a WibbleWobble profile, you can match the settings from the images [here](https://github.com/oneup03/VRto3D/tree/main/wibblewobble_profiles)
             - Open the `Change Resolution` tab
             - Select `Customize`
             - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
