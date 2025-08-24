@@ -3,8 +3,7 @@
 
 ## UEVR Installation (skip if already installed)
 - Download the nightly version of UEVR
-    - <a href="https://github.com/praydog/UEVR-nightly/releases/tag/nightly-01040-691612b2eb8e11adcc4e206c4736030a6cfe342f" target="_blank" rel="noopener noreferrer">Version 01040</a> currently recommended for stability
-    - <a href="https://github.com/praydog/UEVR-nightly/releases/latest" target="_blank" rel="noopener noreferrer">Latest version</a> can be tried if desired
+    - <a href="https://github.com/praydog/UEVR-nightly/releases/latest" target="_blank" rel="noopener noreferrer">Latest version</a>
 - Extract the zip file to a new folder
 - On the `UEVRInjector.exe`
     - Right Click -> Properties
