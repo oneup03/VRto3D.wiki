@@ -134,6 +134,65 @@
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
+## Doom: The Dark Ages
+
+- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a> and ignore the game's warning about it
+
+### VRto3D Settings for Doom: The Dark Ages
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - Depth/Convergence/FoV
+    - Depth reset on Numpad 1
+
+### Install RealVR mod for Doom: The Dark Ages
+- Launch the game
+- Change in-game settings:
+    - Game:
+        - Set `Environmental Screen Shake` to `Off`
+    - UI:
+        - Set `HUD Aspect Ratio` to `Default`
+        - Set `HUD Scale` to `0.50`
+        - Set `Subtitles Scale` to `1.50`
+    - Video:
+        - Set `Window Mode` to `Windowed`
+        - Set `Aspect Ratio` to `16:9`
+        - Set `Resolution` to `1920x1080` or your desired resolution
+        - Set `Vertical Sync` to `Off`
+        - Set `Present from Compute` to `On`
+        - Set `Resolution Scaling Mode` to `Off`
+        - Set `Field of View` to `90`
+        - Set `Chromatic Aberration` to `Off`
+        - Set `Depth of Field` to `Off`
+        - Set `Film Grain` to `0`
+        - Set `Upscaler` to `DLSS`
+        - Set `DLSS Super Resolution` between `Performance` and `DLAA`
+        - Set `DLSS Frame Generation` to `Off`
+        - Set `Enable HDR` to `Off`
+        - Set `Motion Blur` to `Off`
+    - Adjust others as desired
+        - Ray tracing can be used if GPU can handle it
+- Exit the game
+- Extract the contents of RealVR alongside your `DOOMTheDarkAges.exe` (overwrite if asked)
+- Run `RealConfig.bat`
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/DoomTDAIni.zip) alongside your `DOOMTheDarkAges.exe` and overwrite
+- Launch the game
+- Optionally open the RealVR menu using `PAUSE` and adjust settings
+    - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
+    - Recommended `AER v2` Rendering (Default)
+        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Try `1/2 rate` if you struggle to maintain 120 FPS. You will also need to turn HAGS ON
+- Exit the game and SteamVR
+
+### Start Doom: The Dark Ages
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- Lower depths were used due to how close things get to the camera
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+
+
 ## Elden Ring
 
 - Works with Shadow of the Erdtree and Seamless Co-Op
