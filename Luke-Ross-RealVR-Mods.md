@@ -136,7 +136,7 @@
 
 ## Doom: The Dark Ages
 
-- TURN OFF `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a> and ignore the game's warning about it
+- TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 
 ### VRto3D Settings for Doom: The Dark Ages
 - Close SteamVR if it is running
