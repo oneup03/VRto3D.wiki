@@ -14,7 +14,7 @@ VRto3D is a SteamVR "HMD" and as such can utilize Lighthouse tracked devices. It
 - Optional USB Hub
 
 
-## Software Steps
+## VRto3D Steps
 - Get [VRto3D setup for your display](https://github.com/oneup03/VRto3D#base-installation) if it's not already set
 - Change these parameters in `Documents\My Games\vrto3d\default_config.json`
 ```
