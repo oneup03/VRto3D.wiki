@@ -8,6 +8,7 @@ ReVive is a compatibility layer that makes Oculus/Meta exclusive games work with
 
 ## Playing a Game
 - If a game is available on Steam, that is most likely going to be the better version to get, but there are many Meta exclusives
+- Check the <a href="https://github.com/LibreVR/Revive/wiki/Compatibility-list" target="_blank" rel="noopener noreferrer">ReVive Compatibility List</a> before trying to get a game running with VRto3D
 - There are a number of older Oculus games that have Gamepad support, but unfortunately you can't search for them easily
 <img width="269" height="479" alt="image" src="https://github.com/user-attachments/assets/859b91cc-a1df-4e09-97a8-b08c7a6e6c62" />
 
