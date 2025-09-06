@@ -1,0 +1,19 @@
+ReVive is a compatibility layer that makes Oculus/Meta exclusive games work with SteamVR
+
+## Installation Steps
+- Download and install the latest <a href="https://www.meta.com/quest/setup/" target="_blank" rel="noopener noreferrer">Meta Quest Link App</a>
+- When you get to `Select Your Headset`, choose to `Skip`
+- Download and install the latest <a href="https://github.com/LibreVR/Revive/releases/latest" target="_blank" rel="noopener noreferrer">ReVive Release</a>
+- You may have to reinstall ReVive when the Meta App updates
+
+## Playing a Game
+- If a game is available on Steam, that is most likely going to be the better version to get, but there are many Meta exclusives
+- There are a number of older Oculus games that have Gamepad support, but unfortunately you can't search for them easily
+<img width="269" height="479" alt="image" src="https://github.com/user-attachments/assets/859b91cc-a1df-4e09-97a8-b08c7a6e6c62" />
+
+- You can use [Full Motion Controls](https://oneup03.github.io/VRto3D/wiki/Motion-Controls-&-Tracking) with VRto3D if you want to attempt playing Oculus games that way
+- You can [create VRto3D profiles](https://oneup03.github.io/VRto3D#user-presets) for these games 
+- Set `pitch_enable` & `yaw_enable` to `true` in `Documents\My Games\vrto3d\default_config.json` so that your XInput controller can move the camera around
+- Launch SteamVR (& WibbleWobble if using it) first 
+- Launch `Revive Dashboard`
+- Launch games from the Revive Dashboard
