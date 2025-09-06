@@ -1,4 +1,5 @@
 VRto3D is a SteamVR "HMD" and as such can utilize Lighthouse tracked devices. It is thus possible to play even more VR games in 3D by setting up motion controllers.
+Just using the Vive Tracker for head tracking works great in flying/driving games - you don't need to use the motion controllers if you don't want to.
 
 
 ## Hardware Requirements
@@ -87,7 +88,8 @@ Add a following line:
         ]
 },
 ```
-8. Save the file.
-9. Now execute this command in lighthouse_console.exe: uploadconfig LHR-YOURSERIAL.json
-10. That's it, close the lighthouse console, plug in all your VR stuff and go test it in SteamVR!
-11. Make sure to keep the backup json file somewhere safe, as if you ever want to go back to using your tracker for something else you'll need to upload the original config file to it
+8. Additional changes can be made if you want a different mounting angle or position offset. Reference [Valve's Documentation](https://github.com/ValveSoftware/openvr/wiki/The-JSON-File-(Lighthouse-Devices)) for more details.
+9. Save the file. 
+10. Now execute this command in lighthouse_console.exe: uploadconfig LHR-YOURSERIAL.json
+11. That's it, close the lighthouse console, plug in all your VR stuff and go test it in SteamVR!
+12. Make sure to keep the backup json file somewhere safe, as if you ever want to go back to using your tracker for something else you'll need to upload the original config file to it
