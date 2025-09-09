@@ -16,7 +16,7 @@ Just using the Vive Tracker for head tracking works great in flying/driving game
 
 
 ## VRto3D Steps
-- Get [VRto3D setup for your display](https://github.com/oneup03/VRto3D#base-installation) if it's not already set
+- Get [VRto3D setup for your display](https://oneup03.github.io/VRto3D/#base-installation) if it's not already set
 - Change these parameters in `Documents\My Games\vrto3d\default_config.json`
 ```
     "fov": 90.0,
@@ -88,8 +88,27 @@ Add a following line:
         ]
 },
 ```
-8. Additional changes can be made if you want a different mounting angle or position offset. Reference [Valve's Documentation](https://github.com/ValveSoftware/openvr/wiki/The-JSON-File-(Lighthouse-Devices)) for more details.
+8. Additional changes can be made if you want a different mounting angle or position offset. Reference <a href="https://github.com/ValveSoftware/openvr/wiki/The-JSON-File-(Lighthouse-Devices)" target="_blank" rel="noopener noreferrer">Valve's Documentation</a> for more details.
 9. Save the file. 
 10. Now execute this command in lighthouse_console.exe: uploadconfig LHR-YOURSERIAL.json
 11. That's it, close the lighthouse console, plug in all your VR stuff and go test it in SteamVR!
 12. Make sure to keep the backup json file somewhere safe, as if you ever want to go back to using your tracker for something else you'll need to upload the original config file to it
+
+
+## Troubleshooting
+- You may need to use <a href="https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/" target="_blank" rel="noopener noreferrer">OVR Advanced Settings</a> to set the floor of your environment. Launch the app in its `Desktop Mode`. Under `Space Fix` run the `Fix Floor` steps - placing a controller on the ground and pressing a button
+
+
+## Cheap Alternatives
+- VRto3D Pitch & Yaw emulation
+    - Allows you to move the HMD camera, but doesn't give you 6DoF tracking or motion controls
+    - Set `pitch_enable` and `yaw_enable` to `true` in `Documents\My Games\vrto3d\default_config.json`
+- Open Track 
+    - 3DoF head tracking can work well with the OpenTrack support built into VRto3D. You can utilize Cameras, small IMUs, a smartphone, etc.
+    - Set `use_open_track` to `true` and modify `open_track_port` if necessary in `Documents\My Games\vrto3d\default_config.json`
+    - Available <a href="https://github.com/opentrack/opentrack" target="_blank" rel="noopener noreferrer">here</a>
+- Driver4VR
+    - A comprehensive paid solution that supports a wide variety of hardware including PS Move controllers, Kinect, webcams, JoyCons, Wiimotes, and more for motion controls
+    - You can even use a Xbox controller, but it's quite janky
+    - Many controllers are limited to 3DoF only without additional tracking like Kinect or Cameras
+    - Available <a href="https://www.driver4vr.com/" target="_blank" rel="noopener noreferrer">here</a>

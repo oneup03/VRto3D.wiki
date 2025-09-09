@@ -377,6 +377,7 @@
         - Set `Film Grain` to `0`
         - Set `Depth of Field` to `Off`
         - Set `Depth of Field Anti-Aliasing` to `Off`
+        - Set `Ray Traced Indirect Illumination` to `Off`
     - Video -> Advanced Video Settings
         - Set `Upscaling` to `DLSS`
         - Set `DLSS Frame Generation` to `Off`
