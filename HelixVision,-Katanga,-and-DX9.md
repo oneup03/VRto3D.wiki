@@ -57,3 +57,4 @@
 
 ## Notes
 - It is possible to get stuck where you can't properly exit the game or SteamVR or Katanga. In these situations, use `Ctrl + Alt + Del` and select `Sign Out` and allow Windows to force close everything.
+- If 3DFM was run as administrator, SteamVR/VRto3D focusing `Ctrl+F8` will not work properly. Be sure to run everything as a normal user.
