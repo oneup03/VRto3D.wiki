@@ -27,7 +27,9 @@
     <a href="https://github.com/PHARTGAMES/WibbleWobbleCore/releases" target="_blank" rel="noopener noreferrer">Releases Here</a>
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
-3. **Disable Desktop Scaling:**
+3. **Install Emitter Driver:**
+   Run the Nvidia installer  `WibbleWobble\WibbleWobbleClient\3dvisioncontrollerdriver.exe`
+4. **Disable Desktop Scaling:**
    Disable desktop scaling in Windows settings. WibbleWobble and some games are not DPI aware, and scaling can cause window size issues. (For example, Assetto Corsa.)
 
 
