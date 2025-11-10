@@ -31,7 +31,7 @@
 - Disable HDR in Windows settings 
 - Disable EA/Epic/Ubisoft overlays or they will cause issues
 - <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">Turn OFF Hardware Accelerated GPU Scheduling</a> (requires reboot)
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K` as seen below
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K` as seen below
 - ![dlssswap](https://github.com/user-attachments/assets/65baaa00-df7b-4d17-b782-8e5a780ae9c4)
 - Start your Unreal Engine game and let it get to the Main Menu
 - Adjust all in-game settings according to the blog post or similar to these examples:

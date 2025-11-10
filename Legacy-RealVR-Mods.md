@@ -219,7 +219,7 @@
         - 1st&3rd Person Controls `Standard`
     - Edit any other settings you want now, as you can't open settings while VR is active
 - Exit the game
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`. May need to manually add the game's install location to DLSS Swapper
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`. May need to manually add the game's install location to DLSS Swapper
 - Rename back to `RealVR64.dll`
 - If the RealVR mod doesn't load after some of the above changes, you may need to re-run the `RealConfig.bat` file and redo the in-game settings
 - If you experience moving shadows or broken Ambient Occlusion, try editing your `Documents\R# Games\WesternSim2\Settings\system.xml` and set `<ssdoTAABlendEnabled value="false" />`
