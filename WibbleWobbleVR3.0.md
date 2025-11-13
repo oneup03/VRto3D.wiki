@@ -16,10 +16,12 @@
 - If going back to VRto3D, reverse these steps and turn WibbleWobbleVR `Off`
 
 
-## Coming from older WibbleWobbleVR versions
+## Updating from older WibbleWobbleVR versions
 - Uninstall previous versions of WibbleWobbleVR by running `Uninstall.bat` in the `WibbleWobble\WibbleWobbleVR` folder or deleting the `WibbleWobbleVR` folder from your `Steam\steamapps\common\SteamVR\drivers` folder
+- Delete your WibbleWobble folder
 - Delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder to reset your settings
 - Remove any custom resolutions you may have created for WibbleWobble using CRU or Nvidia Control Panel
+- Disable StrobeLight app if you were using it - it's no longer needed for 3D LightBoost
 
 
 ## Initial WibbleWobble Setup
@@ -28,6 +30,7 @@
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Install Emitter Driver:**
+   (Only needed if you don't have 3DVision installed)
    Run the Nvidia installer  `WibbleWobble\WibbleWobbleClient\3dvisioncontrollerdriver.exe`
 4. **Disable Desktop Scaling:**
    Disable desktop scaling in Windows settings. WibbleWobble and some games are not DPI aware, and scaling can cause window size issues. (For example, Assetto Corsa.)
@@ -37,7 +40,7 @@
 - Open Steam and install SteamVR if not already installed.
 - Navigate to where you extracted WibbleWobble, open the WibbleWobbleVR folder, and copy this 2nd `WibbleWobbleVR` folder to your `Steam\steamapps\common\SteamVR\drivers` folder.
 - Open Nvidia Control Panel 
-    - Under `Manage 3D Settings` tab:
+    - Under `Manage 3D Settings` tab, set Global settings:
       - Set `Low Latency Mode` to `Ultra`
       - Set `Max Frame Rate` to match your target refresh rate
       - Set `Power Management Mode` to `Prefer Maximum Performance`
@@ -52,7 +55,7 @@
     - ***You have to press `Enter` key to apply any WibbleWobble setting***
     - Press `Shift + HOME` to (un)focus WibbleWobble (necessary to see anything else on desktop)
     - Select `Client Config`
-        - Set `Window Size X/Y` for your Fullscreen Resolution
+        - Set `Window Size X/Y` for your Fullscreen Desktop Resolution
         - Set `Source Format` to `Side By Side Full`
         - Set `Reprojection` to `Disabled`
         - Set `DWM` to `Enabled`
@@ -70,7 +73,8 @@
     - Select `Emitter Config`
         - Click `Nvidia Config`
             - Select `Enabled`
-            - If you have an official 3DVision monitor, it should auto config and switch to 3D mode now
+            - Select `Auto Config`
+            - If you have an official 3DVision monitor, it should switch to 3D mode now
             - Click `Save` and `X` to close the window
         - Click `Save` and `X` to close the window
     - Press `Shift + END` to close the WibbleWobble menu
@@ -83,6 +87,7 @@
 1. **Install VRto3D profiles and game profiles**
    - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
    - Follow same instructions as VRto3D to install any game specific profiles you want to use
+   - `Ctrl + F10` can be used to reload a game profile if one exists (useful when modifying hotkeys and depth/convergence/FoV)
 2. **Start the Game:**  
    Launch the game in VR mode
 3. **Confirm entering VR** (NOT ALL GAMES) If you see a black screen chances are the game is waiting for you to confirm that it should enter VR.
@@ -98,8 +103,7 @@
 5. **Maintain Focus on the Game Window:**  
    The game window should remain in focus. If the WibbleWobble window is in focus when the WibbleWobble UI is closed, **ALT + TAB** until the game window is in focus.
 6. **ReCenter the view:**
-   Place your head at the centre of the play space and press **"SHIFT + ."** to recenter tracking. You need to do this every time you run WibbleWobble to center the tracking.
-   If the reprojection behaves strangely such as scaling irregularly this means your head is in the wrong position when recentering. You may need to move your head a little closer or further away than expected when recentering; this takes some practice.
+   For some VR mods/games, you may need to unfocus WibbleWobble, Alt+Tab to the SteamVR Status Window, click the Menu button and select `Recenter`
 7. **OPTIONALLY: Toggle the overlay focus:**
    Press **"SHIFT + HOME"** to toggle the focus on the overlay. You can do this to be able to use the mouse accurately within the game. There is a mouse cursor fix coming to remove the need to do this.
 8. **Don't close the WibbleWobble window**
