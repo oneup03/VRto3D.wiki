@@ -91,6 +91,49 @@
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
+## Assassin's Creed Valhalla
+- You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
+- WibbleWobble users may need to manually `recenter` from the SteamVR Status window after starting the game
+
+### VRto3D Settings for Assassin's Creed Valhalla
+- Close SteamVR if it is running
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- This game's profile sets:
+    - A primary depth/convergence setting that works well for floating UI elements and closeups
+    - A stronger depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for exploration
+    - Depth/Convergence reset on Numpad 1
+
+### Install NoMoreFlat mod for Assassin's Creed Valhalla
+- Launch the game once
+- Change in-game settings:
+    - Field of View `100%`
+    - FPS Limit `Off`
+    - Window Mode `Borderless`
+    - Aspect Ratio `16:9`
+    - Resolution `1920x1080`
+    - VSync `Off`
+    - Resolution Modifier `100%`
+    - HDR `Off`
+    - Depth of Field `Off`
+    - Motion Blur `Off`
+    - Upsample Type `Off`
+    - All others as desired
+- Exit the game and SteamVR
+- Download `acvalhalla-vr-openxr-v1.0.3.zip` or newer from Mutar's <a href="https://www.patreon.com/posts/139529414)" target="_blank" rel="noopener noreferrer">Patreon</a>
+- Extract the contents of the zip file to where your `ACValhalla.exe` game directory is located
+- Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ACValhallaIni.zip) to your game directory and overwrite
+- If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
+
+### Start Assassin's Creed Valhalla
+- If using WibbleWobble, get it running in the background before following these steps
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using WibbleWobble, you may need to manually `recenter` from the SteamVR Status window after starting the game
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+
+
 ## Starfield
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
