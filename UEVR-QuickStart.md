@@ -5,8 +5,8 @@
 - Download the nightly version of UEVR
     - <a href="https://github.com/praydog/UEVR-nightly/releases/latest" target="_blank" rel="noopener noreferrer">Latest version</a>
 - Extract the zip file to a new folder
-- On the `UEVRInjector.exe`
-    - Right Click -> Properties
+- Optional Step:
+    - On the `UEVRInjector.exe` Right Click -> Properties
     - Under the `Compatibility` tab, select `Run this program as an administrator`
     - Click `OK`
 
@@ -20,7 +20,7 @@
 - ***DO NOT RENAME THE UEVR PROFILE ZIP YOU DOWNLOAD*** or the settings will not import properly
 - Run `UEVRInjector.exe` and grant it admin privileges
 - The UEVR GUI will pop up as seen below
-- ![uevrimport](https://github.com/user-attachments/assets/9771e704-7ef3-4369-9735-0750311c31d1)
+- ![UEVRstart](https://github.com/user-attachments/assets/cae768bb-3526-4c33-87cf-9540f4dfdd1f)
 - Follow these steps to import a profile:
 1. If you previously used UEVR on your game (either for VR or with an old 3D profile): Click the `Open Global Dir` button and Windows Explorer will open to where UEVR stores profiles. Delete the folder that matches your game's executable name
 2. Click the `Import Config` button and select the UEVR profile zip file you downloaded. If you get a DLL Warning, select `Yes`
@@ -52,7 +52,7 @@
 - Start your Unreal Engine game and let it get to the Main Menu
 - Run `UEVRInjector.exe` and grant it admin privileges
 - The UEVR GUI will pop up as seen below:
-- ![uevrrun](https://github.com/user-attachments/assets/fb7ae8ff-09d0-44a9-ba6a-421a3afb7992)
+- ![uevrplay](https://github.com/user-attachments/assets/5c4661e8-0886-4469-8023-4bed53d39d25)
 - Follow these steps to play a game:
 1. Select the game from the drop-down menu
 2. Select `OpenVR` or `OpenXR` for the game (refer to blog post for which to use; OpenXR generally preferred)
