@@ -25,8 +25,10 @@
 
 
 ## Initial WibbleWobble Setup
-1. **Download and unzip the latest release:**
-    <a href="https://github.com/PHARTGAMES/WibbleWobbleCore/releases" target="_blank" rel="noopener noreferrer">Releases Here</a>
+1. **Download and unzip the latest beta:**
+   
+***
+
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Install Emitter Driver:**
