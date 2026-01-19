@@ -45,8 +45,8 @@
       - Set `Max Frame Rate` to match your target refresh rate
       - Set `Power Management Mode` to `Prefer Maximum Performance`
       - Set `Vertical Sync` to `Use the 3D application setting`
-    - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
     - Under `Set up stereoscopic 3D` tab, uncheck `Enable stereoscopic 3D` and click `Apply`
+    - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
     - Under `Change resolution` tab, ensure your monitor is set to a 3DVision compatible resolution & refresh rate (generally 120Hz or 100Hz)
 - Launch SteamVR
 - WibbleWobbleVR Settings
