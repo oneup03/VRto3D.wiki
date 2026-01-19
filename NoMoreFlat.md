@@ -76,10 +76,17 @@
     - Anti-Aliasing `Off`
     - Depth of Field `Off`
     - All others as desired
+- Change HUD Settings to hide icons that render at bad depth:
+![ACOHUD](https://github.com/user-attachments/assets/30798105-cc7d-44f9-87f7-f211da97a114)
 - Exit the game and SteamVR
 - Download `acodyssey-vr-openxr-v1.0.2.zip` or newer from Mutar's <a href="https://www.patreon.com/posts/142122847)" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Extract the contents of the zip file to where your `ACOdyssey.exe` game directory is located
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ACOdysseyIni.zip) to your game directory and overwrite
+- Download the <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/42?tab=files" target="_blank" rel="noopener noreferrer">Forger 2.10 Utility</a>, extract it to a new folder, run `Forger.exe`, select `Locate` and browse to your `Assassins Creed Odyssey\ACOdyssey.exe` game
+- Download the <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/285?tab=files" target="_blank" rel="noopener noreferrer">HUD Customizer</a> and extract the `HUDCustomizer.v1.forger2` file to your `Assassins Creed Odyssey\ForgerPatches` directory
+- In Forger, select `Rescan` and check the `HUD Icons` option
+![ACOForger](https://github.com/user-attachments/assets/fa4f07b9-d94e-40bc-979c-b2ddcea4ec5d)
+
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
 
 ### Start Assassin's Creed Odyssey
