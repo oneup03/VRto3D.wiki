@@ -58,8 +58,8 @@
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - A primary depth/convergence setting that works well for floating UI elements and closeups
-    - A stronger depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for exploration
+    - A primary stronger depth/convergence setting for gameplay
+    - A lower depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for cutscenes/dialogue
     - Depth/Convergence reset on Numpad 1
 
 ### Install NoMoreFlat mod for Assassin's Creed Odyssey
