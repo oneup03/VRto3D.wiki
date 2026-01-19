@@ -86,7 +86,6 @@
 - Download the <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/285?tab=files" target="_blank" rel="noopener noreferrer">HUD Customizer</a> and extract the `HUDCustomizer.v1.forger2` file to your `Assassins Creed Odyssey\ForgerPatches` directory
 - In Forger, select `Rescan` and check the `HUD Icons` option
 ![ACOForger](https://github.com/user-attachments/assets/fa4f07b9-d94e-40bc-979c-b2ddcea4ec5d)
-
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
 
 ### Start Assassin's Creed Odyssey
@@ -107,8 +106,8 @@
 - Close SteamVR if it is running
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
 - This game's profile sets:
-    - A primary depth/convergence setting that works well for floating UI elements and closeups
-    - A stronger depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for exploration
+    - A primary stronger depth/convergence setting for gameplay
+    - A lower depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for cutscenes/dialogue
     - Depth/Convergence reset on Numpad 1
 
 ### Install NoMoreFlat mod for Assassin's Creed Valhalla
@@ -125,9 +124,10 @@
     - Depth of Field `Off`
     - Motion Blur `Off`
     - Upsample Type `Off`
+    - Interface - HUD - Icons `Off`
     - All others as desired
 - Exit the game and SteamVR
-- Download `acvalhalla-vr-openxr-v1.0.3.zip` or newer from Mutar's <a href="https://www.patreon.com/posts/139529414)" target="_blank" rel="noopener noreferrer">Patreon</a>
+- Download `acvalhalla-vr-openxr-v1.0.4.zip` or newer from Mutar's <a href="https://www.patreon.com/posts/139529414)" target="_blank" rel="noopener noreferrer">Patreon</a>
 - Extract the contents of the zip file to where your `ACValhalla.exe` game directory is located
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ACValhallaIni.zip) to your game directory and overwrite
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
