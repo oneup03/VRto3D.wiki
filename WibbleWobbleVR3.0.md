@@ -7,7 +7,7 @@
 
 ## Switching From VRto3D (+WibbleWobbleReshade) to WibbleWobbleVR
 - You cannot run both of these virtual HMDs at the same time
-- If using WibbleWobbleReshade, rename `dxgi.dll` in your `Steam\steamapps\common\SteamVR\bin\win64` folder
+- If you used WibbleWobbleReshade, delete `dxgi.dll` in your `Steam\steamapps\common\SteamVR\bin\win64` folder
 - Open SteamVR prior to installing WibbleWobbleVR
 - On the SteamVR Status window, select `Hamburger Icon->Settings`
 - Go to the `Startup / Shutdown` tab
@@ -17,8 +17,9 @@
 
 
 ## Updating from older WibbleWobbleVR versions
-- Uninstall previous versions of WibbleWobbleVR by running `Uninstall.bat` in the `WibbleWobble\WibbleWobbleVR` folder or deleting the `WibbleWobbleVR` folder from your `Steam\steamapps\common\SteamVR\drivers` folder
-- Delete your WibbleWobble folder
+- Uninstall previous versions of WibbleWobbleVR by running `Uninstall.bat` (NOT as admin) in the `WibbleWobble\WibbleWobbleVR` folder or deleting the `WibbleWobbleVR` folder from your `Steam\steamapps\common\SteamVR\drivers` folder
+- Delete your main WibbleWobble folder
+- If you used WibbleWobbleReshade, delete `dxgi.dll` in your `Steam\steamapps\common\SteamVR\bin\win64` folder
 - Delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder to reset your settings
 - Remove any custom resolutions you may have created for WibbleWobble using CRU or Nvidia Control Panel
 - Disable StrobeLight app if you were using it - it's no longer needed for 3D LightBoost
@@ -26,7 +27,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
-[WibbleWobbleBeta3.zip](https://github.com/user-attachments/files/24422869/WibbleWobbleBeta3.zip)
+
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Install Emitter Driver:**
@@ -48,6 +49,9 @@
     - Under `Set up stereoscopic 3D` tab, uncheck `Enable stereoscopic 3D` and click `Apply`
     - Under `Set up G-Sync` tab, uncheck `Enable G-Sync` and click `Apply`
     - Under `Change resolution` tab, ensure your monitor is set to a 3DVision compatible resolution & refresh rate (generally 120Hz or 100Hz)
+- Open Windows Display Settings
+    - Set your 3D monitor as the primary display
+    - Set it to `Show only on #` (where # is your 3D monitor number) this helps with 3D stability
 - Launch SteamVR
 - WibbleWobbleVR Settings
     - Things will look wrong until you finish configuration and restart SteamVR/WibbleWobble
@@ -56,10 +60,6 @@
     - Press `Shift + HOME` to (un)focus WibbleWobble (necessary to see anything else on desktop)
     - Select `Client Config`
         - Set `Window Size X/Y` for your Fullscreen Desktop Resolution
-        - Set `Source Format` to `Side By Side Full`
-        - Set `Reprojection` to `Disabled`
-        - Set `DWM` to `Enabled`
-        - Set `Elevate Process Priority` to `Enabled`
         - DO NOT MODIFY Other Settings unless you are using something other than 3DVision
         - Click `Save` and `X` to close the window
     - Select `VR Config`
@@ -84,14 +84,16 @@
 
 
 ## Playing a Game
-1. **Install VRto3D profiles and game profiles**
-   - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+1. **Make your 3D monitor primary and disable all other monitors** this will help with 3D stability
+2. **Install VRto3D profiles and game profiles**
+   - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
    - Follow same instructions as VRto3D to install any game specific profiles you want to use
    - `Ctrl + F10` can be used to reload a game profile if one exists (useful when modifying hotkeys and depth/convergence/FoV)
 2. **Start the Game:**  
    Launch the game in VR mode
 3. **Confirm entering VR** (NOT ALL GAMES) If you see a black screen chances are the game is waiting for you to confirm that it should enter VR.
    - **SHIFT + HOME** will unfocus the WibbleWobble window allowing you to **ALT + TAB** to find the window for the game and click the required buttons.
+   - This is finicky so you may need to switch between a few different windows to get a different window in focus.
    - **SHIFT + HOME** again will re-focus the WibbleWobble window once you have confirmed entering VR mode.
    - Sometimes it's enough to just focus the game window with **ALT + TAB** and hit enter to confirm the option.
 4. **Configure or Play:**  
@@ -119,8 +121,5 @@
 - If you are getting too much wobbling, try the following:
     - Toggle VSync off or on in-game
     - Close all other applications
-    - Toggling GSync On/Off
-    - Toggling 3DVision On/Off
     - Or try rebooting
 - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
-- **To uninstall the driver completely, navigate to the WibbleWobbleVR folder and Run Uninstall.bat; you may need to run as administrator.**
