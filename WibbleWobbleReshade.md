@@ -1,5 +1,6 @@
 ﻿# YOU SHOULD USE WIBBLEWOBLEVR INSTEAD OF VRTO3D + WIBBLEWOBBLERESHADE FOR BETTER PERFORMANCE AND COMPATIBILITY
 ## [WibbleWobbleVR setup](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0)
+Only proceed if you need VRto3D pitch/yaw emulation
 
 ## Frame Sequential (WibbleWobbleReshade) Installation
 
@@ -53,7 +54,6 @@
             - Under the `Change Resolution` tab, set your target `Refresh Rate` and click `Apply`
             - Activate LightBoost in the monitor OSD
         - NVidia Custom Resolution:
-            - If your monitor has a WibbleWobble profile, you can match the settings from the images [here](https://github.com/oneup03/VRto3D/tree/main/wibblewobble_profiles)
             - Open the `Change Resolution` tab
             - Select `Customize`
             - Check `Enable resolutions not exposed by the display` and click `Create Custom Resolution`
