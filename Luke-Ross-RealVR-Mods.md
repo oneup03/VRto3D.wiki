@@ -11,7 +11,7 @@
 - HFOV/VFOV optimizations don't work with VRto3D
 - You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
-- ![dlssswap](https://github.com/user-attachments/assets/65baaa00-df7b-4d17-b782-8e5a780ae9c4)
+- ![dlssswap](https://github.com/user-attachments/assets/24bdf8ff-e75b-4e65-a4a9-568939cca19d)
 
 
 ### RealVR Installation
