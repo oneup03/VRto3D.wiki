@@ -15,7 +15,7 @@
 
 ### VRto3D Settings for Alan Wake 2
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A single depth/convergence setting that doesn't break the UI
     - Depth/Convergence reset on Numpad 1
@@ -56,7 +56,7 @@
 
 ### VRto3D Settings for Assassin's Creed Odyssey
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A primary stronger depth/convergence setting for gameplay
     - A lower depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for cutscenes/dialogue
@@ -104,7 +104,7 @@
 
 ### VRto3D Settings for Assassin's Creed Valhalla
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A primary stronger depth/convergence setting for gameplay
     - A lower depth/convergence setting that can be toggled with XInput Guide button or Numpad 3 for cutscenes/dialogue
@@ -150,7 +150,7 @@
 
 ### VRto3D Settings for Starfield
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A primary depth/convergence setting for first person gameplay that will also work for the closer third person camera
     - A lower depth setting when ADS using right click/left trigger

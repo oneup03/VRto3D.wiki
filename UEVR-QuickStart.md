@@ -13,7 +13,7 @@
 ## VRto3D Profile Installation
 - Close SteamVR if it is running
 - Download the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip)
-- Extract the contents of `vrto3d_profiles.zip` into your `Documents\My Games\vrto3d\` folder
+- Extract the contents of `vrto3d_profiles.zip` into your `Steam\config\vrto3d\` folder
 
 ## UEVR Profile Installation (once per game or as needed for updates)
 - Download the UEVR profile either from the blog post that contains these instructions or the one that matches your game's exe name from <a href="https://github.com/oneup03/VRto3D/tree/main/game_configs/uevr" target="_blank" rel="noopener noreferrer">here</a>

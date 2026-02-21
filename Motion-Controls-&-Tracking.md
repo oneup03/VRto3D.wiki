@@ -17,7 +17,7 @@ Just using the Vive Tracker for head tracking works great in flying/driving game
 
 ## VRto3D Steps
 - Get [VRto3D setup for your display](https://oneup03.github.io/VRto3D/#base-installation) if it's not already set
-- Change these parameters in `Documents\My Games\vrto3d\default_config.json`
+- Change these parameters in `Steam\config\vrto3d\default_config.json`
 ```
     "fov": 90.0,
     "depth": 0.065,
@@ -102,10 +102,10 @@ Add a following line:
 ## Cheap Alternatives
 - VRto3D Pitch & Yaw emulation
     - Allows you to move the HMD camera, but doesn't give you 6DoF tracking or motion controls
-    - Set `pitch_enable` and `yaw_enable` to `true` in `Documents\My Games\vrto3d\default_config.json`
+    - Set `pitch_enable` and `yaw_enable` to `true` in `Steam\config\vrto3d\default_config.json`
 - Open Track 
     - 3DoF head tracking can work well with the OpenTrack support built into VRto3D. You can utilize Cameras, small IMUs, a smartphone, etc.
-    - Set `use_open_track` to `true` and modify `open_track_port` if necessary in `Documents\My Games\vrto3d\default_config.json`
+    - Set `use_open_track` to `true` and modify `open_track_port` if necessary in `Steam\config\vrto3d\default_config.json`
     - Available <a href="https://github.com/opentrack/opentrack" target="_blank" rel="noopener noreferrer">here</a>
 - Driver4VR
     - A comprehensive paid solution that supports a wide variety of hardware including PS Move controllers, Kinect, webcams, JoyCons, Wiimotes, and more for motion controls

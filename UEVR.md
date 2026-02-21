@@ -55,7 +55,7 @@
 ### VRto3D Profiles
 - A limited number of profiles are available on the Github repo. If you would like to contribute one, reach out!
 - Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#user-presets)
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - Profiles load automatically when UEVR injects
 - A loud beep indicates a profile was successfully loaded
 

@@ -30,7 +30,7 @@
 
 ### VRto3D Settings for Dragon's Dogma 2
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A default depth/convergence setting
     - Depth/Convergence reset on Numpad 1
@@ -76,7 +76,7 @@
 
 ### VRto3D Settings for Ghosts 'n Goblins
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A default depth/convergence setting
     - Clicking Right Stick will disable/enable pitch&yaw emulation and reset the camera
@@ -108,7 +108,7 @@
 
 ### VRto3D Settings for Kunitsu-Gami
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A depth/convergence setting for menus/cutscenes
     - Clicking the Guide button or Numpad 2 will toggle to/from a higher depth/convergence preset for gameplay
@@ -158,7 +158,7 @@
 
 ### VRto3D Settings for MHRise
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset toggle for menus/NPCs when you press the guide button
     - Depth reset on Numpad 1
@@ -212,7 +212,7 @@
 
 ### VRto3D Settings for RE4
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A higher depth preset toggle when you press the guide button or Numpad 2
     - A lower depth preset when you hold Left Trigger or Right Mouse Button
@@ -261,7 +261,7 @@
 
 ### VRto3D Settings for RE8
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A higher depth preset toggle when you press the guide button or Numpad 2
     - A lower depth preset when you hold Left Trigger or Right Mouse Button
@@ -270,7 +270,7 @@
 ### REFramework Installation for RE8
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil8.zip) to your `Resident Evil Village BIOHAZARD VILLAGE` folder
 - Choose between running the game in 1st person or 3rd person
-    - For 3rd person, copy the `reframework` folder from the `3rdPerson` folder to your `Resident Evil Village BIOHAZARD VILLAGE` folder and overwrite. Also copy the `re8.exe_config.json` to `Documents\My Games\vrto3d\` and overwrite
+    - For 3rd person, copy the `reframework` folder from the `3rdPerson` folder to your `Resident Evil Village BIOHAZARD VILLAGE` folder and overwrite. Also copy the `re8.exe_config.json` to `Steam\config\vrto3d\` and overwrite
 - Run the game and REFramework should initialize and load up SteamVR
 - Change in-game settings:
     - Camera:

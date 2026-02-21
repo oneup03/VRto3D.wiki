@@ -22,11 +22,11 @@
 
 2. Start SteamVR once to register VRto3D as a virtual HMD and then close it
 
-3. Go to `Documents\My Games\vrto3d` and edit the config:
+3. Go to `Steam\config\vrto3d` and edit the config:
 
     - Adjust the `render_height` and `render_width` to your desired render resolution
-    - Set `window_height` and `window_width` to 2x your render resolution
-        - A 16:9 resolution is recommended as that is what VRto3D profiles target
+    - Set `display_index` to the monitor that will show VRto3D (`0` = current primary, `1` = DISPLAY1, `2` = DISPLAY2, etc.)
+    - Set that monitor's desktop resolution as needed for your target format
     - Set `vd_fsbs_hack` to `true` to make Full-SbS work with Virtual Desktop
 
 4. Set SteamVR as your ***OpenXR runtime***:
@@ -75,7 +75,7 @@
     - Should match VRto3D’s config.
     - OpenVR: Resolution can't be changed in UEVR.
     - OpenXR: Resolution can be changed.
-    - No need to go beyond 3840x1080 (1920x1080 per eye), since Quest 3’s native resolution is ~2064x2208 per eye and you’re only using part of the display (it's a floating window, not full FOV).
+    - No need to go beyond 1920x1080 per eye, since Quest 3’s native resolution is ~2064x2208 per eye and you’re only using part of the display (it's a floating window, not full FOV).
 
 ## 📈 Using Lossless Scaling (Frame Generation & Upscaling)
 - Works great for both frame generation and upscaling.

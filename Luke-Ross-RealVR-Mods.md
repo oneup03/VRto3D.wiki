@@ -53,7 +53,7 @@
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset is active when holding the left trigger or right mouse button
     - Depth reset on Numpad 1
@@ -97,7 +97,7 @@
 
 ### VRto3D Settings for Death Stranding Directors Cut
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A Regular depth & convergence
     - A lower depth preset toggle when you press the guide button or Numpad 2
@@ -141,7 +141,7 @@
 
 ### VRto3D Settings for Doom: The Dark Ages
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - Depth/Convergence/FoV
     - Depth reset on Numpad 1
@@ -201,7 +201,7 @@
 
 ### VRto3D Settings for Elden Ring
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button or Numpad 2 will toggle between a lower and higher depth preset
     - Depth reset on Numpad 1
@@ -258,7 +258,7 @@
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button or Numpad 2 will toggle between a lower and higher depth preset
     - Depth reset on Numpad 1
@@ -306,7 +306,7 @@
 
 ### VRto3D Settings for Horizon Zero Dawn
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A medium depth preset is active when holding the left trigger or right mouse button
     - A lower depth preset toggle when you press the guide button or Numpad 2
@@ -354,7 +354,7 @@
 
 ### VRto3D Settings for Indiana
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - Depth/Convergence/FoV
     - Depth reset on Numpad 1
@@ -416,7 +416,7 @@
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - Clicking the Guide button or Numpad 2 will toggle between a lower and higher depth preset
     - Depth reset on Numpad 1
@@ -462,7 +462,7 @@
 
 ### VRto3D Settings for Star Wars Outlaws
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A static medium depth preset that is good for most gameplay
     - A lower depth preset toggle when you press the guide button or Numpad 2 for some cutscenes and computer hacking
@@ -516,7 +516,7 @@
 
 ### VRto3D Settings for The Last of Us Part I
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A static medium depth preset that is good for most gameplay
     - A lower depth preset toggle when you press the guide button or Numpad 2
@@ -564,7 +564,7 @@
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running
-- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Documents\My Games\vrto3d\` folder
+- Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - This game's profile sets:
     - A lower depth preset is active when holding the left trigger or right mouse button
     - A lower depth preset toggle when you press the guide button or Numpad 2
