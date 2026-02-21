@@ -63,11 +63,10 @@
 - Exit the game and SteamVR
 
 ### Start Dragon's Dogma 2
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Ghosts 'n Goblins
@@ -94,11 +93,10 @@
 - Exit the game and SteamVR
 
 ### Start Ghosts 'n Goblins
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Kunitsu-Gami
@@ -139,11 +137,10 @@
 - Exit the game and SteamVR
 
 ### Start Kunitsu-Gami
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Monster Hunter Rise
@@ -183,11 +180,10 @@
 - Close out of the game and SteamVR
 
 ### Start Monster Hunter Rise
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Resident Evil 4 REmake
@@ -243,11 +239,10 @@
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ResidentEvil4Ini.zip) to your `RESIDENT EVIL 4  BIOHAZARD RE4` folder
 
 ### Start RE4
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Resident Evil 8 Village
@@ -290,8 +285,7 @@
 - Close out of the game and SteamVR
 
 ### Start RE8
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.

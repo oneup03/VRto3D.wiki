@@ -1,6 +1,6 @@
 ## 3DVision Installation (only if you need this output format)
 
-- These instructions are only kept here to be complete. You should be using Frame Sequential through WibbleWobble instead of this
+- These instructions are only kept here to be complete. You should be using Frame Sequential through [WibbleWobbleVR](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0) instead of this
 - VRto3D 3.0.1 is still compatible with this output method, but newer versions are not
 - This will be the worst experience due to the finicky nature of 3DVision drivers
 - Only Driver v425.31 or 452.06 may work, so only RTX20 series or older

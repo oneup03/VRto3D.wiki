@@ -48,7 +48,6 @@
 - Exit the game
 
 ## Playing a Game
-- If using WibbleWobble, get it running in the background before following these steps
 - Start your Unreal Engine game and let it get to the Main Menu
 - Run `UEVRInjector.exe` and grant it admin privileges
 - The UEVR GUI will pop up as seen below:
@@ -58,9 +57,9 @@
 2. Select `OpenVR` or `OpenXR` for the game (refer to blog post for which to use; OpenXR generally preferred)
 3. Select `Inject`
 - SteamVR should start and you should hear an audible beep to indicate the VRto3D profile was loaded
-- If you are using WibbleWobbleVR, once per game [Disable Async Reprojection](https://oneup03.github.io/VRto3D/wiki/Disable-Async-Reprojection)
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- If you are using WibbleWobbleVR, you may want to disable Asynchronous Reprojection by opening settings with `Shift + End`, clicking `VR Config`, and then unchecking `Async Reprojection`
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 ## Creating your own profiles (optional)
 - This is not needed if you are using one of the provided VRto3D + UEVR profiles

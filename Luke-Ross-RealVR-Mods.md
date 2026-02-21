@@ -5,10 +5,11 @@
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - RealVR sometimes forces a 1:1 aspect ratio in the 2D game window. In some games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D regardless of the game window's aspect ratio
     - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
-- Convergence adjustments do not work dynamically with RealVR mods, so if you use `Ctrl + F5/F6` you will have to Stop/Start VR in the RealVR menu to apply the changes
+    - WWVR aspect ratio is automatic, and you can adjust FoV in the VR Config settings
+- Convergence/Focal Length adjustments do not work dynamically with RealVR mods, so if you use `Ctrl + F5/F6` you will have to Stop/Start VR in the RealVR menu to apply the changes
 - It is recommended to set games to run in windowed mode. However, some games will need to run in borderless mode to have the correct resolution
 - These instructions are only for RealVR `v22.0.0` or newer. For older RealVR mods, [check here](https://oneup03.github.io/VRto3D/wiki/Legacy-RealVR-Mods)
-- HFOV/VFOV optimizations don't work with VRto3D
+- HFOV/VFOV optimizations don't work with VRto3D/WWVR
 - You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 - ![dlssswap](https://github.com/user-attachments/assets/24bdf8ff-e75b-4e65-a4a9-568939cca19d)
@@ -35,7 +36,7 @@
     - Change `Target Aspect Ratio` to `16:9` if it is available
     - Choose Render Mode:
         - `AER v2` will provide the best experience and no artifacts, but requires the most GPU/CPU power
-        - `Legacy AER` also has no artifacts but should only be used for WibbleWobble or SR displays as it limits the frame rate to your monitor's refresh rate
+        - `Legacy AER` also has no artifacts but should only be used for WibbleWobbleVR or SR displays as it limits the frame rate to your monitor's refresh rate
         - `1/2 Rate` render mode uses frame generation, which may result in blocky tearing artifacts when viewing fast moving objects like this below example
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
@@ -50,6 +51,7 @@
 ## Cyberpunk 2077
 
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
+- You will have to find the RealVR v26.3.0 mod, as it's the last one to support this game
 
 ### VRto3D Settings for Cyberpunk
 - Close SteamVR if it is running
@@ -70,24 +72,23 @@
     - Video: VSync to `Off`
     - Graphics: Resolution Scaling `DLSS Super Resolution`
     - Graphics: DLSS Super Resolution Preset `Transformer Model`
-    - Graphics: DLSS Super Resolution `Performance` or higher
+    - Graphics: DLSS Super Resolution to hit hit 60fps per-eye performance
     - Graphics: DLSS Ray Reconstruction `Off`
     - Graphics: Disable `Film Grain, Chromatic Aberration, Depth of Field, Lens Flare, Motion Blur`
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game and SteamVR
 
 ### Start Cyberpunk
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Death Stranding Directors Cut
@@ -115,24 +116,23 @@
     - Choose your render resolution
     - Vsync to `Off`
     - Maximum Frame Rate to `120`
-    - DLSS to `Performance` or `Quality`
+    - DLSS to hit 60fps per-eye performance
     - Depth of Field to `Off`
     - Motion Blur to `Off`
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Death Stranding Directors Cut
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - Some occlusion culling may cause objects in background to flicker
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Doom: The Dark Ages
@@ -167,7 +167,7 @@
         - Set `Depth of Field` to `Off`
         - Set `Film Grain` to `0`
         - Set `Upscaler` to `DLSS`
-        - Set `DLSS Super Resolution` between `Performance` and `DLAA`
+        - Set `DLSS Super Resolution` to hit 60fps per-eye performance
         - Set `DLSS Frame Generation` to `Off`
         - Set `Enable HDR` to `Off`
         - Set `Motion Blur` to `Off`
@@ -181,17 +181,16 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Doom: The Dark Ages
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Elden Ring
@@ -227,7 +226,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Have to click the top button on the Quick Menu to get to main settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
@@ -240,13 +239,12 @@
 - Elden Mod Loader is also compatible if you want to add in more mods
 
 ### Start Elden Ring
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 - The ERSS-FG mod will still launch with the game, but you can't use the GUI while RealVR is also loaded
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Ghost of Tsushima
@@ -274,7 +272,7 @@
     - Display: VSync `Off`
     - Display: HDR `Off`
     - Display: Upscale Method `DLSS`
-    - Display: Upscale Quality `Performance` or higher
+    - Display: Upscale Quality to hit 60fps per-eye performance
     - Display: Dynamic Resolution Scaling `Off`
     - Display: Frame Generation `Off`
     - Display: Optionally change monitor for multi-display use
@@ -287,17 +285,16 @@
         - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
-        - Change to `Legacy AER = 6` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER = 6` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate = 1` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - If the game suddenly looks very aliased, close it and SteamVR and try running the game again
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Horizon Zero Dawn
@@ -333,19 +330,18 @@
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Horizon Zero Dawn
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
 - Ghosting between the two eyes is normal in this game and hasn't been fixed by RealVR
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Indiana Jones and the Great Circle
@@ -394,17 +390,16 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Indiana
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Spider-Man
@@ -432,7 +427,7 @@
     - Display: Optionally change monitor for multi-display use
     - Display: Set Frame Generation to `Off`
     - Display: Set Upscale Method to `DLSS` or Anti-Aliasing to `DLAA`
-    - Display: Set Upscale Quality to `Performance` or higher
+    - Display: Set Upscale Quality to hit 60fps per-eye performance
     - Display: Set Dynamic Resolution Scaling to `Off`
     - Graphics: `Motion Blur Strength, Field of View, Film Grain Strength` to `0`
     - Graphics: `Depth of Field, Chromatic Aberration, Vignette` to `Off`
@@ -443,15 +438,14 @@
         - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
-        - Change to `Legacy AER = 6` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER = 6` for WibbleWobbleVR or SR displays for a lower frame rate cap
 - Exit the game and SteamVR
 
 ### Start Spider-Man
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Star Wars Outlaws
@@ -494,17 +488,16 @@
         - Nvidia RTX Direct Lighting `Off`
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Star Wars Outlaws
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
 - Click the `You are using an old graphics driver with known issues, please update now` warning to dismiss it if you encounter it. This warning is not really accurate, as currently Nvidia driver 566.36 is more stable for this game than newer drivers
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## The Last of Us Part I
@@ -538,23 +531,22 @@
         - Framerate Cap `Unlocked`
         - Frame Generation `Off`
         - Scaling Mode `Nvidia DLSS`
-        - `Quality` as desired to hit 120fps
+        - `Quality` as desired to hit 60fps per-eye performance
         - Field of View, Motion Blur, Chromatic Aberration, Film Grain, Lens Dirt `0`
     - Graphics
         - Image Based Lighting, Depth of Field, Motion Blur `Off`
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Ensure `HUD Offset Y` is set to `0.35` in the TLOU1 tab
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start The Last of Us Part I
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
 
 
 ## Uncharted Legacy of Thieves
@@ -580,20 +572,19 @@
     - Display: `Monitor` to be your second monitor if using multiple displays
     - Display: Resolution to your desired render resolution. May need to adjust the PPD in RealVR menu as well
     - Display: Aspect Ratio to `16:9`
-    - Display: DLSS to `Performance` or higher
+    - Display: DLSS as desired to hit 60fps per-eye performance
     - Display: Motion Blur Intensity to `0`
     - Display: Other settings should have been disabled by RealVR already
     - Advanced Graphics can be modified as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobble or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Uncharted
-- If using WibbleWobble, get it running in the background before following these steps
-- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D failed to load the settings profile
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
-- If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
+- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
