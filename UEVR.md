@@ -10,7 +10,7 @@
 - Controls not working is likely due to either the 2D Game window not being in focus, or the in-game UEVR menu needs to be dismissed with `INSERT`
 - The order that you launch SteamVR, Game, UEVR doesn't matter. UEVR will auto-launch SteamVR if it's not open when you Inject
 - If you are running in a half-SbS or half-TaB format, you can boost your performance by setting VRto3D's `render_width & render_height` to match the half resolution
-- New DLSS Transformer Model looks good and generally works with UEVR. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- New DLSS Transformer Model looks good and generally works with UEVR. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
  
 
 ### UEVR Video Guide

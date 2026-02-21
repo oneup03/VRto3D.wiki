@@ -10,7 +10,7 @@
 - These instructions are only for RealVR `v22.0.0` or newer. For older RealVR mods, [check here](https://oneup03.github.io/VRto3D/wiki/Legacy-RealVR-Mods)
 - HFOV/VFOV optimizations don't work with VRto3D
 - You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 - ![dlssswap](https://github.com/user-attachments/assets/65baaa00-df7b-4d17-b782-8e5a780ae9c4)
 
 
@@ -93,7 +93,7 @@
 ## Death Stranding Directors Cut
 
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 
 ### VRto3D Settings for Death Stranding Directors Cut
 - Close SteamVR if it is running
@@ -254,7 +254,7 @@
 - Turn OFF HDR in Windows
 - Steam overlay may conflict with RealVR and crash this game
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 
 ### VRto3D Settings for Ghost of Tsushima
 - Close SteamVR if it is running
@@ -412,7 +412,7 @@
 - Steam overlay may crash this game if you open the RealVR menu with it enabled
 - RealVR doesn't like aspect ratios other than 1:1 in this game. If you can't get RealVR to start rendering, try purging your Spider-Man settings from [these locations](https://www.pcgamingwiki.com/wiki/Marvel%27s_Spider-Man_Remastered#Configuration_file.28s.29_location)
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 
 ### VRto3D Settings for Spider-Man
 - Close SteamVR if it is running
@@ -457,7 +457,7 @@
 ## Star Wars Outlaws
 
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 - Game Window doesn't do a good job of capturing the mouse, so mouse controls may prove finnicky
 
 ### VRto3D Settings for Star Wars Outlaws
@@ -510,7 +510,7 @@
 ## The Last of Us Part I
 
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 - Game has stability issues. May need to lower settings to avoid crashes. You can select `No` if it asks about safe mode
 - Main menu UI will be cutoff on the bottom, but in-game is correct
 
@@ -560,7 +560,7 @@
 ## Uncharted Legacy of Thieves
 
 - TURN ON `Hardware Accelerated GPU Scheduling` <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 
 ### VRto3D Settings for Uncharted
 - Close SteamVR if it is running

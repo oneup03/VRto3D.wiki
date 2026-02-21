@@ -146,7 +146,7 @@
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
 - Aiming cursor is aligned to your dominant eye, but the other eye will be off
 - Some scopes may be misaligned
-- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4 Transformer model `v310.x` and set Preset `J or K`
+- Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 
 ### VRto3D Settings for Starfield
 - Close SteamVR if it is running
