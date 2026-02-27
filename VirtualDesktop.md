@@ -25,7 +25,7 @@
 3. Go to `Steam\config\vrto3d` and edit the config:
 
     - Adjust the `render_height` and `render_width` to your desired render resolution
-    - Set `display_index` to the monitor that will show VRto3D (`0` = current primary, `1` = DISPLAY1, `2` = DISPLAY2, etc.)
+    - Set `display_index` to the display that will show VRto3D (`0` = current primary, `1` = first enumerated monitor, `2` = second, etc.)
     - Set that monitor's desktop resolution as needed for your target format
     - Set `vd_fsbs_hack` to `true` to make Full-SbS work with Virtual Desktop
 
