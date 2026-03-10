@@ -39,33 +39,32 @@
 
 2. Extract the contents of the downloaded `.zip` file into the same folder where your `Cemu.exe` is stored.
    There should now be **at least** .dll, .json and multiple .bat files in the same folder as your `Cemu.exe`.
-
-3. Install a <a href="https://chriztr.github.io/cemu_shader_and_pipeline_caches/" target="_blank" rel="noopener noreferrer">Shader Cache</a>
    
-4. Open Cemu normally through the `Cemu.exe` (not the .bat file!).
+3. Open Cemu normally through the `Cemu.exe` (not the .bat file!).
     - Cemu's window title should state Cemu 2.6 or newer. Any older version isn't supported.
     - The game should say V208 inside the update column in Cemu's game list. Otherwise it's outdated/not updated, and won't work.
     - Under `Debug`, disable `Accurate Barriers (Vulkan)` for more performance.
     - Go to `Options`->`General Settings`, and then under the `Graphics` tab make sure that you're using Vulkan, that the right GPU is selected and that VSync is turned off.
+    - Install a <a href="https://chriztr.github.io/cemu_shader_and_pipeline_caches/" target="_blank" rel="noopener noreferrer">Shader Cache</a>
     
     If all that is true, continue to the next step by closing the settings window and then Cemu entirely. Otherwise, fix those issues before continuing.
 
-5. Double-click on `BetterVR LAUNCH CEMU IN VR.bat` to start Cemu. This'll install the graphic pack automatically to the right folder.
+4. Double-click on `BetterVR LAUNCH CEMU IN VR.bat` to start Cemu. This'll install the graphic pack automatically to the right folder.
 
-6. Go to `Options`-> `Graphic packs`-> `The Legend of Zelda: Breath of the Wild` and make sure that the graphic pack named `BetterVR` is enabled.
+5. Go to `Options`-> `Graphic packs`-> `The Legend of Zelda: Breath of the Wild` and make sure that the graphic pack named `BetterVR` is enabled.
    **You'll also want to enable the FPS++ graphic pack under the Mods category, or else the game will crash!**  
    **While you're inside the graphic packs menu, make sure that you've clicked on the Download Community Graphic Packs button to update your graphic packs!**  
    **You can't change the BetterVR options while you're in-game.**  
    - Ensure `Input` is set to `Standard Controls` for Gyro to work
 
-7. For an enjoyable experience you should change some other graphic packs in this same window too:
+6. For an enjoyable experience you should change some other graphic packs in this same window too:
    - `Graphics` graphic pack: Use any (non-ultrawide!) resolution of 1440p (2k) or higher for clarity. Also change anti-aliasing to Nvidia FXAA.
       **Make sure that you don't use a resolution under 1280x720, or else the game will never show up!**
    - `FPS++` graphic pack: Change the FPS limit to at least 120FPS or 144FPS. The OpenXR headset will dictate the framerate anyway.
    - `Enhancements`: graphic pack: Change anisotropic filtering to 16x and use your preferred preset.
    - Any other settings like shadows, draw distance etc. You can always play around with this to see what the performance hit is.  
 
-8. Close the settings and start the game like normal from Cemu's game list. If installed correctly it should now startup VRto3D or WibbleWobbleVR!
+7. Close the settings and start the game like normal from Cemu's game list. If installed correctly it should now startup VRto3D or WibbleWobbleVR!
 
 From now on you can play the game in 3D by just starting the `BetterVR LAUNCH CEMU IN VR.bat` file.  
 If you want to undo the installation (temporarily) to play the game without 3D, use the `BetterVR UNINSTALL.bat` file.  
