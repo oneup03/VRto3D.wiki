@@ -4,7 +4,7 @@
 - These instructions cover 3DVision Hardware setup, but will hopefully be useful for others as well
 - Visit the <a href="https://discord.gg/gGUufTdpgG" target="_blank" rel="noopener noreferrer">WibbleWobble Discord</a> for help and support
 
-***Video Guide***
+***Video Guide:***
 
 
 <a href="https://youtu.be/p07ANg0cwzc" target="_blank" rel="noopener noreferrer">
