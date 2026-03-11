@@ -4,6 +4,11 @@
 - These instructions cover 3DVision Hardware setup, but will hopefully be useful for others as well
 - Visit the <a href="https://discord.gg/gGUufTdpgG" target="_blank" rel="noopener noreferrer">WibbleWobble Discord</a> for help and support
 
+***Video Guide***
+<a href="https://youtu.be/p07ANg0cwzc" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.youtube.com/vi/p07ANg0cwzc/hqdefault.jpg" alt="Video guide available here">
+</a>
+
 
 ## Switching From VRto3D (+WibbleWobbleReshade) to WibbleWobbleVR
 - You cannot run both of these virtual HMDs at the same time
