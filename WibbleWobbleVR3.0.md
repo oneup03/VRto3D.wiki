@@ -6,6 +6,7 @@
 
 ***Video Guide***
 
+
 <a href="https://youtu.be/p07ANg0cwzc" target="_blank" rel="noopener noreferrer">
   <img src="https://img.youtube.com/vi/p07ANg0cwzc/hqdefault.jpg" alt="Video guide available here">
 </a>
