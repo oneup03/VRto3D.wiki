@@ -16,8 +16,8 @@
 
 
 ### RealVR Installation
-- Sign up for Luke Ross' <a href="https://www.patreon.com/realvr/posts" target="_blank" rel="noopener noreferrer">Patreon</a>
-- Download the latest RealVR release
+- Optionally sign up for Luke Ross' <a href="https://www.patreon.com/realvr/posts" target="_blank" rel="noopener noreferrer">Patreon</a> for early access to the latest releases
+- Or just download the latest RealVR free release from the bottom of <a href="https://www.patreon.com/posts/how-to-setup-r-e-152405468" target="_blank" rel="noopener noreferrer">This Post</a>
 - Extract the files next to your game's exe and overwrite any existing files
 - Run `RealConfig.bat`
     - If coming from a VR setup, select the Delete option when prompted
