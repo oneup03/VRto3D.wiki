@@ -10,7 +10,8 @@
 
 * A gaming PC with a CPU that is good at single-threaded workloads (a recent Intel i5 or Ryzen 5 are recommended at least)! The GPU matters a bit, but the CPU is the bottleneck here.
 
-* [VRto3D](https://oneup03.github.io/VRto3D/#base-installation) for 3D displays or [WibbleWobbleVR](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0) for 3DVision/FrameSequential setup
+* [VRto3D](https://oneup03.github.io/VRto3D/#base-installation) for 3D displays or [WibbleWobbleVR](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0) for 3DVision/FrameSequential setup.
+_**For WWVR, you MUST start it BEFORE Cemu**_
 
 * A legal copy of B0TW for the Wii U.
 
