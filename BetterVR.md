@@ -46,6 +46,7 @@ _**For WWVR, you MUST start it BEFORE Cemu**_
     - The game should say V208 inside the update column in Cemu's game list. Otherwise it's outdated/not updated, and won't work.
     - Under `Debug`, disable `Accurate Barriers (Vulkan)` for more performance.
     - Go to `Options`->`General Settings`, and then under the `Graphics` tab make sure that you're using Vulkan, that the right GPU is selected and that VSync is turned off.
+    - Go to `Options`->`Input Settings` and configure controls with `Emulated Controller` set to `Wii U GamePad`. The in-game mod menu won't work otherwise
     - Install a <a href="https://chriztr.github.io/cemu_shader_and_pipeline_caches/" target="_blank" rel="noopener noreferrer">Shader Cache</a>
     
     If all that is true, continue to the next step by closing the settings window and then Cemu entirely. Otherwise, fix those issues before continuing.
