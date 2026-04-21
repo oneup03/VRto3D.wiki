@@ -28,13 +28,15 @@
 - Delete your main WibbleWobble folder
 - If you used WibbleWobbleReshade, delete `dxgi.dll` in your `Steam\steamapps\common\SteamVR\bin\win64` folder
 - Delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder to reset your settings
+- If using surround, you may still need to keep your manual Lightboost overrides (skip below)
 - Remove any custom resolutions you may have created for WibbleWobble using CRU or Nvidia Control Panel
 - Disable StrobeLight app if you were using it - it's no longer needed for 3D LightBoost
 
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
-[WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
+- [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
+- Old Version if you run into issues: [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Install Emitter Driver:**
