@@ -130,3 +130,31 @@
     - Close all other applications
     - Or try rebooting
 - If WibbleWobble settings are really messed up, delete your `%APPDATA%\..\LocalLow\PHARTGAMES\WibbleWobble` folder
+
+
+## Changelog
+
+### Beta 6
+- Add `Ctrl + F7` hotkey to save a game profile
+- Fix Extended Monitors (Surround requires manual custom 3D resolutions before using WibbleWobble)
+- Improve/Reduce flickering/wobbling via adding Nvidia Reflex sync, code cleanup, and increased priority
+- Move Eye Swap option under Emitter settings and remove `Ctrl + ,` hotkey
+- Create Log file under `Steam/logs/wibblewobble.txt`
+- Add support for Midlife Crisis' UE3D
+- Fix display resets while editing settings
+- Fix 3D not disabling when exiting WibbleWobbleReshade
+- Force OpenXR runtime to SteamVR
+- Fix WibbleWobble GUI overriding vrto3d profile loaded settings
+
+### Beta 4
+- Change Focus hotkey to `Shift + Home` to be more international keyboard friendly
+- Automatically set SteamVR chaperone boundary and other settings to skip the VR setup
+- Automatically load VRto3D IPD/Focal Length/FoV settings and user hotkeys to jump to other settings
+- Add `Ctrl + F10` hotkey to reload a game profile
+- Implement Native 3DVision support without GPU drivers
+- Fix Nvidia emitter wakeup
+- Add option to automatically load official monitor & emitter timings
+- Fix Full vs Half aspect ratio
+- Render full resolution per-eye in VR
+- Add VR option to disable Async Reprojection
+- Add RealVR link to allow normal controls
