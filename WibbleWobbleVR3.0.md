@@ -147,6 +147,7 @@
 - Fix 3D not disabling when exiting WibbleWobbleReshade
 - Force OpenXR runtime to SteamVR
 - Fix WibbleWobble GUI overriding vrto3d profile loaded settings
+- Removed Client Settings: Frame Rate Limit HZ, DWM Flush, Beam Race Sync, Beam Race Scanline Count, Elevate Process Priority. These could adversely affect flickering
 
 ### Beta 4
 - Change Focus hotkey to `Shift + Home` to be more international keyboard friendly
