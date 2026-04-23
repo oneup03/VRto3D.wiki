@@ -98,6 +98,7 @@
    - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
    - Follow same instructions as VRto3D to install any game specific profiles you want to use
    - `Ctrl + F10` can be used to reload a game profile if one exists (useful when modifying hotkeys and depth/convergence/FoV)
+   - `Ctrl + F7` can be used to create/save a profile for the current game into your `Steam\config\vrto3d\` folder
 2. **Start the Game:**  
    Launch the game in VR mode
 3. **Confirm entering VR** (NOT ALL GAMES) If you see a black screen chances are the game is waiting for you to confirm that it should enter VR.
