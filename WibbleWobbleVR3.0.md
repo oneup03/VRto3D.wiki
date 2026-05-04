@@ -35,8 +35,9 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta7.zip](https://github.com/user-attachments/files/27330423/WibbleWobbleBeta7.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
-- Old Version if you run into issues: [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
+- [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
 2. **Register WibbleWobble:**  
    In Windows Explorer, right-click `WibbleWobbleClient/Register.bat` and select **Run as administrator**.
 3. **Install Emitter Driver:**
@@ -136,6 +137,11 @@
 
 
 ## Changelog
+
+### Beta 7
+- Add external input for WibbleWobbleClient
+- Cleanup internal IPC
+- Re-add DWM Flush option, but it's not recommended
 
 ### Beta 6
 - Add `Ctrl + F7` hotkey to save a game profile
