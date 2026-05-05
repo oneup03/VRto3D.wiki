@@ -45,11 +45,11 @@
    Run the Nvidia installer  `WibbleWobble\WibbleWobbleClient\3dvisioncontrollerdriver.exe`
 4. **Disable Desktop Scaling:**
    Disable desktop scaling in Windows settings. WibbleWobble and some games are not DPI aware, and scaling can cause window size issues. (For example, Assetto Corsa.)
+5. Open Steam and install SteamVR if not already installed.
+6. Navigate to where you extracted WibbleWobble, open the WibbleWobbleVR folder, and copy this 2nd `WibbleWobbleVR` folder to your `Steam\steamapps\common\SteamVR\drivers` folder.
 
 
 ## SteamVR Setup
-- Open Steam and install SteamVR if not already installed.
-- Navigate to where you extracted WibbleWobble, open the WibbleWobbleVR folder, and copy this 2nd `WibbleWobbleVR` folder to your `Steam\steamapps\common\SteamVR\drivers` folder.
 - Open Nvidia Control Panel 
     - Under `Manage 3D Settings` tab, set Global settings:
       - Set `Low Latency Mode` to `Ultra`
@@ -72,7 +72,7 @@
         - Set `Window Size X/Y` for your Fullscreen Desktop Resolution
         - DO NOT MODIFY Other Settings unless you are using something other than 3DVision
         - Click `Save` and `X` to close the window
-    - Select `VR Config`
+    - Select `VR Config` (Skip for VRto3D Integration)
         - Set `Resolution X` to your desired horizontal render resolution (1920 recommended)
         - Set `Resolution Y` to your desired vertical render resolution (1080 recommended)
         - Set `FoV Horizontal` to your desired FoV (90.0 recommended)
