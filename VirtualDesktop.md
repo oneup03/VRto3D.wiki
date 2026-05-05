@@ -20,21 +20,17 @@
     - Virtual Desktop Streamer (Windows PC)
     - Virtual Desktop App (on your Quest 3)
 
-2. Start SteamVR once to register VRto3D as a virtual HMD and then close it
+2. Start SteamVR once to register VRto3D as a virtual HMD
 
-3. Go to `Steam\config\vrto3d` and edit the config:
+3. Open the VRto3D OSD with `Ctrl + Home` and on the `System` tab:
 
-    - Adjust the `render_height` and `render_width` to your desired render resolution
-    - Set `display_index` to the display that will show VRto3D (`0` = current primary, `1` = first enumerated monitor, `2` = second, etc.)
+    - Set `Output Mode` to `VirtualDesktop` (this is the Full-SbS layout Virtual Desktop expects)
+    - Set `Display Index` to the display that will show VRto3D (`0` = current primary, `1` = first enumerated monitor, `2` = second, etc.)
+    - Adjust `Render Width` and `Render Height` to your desired per-eye render resolution
+    - Click `Save Default Cfg` in the footer to persist the changes, then restart SteamVR so the new display / output mode take effect
     - Set that monitor's desktop resolution as needed for your target format
-    - Set `vd_fsbs_hack` to `true` to make Full-SbS work with Virtual Desktop
 
-4. Set SteamVR as your ***OpenXR runtime***:
-
-    - Open SteamVR → Hamburger menu → Settings → OpenXR → Set SteamVR as OpenXR Runtime and then close it
-    - You will have to change the default OpenXR runtime if you want to play regular VR again
-
-5. Launch Virtual Desktop Streamer, crank all options to max (e.g., 120 MBit bitrate), but ***leave all VR streaming options alone***—they don’t matter for this setup. We're only using Virtual Desktop Mode, not actual VR.
+4. Launch Virtual Desktop Streamer, crank all options to max (e.g., 120 MBit bitrate), but ***leave all VR streaming options alone***—they don’t matter for this setup. We're only using Virtual Desktop Mode, not actual VR.
 
 ## 🚀 Launching a Game (Every Time You Play)
 1. Launch the UE game you want to play. (Make sure it’s UEVR-compatible.)
@@ -45,8 +41,8 @@
 
     - Select the game process.
     - Inject using OpenVR or OpenXR:
-        - OpenVR: Allows dynamic adjustment of convergence/separation (Ctrl+F3/F4 and Ctrl+F5/F6).
-        - OpenXR: Only allows convergence but respects the game profile’s separation setting.
+        - OpenVR: Allows dynamic adjustment of convergence/separation (Ctrl+Shift+F3/F4 and Ctrl+F5/F6).
+        - OpenXR: Only allows depth (without sync) but respects the game profile’s separation setting (Ctrl+F3/F4).
 
 4. VRto3D should now launch a virtual HMD window with a side-by-side 3D view of the game. The actual game window remains open as well.
 
@@ -57,7 +53,7 @@
 
 3. Use the Quest 3 controller to point under the virtual desktop and open the VD menu.
 
-4. Activate SBS mode in Virtual Desktop.
+4. Activate Full-SBS mode in Virtual Desktop.
 
 5. You should now see a floating 3D monitor in front of you!
 
