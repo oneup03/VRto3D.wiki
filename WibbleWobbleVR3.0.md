@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta7.zip](https://github.com/user-attachments/files/27381158/WibbleWobbleBeta7.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
 - [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
 2. **Register WibbleWobble:**  
@@ -141,6 +142,7 @@
 - Add external input for WibbleWobbleClient
 - Cleanup internal IPC
 - Re-add DWM Flush option, but it's not recommended
+- Update submodules (remove user store keys)
 
 ### Beta 6
 - Add `Ctrl + F7` hotkey to save a game profile
