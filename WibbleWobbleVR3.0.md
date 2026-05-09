@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta7.1.zip](https://github.com/user-attachments/files/27557391/WibbleWobbleBeta7.1.zip)
 - [WibbleWobbleBeta7.zip](https://github.com/user-attachments/files/27381158/WibbleWobbleBeta7.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
 - [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
