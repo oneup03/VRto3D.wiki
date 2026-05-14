@@ -35,8 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
-- [WibbleWobbleBeta7.2.zip](https://github.com/user-attachments/files/27577149/WibbleWobbleBeta7.2.zip)
-- [WibbleWobbleBeta7.zip](https://github.com/user-attachments/files/27381158/WibbleWobbleBeta7.zip)
+- [WibbleWobbleBeta8.zip](https://github.com/user-attachments/files/27745073/WibbleWobbleBeta8.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
 - [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
 2. **Register WibbleWobble:**  
@@ -139,14 +138,15 @@
 
 ## Changelog
 
+### Beta 8
+- Fix eye swap on generic frame sequential
+- Improve WibbleWobbleReshade performance
+- Update profile blacklist
+
 ### Beta 7
 - Add external input for WibbleWobbleClient
 - Cleanup internal IPC
-- Re-add DWM Flush option, but it's not recommended (worse flicker)
 - Update submodules (remove user store keys)
-- 7.2
-    - Attempt fix glasses desync
-    - Restore BeamRace Sync option (will have worse flicker)
 
 ### Beta 6
 - Add `Ctrl + F7` hotkey to save a game profile
