@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta9.zip](https://github.com/user-attachments/files/28202737/WibbleWobbleBeta9.zip)
 - [WibbleWobbleBeta8.zip](https://github.com/user-attachments/files/27745073/WibbleWobbleBeta8.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
 - [WibbleWobbleBeta4.zip](https://github.com/user-attachments/files/25086872/WibbleWobbleBeta4.zip)
@@ -138,8 +139,15 @@
 
 ## Changelog
 
+### Beta 9
+- Under Emitter: Add several `Eye Parity Modes` to attempt fix generic frame sequential and also provide best performance options for 3DVision
+    - Deterministic Alteration (Default good for 3DVision
+    - QPC Anchor + Drift Detect (attempts to resync eyes if a miss is calculated)
+        - Additional `Eye Drift Flip Threshold` says how many frames determine a miss
+    - DXGI VSync Direct (tries to sync to VSync count)
+
 ### Beta 8
-- Fix eye swap on generic frame sequential
+- Attempt Fix eye swap on generic frame sequential
 - Improve WibbleWobbleReshade performance
 - Update profile blacklist
 
