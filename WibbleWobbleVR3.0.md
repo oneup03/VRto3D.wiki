@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta10.zip](https://github.com/user-attachments/files/29488165/WibbleWobbleBeta10.zip)
 - [WibbleWobbleBeta9.zip](https://github.com/user-attachments/files/28202737/WibbleWobbleBeta9.zip)
 - [WibbleWobbleBeta8.zip](https://github.com/user-attachments/files/27745073/WibbleWobbleBeta8.zip)
 - [WibbleWobbleBeta6.zip](https://github.com/user-attachments/files/26940175/WibbleWobbleBeta6.zip)
@@ -138,6 +139,10 @@
 
 
 ## Changelog
+
+### Beta 10
+- Restore DWM Flush and Beam Race Sync
+- Re-add Swap Eyes hotkey as `Shift + Page Down`
 
 ### Beta 9
 - Under Emitter: Add several `Eye Parity Modes` to attempt fix generic frame sequential and also provide best performance options for 3DVision
