@@ -41,8 +41,8 @@
 
     - Select the game process.
     - Inject using OpenVR or OpenXR:
-        - OpenVR: Allows dynamic adjustment of convergence/separation (Ctrl+Shift+F3/F4 and Ctrl+F5/F6).
-        - OpenXR: Only allows depth (without sync) but respects the game profile’s separation setting (Ctrl+F3/F4).
+        - OpenVR: Allows dynamic adjustment of convergence/separation (Ctrl+F3/F4 and Ctrl+F5/F6).
+        - OpenXR: Only allows depth (without sync, i.e. hold Shift) but respects the game profile’s separation setting (Ctrl+Shift+F3/F4).
 
 4. VRto3D should now launch a virtual HMD window with a side-by-side 3D view of the game. The actual game window remains open as well.
 
