@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta11.zip](https://github.com/user-attachments/files/29946580/WibbleWobbleBeta11.zip)
 - [WibbleWobbleBeta10.zip](https://github.com/user-attachments/files/29488165/WibbleWobbleBeta10.zip)
 - [WibbleWobbleBeta9.zip](https://github.com/user-attachments/files/28202737/WibbleWobbleBeta9.zip)
 - [WibbleWobbleBeta8.zip](https://github.com/user-attachments/files/27745073/WibbleWobbleBeta8.zip)
@@ -139,6 +140,13 @@
 
 
 ## Changelog
+
+### Beta 11
+- Added CPU & GPU Process Priority with Realtime default (should improve flickering)
+- New WIP Injector can take SbS (half resolution) or Katanga (full resolution) input and convert to frame sequential
+    - The AI 3D pieces aren't included in this download, as they're huge - wait for next WW release
+    - Just use the `Source is already SBS` or `Katanga Source`
+    - This should work much better than the previous Shader Glass method
 
 ### Beta 10
 - Restore DWM Flush and Beam Race Sync
