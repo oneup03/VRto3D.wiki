@@ -114,7 +114,7 @@
 - If the RealVR mod doesn't load after some of the above changes, you may need to re-run the `RealConfig.bat` file and redo the in-game settings
 - If you experience moving shadows or broken Ambient Occlusion, try editing your `Documents\Rockstar Games\Red Dead Redemption 2\Settings\system.xml` and set `<ssdoTAABlendEnabled value="false" />`
 - Open VRto3D GUI `Ctrl + Home` or `Start + D-Pad Down` and match these settings on the Tracking tab. You can save these as default config if you want to.
-
+- ![Screenshot 2026-09-28 002923](https://github.com/user-attachments/assets/8372e636-cde1-46bb-a3ca-9b3195af2e65)
 
 ### Running the Game
 - Start the game
