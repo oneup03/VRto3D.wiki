@@ -6,7 +6,7 @@
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - Old RealVR mods lock normal pitching up/down of the camera but don't block the vertical movement of the camera in 3rd person games, causing issues for aiming and looking around. A combination of VRto3D settings and some other tools can be used to mitigate these issues, but it's not perfect.
 - RealVR usually forces a 1:1 aspect ratio in the 2D game window. In some games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D regardless of the game window's aspect ratio
-    - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
+    - You can adjust the `fov` from the VRto3D OSD `Stereo` tab (`Ctrl + Home` or `Start + D-Pad Down`) and the `aspect_ratio` from the `System` tab if desired
 - Convergence adjustments do not work with RealVR mods, so DO NOT USE `Ctrl + F5/F6`
 - It is necessary to set games to run in windowed or borderless mode.
 
@@ -58,7 +58,7 @@
 ### Running the Game
 - Start the game from Steam
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- If you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
@@ -121,7 +121,7 @@
 - If you get a message to `Check for Script Hook Updates` say `No`
 - If RealVR doesn't load, try running `RealConfig.bat` again, choosing the `K` keep settings option, and redoing the in-game settings
 - If you do not hear a beep, VRto3D failed to load the settings profile
-- If you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 - When on the Main Menu, use your controller to start the game, otherwise you may be locked to keyboard input
-- If the VR view crashes but the game is still running, unfocus VRto3D with `Ctrl + F8`, Alt + Tab to the game window, press `Pause` to open RealVR and click `Start VR`, press Pause again to close the menu, and then refocus VRto3D
+- If the VR view crashes but the game is still running, unfocus VRto3D with `Ctrl + F8` or `Start + D-Pad Up`, Alt + Tab to the game window, press `Pause` to open RealVR and click `Start VR`, press Pause again to close the menu, and then refocus VRto3D

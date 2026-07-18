@@ -30,7 +30,7 @@
 3. Either import a profile with `Import Config` or [modify the highlighted settings](#uevr-per-game-initial-setup)
 4. Inject into the game
 - ![Screenshot 2024-11-01 153739](https://github.com/user-attachments/assets/e2622eb1-1489-4a48-9c1a-40665e90b135)
-- If using a single display and not using `auto_focus` setting (or a VRto3D profile doesn't exit), press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If using a single display and not using `auto_focus` setting (or a VRto3D profile doesn't exit), press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 - Modify [UEVR in-game settings](#uevr-in-game)
 - Adjust [Depth and Convergence](#adjusting-depth-and-convergence)
@@ -45,7 +45,7 @@
     - Choose OpenVR or OpenXR (recommended) mode
     - Inject into the game
 - SteamVR should start
-- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio
+- If using a single display and not using `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio
 - If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
@@ -54,7 +54,7 @@
 
 ### VRto3D Profiles
 - A limited number of profiles are available on the Github repo. If you would like to contribute one, reach out!
-- Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#user-presets)
+- Instructions for creating a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#profile-creation-via-osd)
 - Extract the [latest profiles](https://github.com/oneup03/VRto3D/releases/download/latest/vrto3d_profiles.zip) into your `Steam\config\vrto3d\` folder
 - Profiles load automatically when UEVR injects
 - A loud beep indicates a profile was successfully loaded
@@ -128,22 +128,22 @@
 ### Adjusting Depth and Convergence
 - UEVR has a built-in `World Scale` option that affects depth and convergence as well as the below VRto3D settings
 - UEVR can inject using OpenVR or OpenXR. Both are compatible with VRto3D, but there's some different behaviors
-- In both, adjusting Depth (separation) `Ctrl + F3/F4` works normally and you can reduce it for scenes where objects are closer to the camera
+- In both, adjusting Depth (separation) `Ctrl + F3/F4` (or the `Depth` slider on the OSD `Stereo` tab, `Ctrl + Home` or `Start + D-Pad Down`) works normally and you can reduce it for scenes where objects are closer to the camera
 - Create as many different Depth (separation) presets as desired. Reference [VRto3D Profiles](#vrto3d-profiles)
 - It is recommended to use a SINGLE convergence value for every preset in a VRto3D profile to avoid issues and the performance hit stutter of changing convergence
 - If you want to adjust Convergence in both modes and then play in OpenXR mode, you will have to restart the game in-between
 - OpenVR
-    - Adjusting Convergence `Ctrl + F5/F6` works, but black bars will form on the edges of the screen
+    - Adjusting Convergence `Ctrl + F5/F6` (or the `Convergence` slider on the OSD `Stereo` tab, `Ctrl + Home` or `Start + D-Pad Down`) works, but black bars will form on the edges of the screen
     - You will want to find a good default convergence setting using OpenVR to use for your VRto3D profile
     - Some games may crash when run via OpenVR with VRto3D
     - Once you have your desired VRto3D Convergence set, use the `Reinitialize Runtime` button in the UEVR GUI to apply it and get rid of black bars
     - Recommended to setup a user preset with your default depth and convergence to `Numpad 1` for example
-    - Save your settings with `Ctrl + F7`
+    - Save your settings with `Ctrl + F7` (or `Save Game Cfg` in the OSD footer)
 - OpenXR
     - Adjusting Convergence `Ctrl + F5/F6` only affects UI elements
     - If you want multiple HUD/UI convergence settings, set your default convergence with OpenVR first
     - You can then create additional convergence presets in OpenXR
     - Restore your default depth and convergence using your user preset you created in OpenVR
-    - Save your settings with `Ctrl + F7`
+    - Save your settings with `Ctrl + F7` (or `Save Game Cfg` in the OSD footer)
 - If the UI is squished or there's other render issues, try using the `Reinitialize Runtime` button in the UEVR GUI
-- Follow the User Presets and Profile Creation Steps in the [README](https://oneup03.github.io/VRto3D#user-presets) if you want to create a VRto3D profile for your depth and convergence settings
+- Follow the User Presets and Profile Creation Steps in the [README](https://oneup03.github.io/VRto3D#profile-creation-via-osd) if you want to create a VRto3D profile for your depth and convergence settings

@@ -4,12 +4,11 @@
 - This section has general guidelines for how to get RealVR mods working from scratch
 - Some [Game-Specific Settings](#game-specific-configurations) and profiles are available
 - RealVR sometimes forces a 1:1 aspect ratio in the 2D game window. In some games, changing to 16:9 ratio will result in issues. VRto3D forces the aspect ratio and field of view in the Headset 3D view, so you will always get the correct aspect ratio in 3D regardless of the game window's aspect ratio
-    - You can modify the `aspect_ratio` and `fov` VRto3D settings if desired
-    - WWVR aspect ratio is automatic, and you can adjust FoV in the VR Config settings
+    - You can adjust the `fov` from the VRto3D OSD `Stereo` tab (`Ctrl + Home` or `Start + D-Pad Down`) and the `aspect_ratio` from the `System` tab if desired
 - Convergence/Focal Length adjustments do not work dynamically with RealVR mods, so if you use `Ctrl + F5/F6` you will have to Stop/Start VR in the RealVR menu to apply the changes
 - It is recommended to set games to run in windowed mode. However, some games will need to run in borderless mode to have the correct resolution
 - These instructions are only for RealVR `v22.0.0` or newer. For older RealVR mods, [check here](https://oneup03.github.io/VRto3D/wiki/Legacy-RealVR-Mods)
-- HFOV/VFOV optimizations don't work with VRto3D/WWVR
+- HFOV/VFOV optimizations don't work with VRto3D
 - You may get improved performance with `GPU Scheduling` ON - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - DLSS ghosting is now fixed in RealVR and the new DLSS Transformer Model looks good and works great. Use <a href="https://github.com/beeradmoore/dlss-swapper/releases/latest" target="_blank" rel="noopener noreferrer">DLSS Swapper</a> AS ADMIN to upgrade the game to DLSS4.5 Transformer model `v310.5.x` and set Preset `L or M`
 - ![dlssswap](https://github.com/user-attachments/assets/24bdf8ff-e75b-4e65-a4a9-568939cca19d)
@@ -36,7 +35,7 @@
     - Change `Target Aspect Ratio` to `16:9` if it is available
     - Choose Render Mode:
         - `AER v2` will provide the best experience and no artifacts, but requires the most GPU/CPU power
-        - `Legacy AER` also has no artifacts but should only be used for WibbleWobbleVR or SR displays as it limits the frame rate to your monitor's refresh rate
+        - `Legacy AER` also has no artifacts but should only be used for NvidiaDX9/WibbleWobble or SR displays as it limits the frame rate to your monitor's refresh rate
         - `1/2 Rate` render mode uses frame generation, which may result in blocky tearing artifacts when viewing fast moving objects like this below example
 
 ![Desktop Screenshot 2024 09 22 - 09 57 45 23](https://github.com/user-attachments/assets/168a8d9e-d0da-4299-8c27-31368c9872e4)
@@ -78,17 +77,16 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Adjust Graphics settings and try the Benchmark as desired
 - Exit the game and SteamVR
 
 ### Start Cyberpunk
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Death Stranding Directors Cut
@@ -123,16 +121,15 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Death Stranding Directors Cut
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Some occlusion culling may cause objects in background to flicker
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Doom: The Dark Ages
@@ -181,16 +178,15 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Doom: The Dark Ages
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Elden Ring
@@ -226,7 +222,7 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Have to click the top button on the Quick Menu to get to main settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
@@ -239,12 +235,11 @@
 - Elden Mod Loader is also compatible if you want to add in more mods
 
 ### Start Elden Ring
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
 - The ERSS-FG mod will still launch with the game, but you can't use the GUI while RealVR is also loaded
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Ghost of Tsushima
@@ -285,16 +280,15 @@
         - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
-        - Change to `Legacy AER = 6` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER = 6` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate = 1` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Ghost of Tsushima
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - If the game suddenly looks very aliased, close it and SteamVR and try running the game again
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Horizon Zero Dawn
@@ -314,7 +308,7 @@
 - Run `RealConfig.bat`
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/HorizonZeroDawnIni.zip) to your `Horizon Zero Dawn` directory and overwrite
 - Launch the game once
-- Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can press `Ctrl+F8` to foreground the 3D window and focus the game window
+- Game may boot to a black screen in both 2D and Headset Window. will need to press `Alt+Enter` to force the 2D window fullscreen and then navigate to the Settings->Display menu and set the below settings. You may have to keep using `Alt+Tab` to make the 2D window visible. Once the settings are applied, you can press `Ctrl+F8` or `Start + D-Pad Up` to foreground the 3D window and focus the game window
 - Change in-game settings:
     - Choose your render resolution
     - Upscale Method to `Off`
@@ -330,18 +324,17 @@
     - Adjust others as desired
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Horizon Zero Dawn
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - HUD will only draw in the center 2/3rds of the screen due to the 1:1 aspect ratio
 - Ghosting between the two eyes is normal in this game and hasn't been fixed by RealVR
 - If you get a huge black bar and the game appears to be rendering at the bottom of the screen, open the RealVR menu with `PAUSE` and then click `Stop VR` then wait a bit and then click `Start VR` again
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Indiana Jones and the Great Circle
@@ -390,16 +383,15 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Indiana
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Lower depths were used due to how close things get to the camera
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Spider-Man
@@ -438,14 +430,13 @@
         - `TargetPPD` in ini, around `16.8` is 1080p
     - Recommended `AER v2` Rendering (Default)
         - `RenderMode2` in ini
-        - Change to `Legacy AER = 6` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER = 6` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
 - Exit the game and SteamVR
 
 ### Start Spider-Man
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Star Wars Outlaws
@@ -488,16 +479,15 @@
         - Nvidia RTX Direct Lighting `Off`
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Star Wars Outlaws
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Click the `You are using an old graphics driver with known issues, please update now` warning to dismiss it if you encounter it. This warning is not really accurate, as currently Nvidia driver 566.36 is more stable for this game than newer drivers
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## The Last of Us Part I
@@ -538,15 +528,14 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust other settings
     - Ensure `HUD Offset Y` is set to `0.35` in the TLOU1 tab
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start The Last of Us Part I
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Uncharted Legacy of Thieves
@@ -579,12 +568,11 @@
 - Optionally open the RealVR menu using `PAUSE` and adjust settings
     - Adjust the `Target Pixels Per Degree` to be close to your render resolution and then select `Adapt Resolution`
     - Recommended `AER v2` Rendering (Default)
-        - Change to `Legacy AER` for WibbleWobbleVR or SR displays for a lower frame rate cap
+        - Change to `Legacy AER` for NvidiaDX9/WibbleWobble or SR displays for a lower frame rate cap
         - Try `1/2 rate` if you struggle to maintain 120 FPS
 - Exit the game and SteamVR
 
 ### Start Uncharted
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work

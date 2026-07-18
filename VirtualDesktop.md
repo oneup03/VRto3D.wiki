@@ -22,7 +22,7 @@
 
 2. Start SteamVR once to register VRto3D as a virtual HMD
 
-3. Open the VRto3D OSD with `Ctrl + Home` and on the `System` tab:
+3. Open the VRto3D OSD with `Ctrl + Home` or `Start + D-Pad Down` and on the `System` tab:
 
     - Set `Output Mode` to `VirtualDesktop` (this is the Full-SbS layout Virtual Desktop expects)
     - Set `Display Index` to the display that will show VRto3D (`0` = current primary, `1` = first enumerated monitor, `2` = second, etc.)
@@ -57,7 +57,7 @@
 
 5. You should now see a floating 3D monitor in front of you!
 
-6. Hit Ctrl+F8 to anchor the 3D view on top.
+6. Hit Ctrl+F8 (or Start + D-Pad Up on a gamepad) to anchor the 3D view on top.
 
 7. Alt+Tab to the game window to reactivate sound and controls.
 
@@ -80,7 +80,7 @@
 - If your monitor is 60Hz and Quest 3 is 120Hz:
     - Enable “Allow Tearing” in Lossless Scaling to reach higher framerates.
 
-***⚠️ Problem with anchoring: Pressing Ctrl+F8 to anchor the virtual HMD window (for mouse+keyboard use) breaks Lossless Scaling.
+***⚠️ Problem with anchoring: Pressing Ctrl+F8 (or Start + D-Pad Up) to anchor the virtual HMD window (for mouse+keyboard use) breaks Lossless Scaling.
 Lossless Scaling stops working because the VRto3D window loses focus when you Alt+Tab to the game.***
 
 #### 🧪 Workaround:

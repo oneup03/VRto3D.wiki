@@ -13,9 +13,9 @@ ReVive is a compatibility layer that makes Oculus/Meta exclusive games work with
 <img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/859b91cc-a1df-4e09-97a8-b08c7a6e6c62" />
 
 - You can use [Full Motion Controls](https://oneup03.github.io/VRto3D/wiki/Motion-Controls-&-Tracking) with VRto3D if you want to attempt playing Oculus games that way
-- You can [create VRto3D profiles](https://oneup03.github.io/VRto3D#user-presets) for these games 
-- Set `pitch_enable` & `yaw_enable` to `true` in `Steam\config\vrto3d\default_config.json` so that your XInput controller can move the camera around
-- Launch SteamVR (& WibbleWobbleReshade if using it) first 
+- You can [create VRto3D profiles](https://oneup03.github.io/VRto3D#profile-creation-via-osd) for these games 
+- Enable `Pitch (right stick)` & `Yaw (right stick)` under `XInput (Xbox) Controller` on the VRto3D OSD `Tracking` tab (`Ctrl + Home` or `Start + D-Pad Down`) so that your XInput controller can move the camera around
+- Launch SteamVR first 
 - Launch `Revive Dashboard`
 - Launch games from the Revive Dashboard
 <img width="640" height="300" alt="image" src="https://github.com/user-attachments/assets/51ed7c44-b627-4ffa-a7b1-75d15a4c697b" />

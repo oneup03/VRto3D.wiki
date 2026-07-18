@@ -10,8 +10,8 @@
 
 * A gaming PC with a CPU that is good at single-threaded workloads (a recent Intel i5 or Ryzen 5 are recommended at least)! The GPU matters a bit, but the CPU is the bottleneck here.
 
-* [VRto3D](https://oneup03.github.io/VRto3D/#base-installation) for 3D displays or [WibbleWobbleVR](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0) for 3DVision/FrameSequential setup.
-_**For WWVR, you MUST start it BEFORE Cemu**_
+* [VRto3D](https://oneup03.github.io/VRto3D/#installation) for 3D displays. For 3DVision/Frame Sequential displays, use the `NvidiaDX9` or `WibbleWobble` output mode. For `WibbleWobble`, follow the [WibbleWobble SteamVR Setup Instructions](https://oneup03.github.io/VRto3D/wiki/WibbleWobbleVR3.0#steamvr-setup) (skip the `VR Config` step, but do the rest).
+_**For the `NvidiaDX9` or `WibbleWobble` modes, you MUST start SteamVR BEFORE Cemu**_
 
 * A legal copy of B0TW for the Wii U.
 
@@ -66,7 +66,7 @@ _**For WWVR, you MUST start it BEFORE Cemu**_
    - `Enhancements`: graphic pack: Change anisotropic filtering to 16x and use your preferred preset.
    - Any other settings like shadows, draw distance etc. You can always play around with this to see what the performance hit is.  
 
-7. Close the settings and start the game like normal from Cemu's game list. If installed correctly it should now startup VRto3D or WibbleWobbleVR!
+7. Close the settings and start the game like normal from Cemu's game list. If installed correctly it should now startup VRto3D!
 
 From now on you can play the game in 3D by just starting the `BetterVR LAUNCH CEMU IN VR.bat` file.  
 If you want to undo the installation (temporarily) to play the game without 3D, use the `BetterVR UNINSTALL.bat` file.  

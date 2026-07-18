@@ -1,5 +1,5 @@
 # This Guide serves as a quick way to start using UEVR with VRto3D
-## Get [VRto3D setup](https://oneup03.github.io/VRto3D/#base-installation) first!
+## Get [VRto3D setup](https://oneup03.github.io/VRto3D/#installation) first!
 
 ## UEVR Installation (skip if already installed)
 - Download the nightly version of UEVR
@@ -57,9 +57,8 @@
 2. Select `OpenVR` or `OpenXR` for the game (refer to blog post for which to use; OpenXR generally preferred)
 3. Select `Inject`
 - SteamVR should start and you should hear an audible beep to indicate the VRto3D profile was loaded
-- If you are using WibbleWobbleVR, you may want to disable Asynchronous Reprojection by opening settings with `Shift + End`, clicking `VR Config`, and then unchecking `Async Reprojection`
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- You can toggle Asynchronous Reprojection from the VRto3D OSD `System` tab (`Ctrl + Home` or `Start + D-Pad Down` -> `Misc`) if it helps smoothness
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 ## Creating your own profiles (optional)
 - This is not needed if you are using one of the provided VRto3D + UEVR profiles

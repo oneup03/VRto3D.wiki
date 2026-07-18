@@ -1,10 +1,12 @@
 # These are configuration settings necessary to get DX9 HelixMod games working
 
+## This is now obsolete and you should use <a href="https://oneup03.github.io/3DVision4All/" target="_blank" rel="noopener noreferrer">3DVision4All</a> instead
+
 ## Prerequisites
 - This will work on any Nvidia GPU/Driver, but AMD/Intel will not work
 - If you already have a 3DVision or 3D Interlaced or 3DTVPlay compatible device, use that instead of this more complex and multi-layered setup
 - Download <a href="https://bo3b.s3.us-east-1.amazonaws.com/fix_manager_1.87_katanga.7z" target="_blank" rel="noopener noreferrer">3D Fix Manager</a> for Katanga and to install 3DVision drivers
-- [VRto3D Setup](https://oneup03.github.io/VRto3D#base-installation) is completed and working for your display
+- [VRto3D Setup](https://oneup03.github.io/VRto3D#installation) is completed and working for your display
 
 ## VRto3D Setup
 - Set the `disable_hotkeys` VRto3D setting to `true` (be sure to set it back to `false` when not running a DX9 game!)
@@ -46,7 +48,7 @@
 - Launch the shortcut on your desktop you created or launch a game from HelixVision
 - Wait until the game reaches its main menu in Anaglyph 3D
 - `Alt + Tab` to the `Headset Window` and you should see a 3D image
-- If running single-display, use `Ctrl + F8` to toggle the Headset Window to be always on top
+- If running single-display, use `Ctrl + F8` or `Start + D-Pad Up` to toggle the Headset Window to be always on top
     - It may also be necessary to use `Alt + Enter` on the game window to make it windowed
 - If running multi-display, it may be necessary to shuffle windows around using `Alt + Enter` and `(Shift +) Win + Left/Right`
 - `Alt + Tab` to the game window for controls to work
@@ -57,4 +59,4 @@
 
 ## Notes
 - It is possible to get stuck where you can't properly exit the game or SteamVR or Katanga. In these situations, use `Ctrl + Alt + Del` and select `Sign Out` and allow Windows to force close everything.
-- If 3DFM was run as administrator, SteamVR/VRto3D focusing `Ctrl+F8` will not work properly. Be sure to run everything as a normal user.
+- If 3DFM was run as administrator, SteamVR/VRto3D focusing `Ctrl+F8` or `Start + D-Pad Up` will not work properly. Be sure to run everything as a normal user.

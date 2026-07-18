@@ -35,7 +35,7 @@
 #### Notes
 - Depending on the game, you may get improved performance with `GPU Scheduling` ON or OFF - you may have to experiment <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">changing it</a>
 - If the Notes column doesn't mention a particular value for pitch/yaw settings, assume you should have it set to the default `false` values
-- Instructions for saving a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#user-presets)
+- Instructions for saving a profile are covered in the README under User Presets and Profile Creation Steps [here](https://oneup03.github.io/VRto3D#profile-creation-via-osd)
 - Use <a href="https://airtable.com/shrE9MBnBLfpiefLh" target="_blank" rel="noopener noreferrer">this form</a> to submit your own testing results with VRto3D
 - 3DJ's <a href="https://www.mtbs3d.com/phpbb/viewtopic.php?t=25201" target="_blank" rel="noopener noreferrer">Database Instructions</a>
 

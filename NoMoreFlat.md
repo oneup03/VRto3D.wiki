@@ -42,17 +42,16 @@
 - Exit the game and SteamVR
 
 ### Start Alan Wake 2
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
 - Press `F11` to dismiss the NoMoreFlat menu
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Assassin's Creed Odyssey
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
-- WibbleWobbleVR users may need to manually `recenter` from the SteamVR Status window after starting the game
+- NvidiaDX9/WibbleWobble users may need to manually `recenter` from the SteamVR Status window after starting the game
 
 ### VRto3D Settings for Assassin's Creed Odyssey
 - Close SteamVR if it is running
@@ -89,17 +88,16 @@
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
 
 ### Start Assassin's Creed Odyssey
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- If using WibbleWobbleVR, you may need to manually `recenter` from the SteamVR Status window after starting the game
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using NvidiaDX9/WibbleWobble, you may need to manually `recenter` from the SteamVR Status window after starting the game
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Assassin's Creed Valhalla
 - You may get improved performance with `GPU Scheduling` OFF - you can change it <a href="https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11/" target="_blank" rel="noopener noreferrer">here</a>
 - Uses Alternate Eye Rendering, so 3D can look weird when moving the camera left/right
-- WibbleWobbleVR users may need to manually `recenter` from the SteamVR Status window after starting the game
+- NvidiaDX9/WibbleWobble users may need to manually `recenter` from the SteamVR Status window after starting the game
 
 ### VRto3D Settings for Assassin's Creed Valhalla
 - Close SteamVR if it is running
@@ -132,11 +130,10 @@
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
 
 ### Start Assassin's Creed Valhalla
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- If using WibbleWobbleVR, you may need to manually `recenter` from the SteamVR Status window after starting the game
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If using NvidiaDX9/WibbleWobble, you may need to manually `recenter` from the SteamVR Status window after starting the game
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
 
 
 ## Starfield
@@ -176,7 +173,6 @@
 - Exit the game and SteamVR
 
 ### Start Starfield
-- Start the game and it should also start up your VRto3D/WWVR driver and display in 3D on your screen
-- If you do not hear a beep, VRto3D/WWVR failed to load the settings profile
-- For VRto3D, if you're not using the `auto_focus` setting, press `Ctrl + F8` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
-- For WWVR, use `Shift + Home` to (un)foreground the WWVR window and `Alt + Tab` to the game window for controls and audio.
+- Start the game and it should also start up your VRto3D driver and display in 3D on your screen
+- If you do not hear a beep, VRto3D failed to load the settings profile
+- If you're not using the `auto_focus` setting, press `Ctrl + F8` or `Start + D-Pad Up` to bring the 3D window to the foreground and focus the game window for controls and audio. If VRto3D didn't focus the game window, `Alt + Tab` to the 2D game window for controls and audio to work
