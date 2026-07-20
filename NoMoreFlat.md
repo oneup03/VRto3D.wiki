@@ -78,7 +78,7 @@
 - Change HUD Settings to hide icons that render at bad depth:
 ![ACOHUD](https://github.com/user-attachments/assets/30798105-cc7d-44f9-87f7-f211da97a114)
 - Exit the game and SteamVR
-- Download `Odyssey-vr-openxr-v2.0.0.Public.zip` or newer from Mutar's <a href="https://github.com/mutars/anvilengine2vr/releases/latest)" target="_blank" rel="noopener noreferrer">Github</a>
+- Download `Odyssey-vr-openxr-v2.0.0.Public.zip` or newer from Mutar's <a href="https://github.com/mutars/anvilengine2vr/releases/latest" target="_blank" rel="noopener noreferrer">Github</a>
 - Extract the contents of the zip file to where your `ACOdyssey.exe` game directory is located
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ACOdysseyIni.zip) to your game directory and overwrite
 - Download the <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/42?tab=files" target="_blank" rel="noopener noreferrer">Forger 2.10 Utility</a>, extract it to a new folder, run `Forger.exe`, select `Locate` and browse to your `Assassins Creed Odyssey\ACOdyssey.exe` game
@@ -124,7 +124,7 @@
     - Interface - HUD - Icons `Off`
     - All others as desired
 - Exit the game and SteamVR
-- Download `Valhalla-vr-openxr-v2.0.0.Public.zip` or newer from Mutar's <a href="https://github.com/mutars/anvilengine2vr/releases/latest)" target="_blank" rel="noopener noreferrer">Github</a>
+- Download `Valhalla-vr-openxr-v2.0.0.Public.zip` or newer from Mutar's <a href="https://github.com/mutars/anvilengine2vr/releases/latest" target="_blank" rel="noopener noreferrer">Github</a>
 - Extract the contents of the zip file to where your `ACValhalla.exe` game directory is located
 - Download and extract [this zip](https://github.com/oneup03/VRto3D/raw/refs/heads/main/game_configs/ACValhallaIni.zip) to your game directory and overwrite
 - If you need antialiasing, open the NoMoreFlat in-game menu with `F11` and adjust the `Resolution Scale` under the `VR` tab
