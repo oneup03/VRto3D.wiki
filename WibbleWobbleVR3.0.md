@@ -142,7 +142,7 @@
 
 ## Changelog
 
-### Beta 11
+### Beta 12
 - Attempted stability/flicker fixes for Injector
 
 ### Beta 11
