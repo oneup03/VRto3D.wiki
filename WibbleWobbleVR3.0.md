@@ -35,6 +35,7 @@
 
 ## Initial WibbleWobble Setup
 1. **Download and unzip the latest beta:**
+- [WibbleWobbleBeta12.zip](https://github.com/user-attachments/files/30598659/WibbleWobbleBeta12.zip)
 - [WibbleWobbleBeta11.zip](https://github.com/user-attachments/files/29946580/WibbleWobbleBeta11.zip)
 - [WibbleWobbleBeta10.zip](https://github.com/user-attachments/files/29488165/WibbleWobbleBeta10.zip)
 - [WibbleWobbleBeta9.zip](https://github.com/user-attachments/files/28202737/WibbleWobbleBeta9.zip)
@@ -140,6 +141,9 @@
 
 
 ## Changelog
+
+### Beta 11
+- Attempted stability/flicker fixes for Injector
 
 ### Beta 11
 - Added CPU & GPU Process Priority with Realtime default (should improve flickering)
